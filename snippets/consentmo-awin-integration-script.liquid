@@ -1,0 +1,78 @@
+<script>
+  var AWIN = AWIN || {};
+  AWIN.Tracking = AWIN.Tracking || {};
+  AWIN.Tracking.AdvertiserConsent = false;
+
+  function checkOutOfRegionConsentForAWIN(adittionalChecks = 20) {
+    let gdprCache = localStorage.getItem('gdprCache') ? JSON.parse(localStorage.getItem('gdprCache')) : null;
+    let gdprCacheConsentSettings = gdprCache && gdprCache.getCookieConsentSettings ? JSON.parse(gdprCache.getCookieConsentSettings) : null;
+    let gdprCacheCountryDetection = gdprCache && gdprCache.countryDetection ? JSON.parse(gdprCache.countryDetection) : null;
+    if(gdprCacheConsentSettings || (gdprCacheCountryDetection && gdprCacheCountryDetection.disable === '1')) {
+      if((gdprCacheConsentSettings && gdprCacheConsentSettings.status === 'disabled') || gdprCacheCountryDetection.disable === '1'){
+        setAWINConsent(true);
+      }
+    } else {
+      if (adittionalChecks > 0) {
+        setTimeout(function() {
+          checkOutOfRegionConsentForAWIN(adittionalChecks - 1);
+        }, 500);
+      }
+    }
+  }
+
+  function setAWINConsent(isEnabled = true, adittionalChecks = 20) {
+    if (typeof AWIN.Tracking.Consent !== 'undefined' && typeof AWIN.Tracking.Consent.setAdvertiserConsentStatus === 'function') {
+      AWIN.Tracking.Consent.setAdvertiserConsentStatus(isEnabled);
+    } else {
+      if (adittionalChecks > 0) {
+        setTimeout(function() {
+          setAWINConsent(isEnabled, adittionalChecks - 1);
+        }, 500);
+      }
+    }
+  }
+
+  function checkConsentForAWIN() {
+    const gdprCache = localStorage.getItem('gdprCache') ? JSON.parse(localStorage.getItem('gdprCache')) : null;
+    if (gdprCache) {
+      if(typeof gdprCache.updatedPreferences !== 'undefined') {
+        const updatedPreferences = gdprCache.updatedPreferences;
+        const marketingBlocked = parseInt(updatedPreferences.indexOf('marketing')) > -1;
+        setAWINConsent(!marketingBlocked);
+      } else {
+        let gdprCacheConsentSettings = gdprCache && gdprCache.getCookieConsentSettings ? JSON.parse(gdprCache.getCookieConsentSettings) : null;
+        let gdprCacheCountryDetection = gdprCache && gdprCache.countryDetection ? JSON.parse(gdprCache.countryDetection) : null;
+        if(gdprCacheConsentSettings || (gdprCacheCountryDetection && gdprCacheCountryDetection.disable === '1')) {
+          if((gdprCacheConsentSettings && gdprCacheConsentSettings.status === 'disabled') || gdprCacheCountryDetection.disable === '1'){
+            setAWINConsent(true);
+          }
+        }
+      }
+    } else {
+      checkOutOfRegionConsentForAWIN();
+    }
+  }
+  
+  function checkConsentAfterInteractionForAWIN() {
+    const gdprCache = localStorage.getItem('gdprCache') ? JSON.parse(localStorage.getItem('gdprCache')) : null;
+    if (gdprCache && typeof gdprCache.updatedPreferences !== 'undefined') {
+        const updatedPreferences = gdprCache.updatedPreferences;
+        const marketingBlocked = parseInt(updatedPreferences.indexOf('marketing')) > -1;
+        if (marketingBlocked) {
+          AWIN.Tracking.Consent.setAdvertiserConsentStatus(false);
+        } else {
+          AWIN.Tracking.Consent.setAdvertiserConsentStatus(true);
+        }
+    }
+  }
+
+  checkConsentForAWIN();
+  
+  window.addEventListener('click', function (e) {
+    if (e.target && typeof e.target.className === 'string' && e.target.className.indexOf('isense-cc-submit-consent') >= 0){
+      checkConsentAfterInteractionForAWIN();
+    }
+  });
+</script>
+
+

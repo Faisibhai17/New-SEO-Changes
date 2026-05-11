@@ -1,0 +1,520 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "disabled": true,
+      "settings": {}
+    },
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "uppercase": true,
+            "show_products_rating": false
+          }
+        },
+        "e431a79e-9c7b-4a53-a79a-0cb918617ecf": {
+          "type": "text",
+          "settings": {
+            "text": "“Daily Staple”",
+            "text_style": "style_body"
+          }
+        },
+        "0b3e272b-c86a-4dba-946c-c6912251371c": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true,
+            "sizing_guide_text": "Sizing guide",
+            "sizing_guide_icon": "ruler",
+            "sizing_guide_page": ""
+          }
+        },
+        "b91d6a8d-64a1-4dfe-ab91-ba3f7cdd6f02": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "See More Colors",
+            "product_list_limit": 5
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_dynamic_checkout": false
+          }
+        },
+        "a260abaa-1c07-4854-9ce1-428164cba737": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "How to Change Your Chalonne Band",
+            "content": "<p>&lcub;insert link from client)</p>",
+            "page": ""
+          }
+        },
+        "4fd23485-293f-46a0-8a4c-34d0e25ea41b": {
+          "type": "share",
+          "settings": {}
+        },
+        "95b7e00a-0453-4eb0-9cf0-1dae84d8b822": {
+          "type": "side_panel",
+          "settings": {
+            "side_panel_1_label": "Free Delivery",
+            "side_panel_1_icon": "truck",
+            "side_panel_1_page": "shipping",
+            "side_panel_2_label": "30 Day Returns",
+            "side_panel_2_icon": "return",
+            "side_panel_2_page": "shipping-returns",
+            "side_panel_3_label": "Reviews",
+            "side_panel_3_icon": "clipboard",
+            "side_panel_3_page": "reviews-2"
+          }
+        },
+        "804cb430-49e4-4839-aed7-e8b571cdb495": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Elevate your attitude…and your Apple Watch",
+            "text_style": "subheading"
+          }
+        },
+        "d4446918-70e4-4174-beda-01f53a9c551b": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "With its sleek, patent leather can add a touch of boldness to your Apple Watch. The high-shine surface reflects light, instantly drawing attention and adding an element of depth. Patent leather is such a stylish and versatile material that matches perfectly with the sleek tech of the Apple Watch.",
+            "text_style": "style_body"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "e431a79e-9c7b-4a53-a79a-0cb918617ecf",
+        "0b3e272b-c86a-4dba-946c-c6912251371c",
+        "variant_picker",
+        "b91d6a8d-64a1-4dfe-ab91-ba3f7cdd6f02",
+        "buy_buttons",
+        "a260abaa-1c07-4854-9ce1-428164cba737",
+        "4fd23485-293f-46a0-8a4c-34d0e25ea41b",
+        "95b7e00a-0453-4eb0-9cf0-1dae84d8b822",
+        "804cb430-49e4-4839-aed7-e8b571cdb495",
+        "d4446918-70e4-4174-beda-01f53a9c551b"
+      ],
+      "settings": {
+        "full_width": false,
+        "enable_sticky_info": true,
+        "enable_sticky_add_to_cart": false,
+        "show_taxes_included": false,
+        "media_layout": "grid",
+        "media_aspect_ratio": "portrait",
+        "display_captions": false,
+        "hide_variants": false,
+        "lightbox": true,
+        "enable_video_looping": false
+      }
+    },
+    "1662552569cce2536d": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 40,
+        "border_separator": false,
+        "border_separator_full": true
+      }
+    },
+    "189261d8-467b-443d-b73f-40c450994694": {
+      "type": "text-with-icons",
+      "blocks": {
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/Untitled_500_x_500_px_9.png",
+            "heading": "Handcrafted in France",
+            "text": "<p>Designed in LA and hand-made in France by the artisans to extraordinarily high standards. </p><p><a href=\"https://chalonne.com/pages/craft\" title=\"https://chalonne.com/pages/craft\"><strong>Learn more.</strong></a></p>"
+          }
+        },
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "stopwatch",
+            "image": "shopify://shop_images/Chalonne_Icons_500_x_500_px_1.png",
+            "heading": "Utmost Quality. Guaranteed",
+            "text": "<p>We stand by our products and offer a 1-year warranty.</p><p><a href=\"/pages/our-guarantee\" title=\"Product Guarantee\">Learn more.</a></p>"
+          }
+        },
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "stopwatch",
+            "image": "shopify://shop_images/Untitled_500_x_500_px_6.png",
+            "heading": "Simple to Switch",
+            "text": "<p>We've made it easy to change your watch band as often as you change your outfit.</p><p><a href=\"https://chalonne.com/blogs/journal/how-to-change-your-apple-watch-band\" title=\"https://chalonne.com/blogs/journal/how-to-change-your-apple-watch-band\"><strong>Learn more.</strong></a></p>"
+          }
+        },
+        "6dea878f-fd93-4b61-bef0-d9a15847f129": {
+          "type": "icon",
+          "settings": {
+            "icon": "heart",
+            "image": "shopify://shop_images/Chalonne_Icons_500_x_500_px_2.png",
+            "heading": "Breast Cancer Research",
+            "text": "<p>For every band sold, a donation is made to the Breast Cancer Research Foundation.</p><p><a href=\"https://chalonne.com/pages/story\" title=\"https://chalonne.com/pages/story\"><strong>Learn more.</strong></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-2",
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-0",
+        "template--15517913481263__189261d8-467b-443d-b73f-40c450994694-1670006998c862a90e-1",
+        "6dea878f-fd93-4b61-bef0-d9a15847f129"
+      ],
+      "settings": {
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": false,
+        "color_bg": "#f5f1eb",
+        "color_heading": "#151515",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16623877721f33fb14": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 35,
+        "spacer_desktop": 35,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "5c2d6698-25cd-449b-a56a-2c70a2f6fa02": {
+      "type": "testimonials",
+      "blocks": {
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-0": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "I love my new bands. The founder of this company is amazing and goes beyond the call to make sure her customers are happy. Unlimited options to personalize your watch band portfolio. ❤️❤️❤️",
+            "author": "Kiki G."
+          }
+        },
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-1": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "The band is amazing! It adds such a luxe feel to my Apple Watch! Thanks so much for your help!",
+            "author": " Lori H. "
+          }
+        },
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-2": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "My total experience was wonderful! I enjoy my new watch band very much",
+            "author": "Christa K."
+          }
+        },
+        "quote_x6Qyyg": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "Beautiful quality watch bands. Love them all. I receive compliments on my bands. They stand out.",
+            "author": "Elizabeth C."
+          }
+        },
+        "quote_eweKD6": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "Beautiful dimensional look. Rich color. Love ❤️ love it!",
+            "author": "Deborah L."
+          }
+        },
+        "quote_9xfKjJ": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "I love the watch band, it is soft and easy to wear. I will purchase other bands. Thank you for giving us a stylish option for our apple watches",
+            "author": "Vanessa M."
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-0",
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-1",
+        "template--15517913481263__5c2d6698-25cd-449b-a56a-2c70a2f6fa02-167000699808b154ee-2",
+        "quote_x6Qyyg",
+        "quote_eweKD6",
+        "quote_9xfKjJ"
+      ],
+      "custom_css": [
+        "ol {border: none !important;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "text_size": "small",
+        "pagination": "dots",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16625458859c68803a": {
+      "type": "apps",
+      "blocks": {
+        "6e12ec04-43ae-4584-a3a7-149795d3108a": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/reviews/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "6e12ec04-43ae-4584-a3a7-149795d3108a"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "image_with_text_ahFFq4": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_MhBMGe": {
+          "type": "subheading",
+          "settings": {
+            "text": "WHAT ARE WOMEN SAYING ABOUT CHALONNE?"
+          }
+        },
+        "heading_UQ88dx": {
+          "type": "heading",
+          "settings": {
+            "text": "\"Style breakthrough\"",
+            "heading_size": "h3"
+          }
+        },
+        "text_zcxM8M": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hundreds of women have already switched-out the standard silicon Apple Watch band for a luxury band that suits their style and personality.</p><p>Remember that luxury watch that completed your look? A Chalonne band transforms the Apple Watch into an elegant accessory.</p><p></p><p>This means you can have all of the tech, without sacrificing style.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_MhBMGe",
+        "heading_UQ88dx",
+        "text_zcxM8M"
+      ],
+      "settings": {
+        "use_video": true,
+        "video": "https://vimeo.com/987290845?share=copy",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "b36c5b97-e0a5-42f1-a999-d8204025d9aa": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "The Chalonne Standard"
+          }
+        },
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "The Ultimate Apple Watch Accessory",
+            "heading_size": "h3"
+          }
+        },
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Founded by Carlye Morgan in 2019, Chalonne was established with the firm belief that consciously sourced fine materials paired with timeless design results in the most sophisticated styles.</p><p>Designed specifically for Apple Watch, our gorgeous bands quickly & seamlessly integrate with all models with a secure and comfortable attachment.</p><p>They're easily switched, to adorn wrists for formal occasions or to add a touch of luxury to everyday looks.</p><p>The luxurious, supple leather construction not only provides durability but also offers exceptional comfort, molding to your wrist & making it a pleasure to wear throughout the day.</p>"
+          }
+        },
+        "2d606841-255c-4cae-8804-bc9e102927ec": {
+          "type": "button",
+          "settings": {
+            "button_text": "Our Story",
+            "button_link": "shopify://pages/story"
+          }
+        },
+        "button_PcaR9D": {
+          "type": "button",
+          "settings": {
+            "button_text": "as seen on",
+            "button_link": "shopify://pages/as-seen-on"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-0",
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-1",
+        "template--15517913481263__b36c5b97-e0a5-42f1-a999-d8204025d9aa-16700090779b6a6d1d-2",
+        "2d606841-255c-4cae-8804-bc9e102927ec",
+        "button_PcaR9D"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/296866d6-0603-4479-820b-6f61be41b320.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "full-width-row",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "8be89d33-e141-4548-a914-914da6c8f86e": {
+      "type": "logo-list",
+      "blocks": {
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-0": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_8.png",
+            "link": ""
+          }
+        },
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-1": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_12.png",
+            "link": ""
+          }
+        },
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-2": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_11.png",
+            "link": ""
+          }
+        },
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-3": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_10.png",
+            "link": ""
+          }
+        },
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-4": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_13.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-0",
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-1",
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-2",
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-3",
+        "template--15517913481263__8be89d33-e141-4548-a914-914da6c8f86e-1670557897e15f4636-4"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "columns": 5,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "409cca06-9fc0-4349-8178-dcc3e8fb4418": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 60,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "17731889091a0d7860": {
+      "type": "apps",
+      "blocks": {
+        "rebuy_personalization_engine_rebuy_widget_D8PXN6": {
+          "type": "shopify://apps/rebuy-personalization-engine/blocks/rebuy-widget/a26ae9b9-933b-40bf-bbc6-bf1220bbc4dc",
+          "settings": {
+            "enabled": true,
+            "id": "276608",
+            "product_id_enabled": true,
+            "collection_id_enabled": false
+          }
+        }
+      },
+      "block_order": [
+        "rebuy_personalization_engine_rebuy_widget_D8PXN6"
+      ],
+      "settings": {}
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Most Loved this Month",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "mobile_swipe": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "ff42b02f-84b7-4c93-b059-0fed851a106d": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script type=\"text/javascript\">\nvar _learnq = _learnq || [];\nfunction addedToCart() {\n  fetch(`${window.location.origin}/cart.js`)\n  .then(res => res.clone().json().then(data => {\n    var cart = {\n      total_price: data.total_price/100,\n      $value: data.total_price/100,\n      total_discount: data.total_discount,\n      original_total_price: data.original_total_price/100,\n      items: data.items\n    }\n    if (item !== 'undefined') {\n      cart = Object.assign(cart, item)\n    }\n    _learnq.push(['track', 'Added to Cart', cart])\n  }))\n} \n(function (ns, fetch) {\n  ns.fetch = function() {\n    const response = fetch.apply(this, arguments);\n    response.then(res => {\n      if (`${window.location.origin}/cart/add.js`\n      \t.includes(res.url)) {\n        \taddedToCart()\n      }\n    });\n    return response\n  }\n}(window, window.fetch))\n$(document).ajaxComplete(function(event, request, settings){\n  if(settings.url == \"/cart/add.js\"){\n      addedToCart()\n  }\n})</script>"
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main-product",
+    "1662552569cce2536d",
+    "189261d8-467b-443d-b73f-40c450994694",
+    "16623877721f33fb14",
+    "5c2d6698-25cd-449b-a56a-2c70a2f6fa02",
+    "16625458859c68803a",
+    "image_with_text_ahFFq4",
+    "b36c5b97-e0a5-42f1-a999-d8204025d9aa",
+    "8be89d33-e141-4548-a914-914da6c8f86e",
+    "409cca06-9fc0-4349-8178-dcc3e8fb4418",
+    "17731889091a0d7860",
+    "product-recommendations",
+    "ff42b02f-84b7-4c93-b059-0fed851a106d"
+  ]
+}

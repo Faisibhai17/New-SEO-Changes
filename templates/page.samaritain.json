@@ -1,0 +1,847 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "68468a02-2a7d-438b-a831-83dadb68271e": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "34e61b17-d8e9-4491-9f46-75af39538c17": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 25,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_VwwYcy": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MTqTFJ": {
+          "type": "heading",
+          "settings": {
+            "text": "Transform Your Apple Watch with the Ultimate Parisian Luxury: Chalonne Bands at La Samaritaine.",
+            "size": "h3"
+          }
+        },
+        "text_naDd4H": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In the heart of Paris, where the world of high fashion converges, your Apple Watch can do more than track time—it can define your style.</p><p>Introducing <strong>Chalonne</strong>, a brand known for merging high-tech innovation with timeless elegance. </p><p></p><p>Now available exclusively at <strong>La Samaritaine</strong>, a historical icon of Parisian luxury.</p><p></p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_wrex4J": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_MTqTFJ",
+        "text_naDd4H",
+        "button_wrex4J"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_overlay_AkHzn9": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_UGLegM": {
+          "type": "heading",
+          "settings": {
+            "text": "Bracelets Apple Watch de Luxe",
+            "heading_size": "h1"
+          }
+        },
+        "button_397K9c": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UGLegM",
+        "button_397K9c"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "image": "shopify://shop_images/Screenshot_2024-10-28_at_18.10.25.png",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-450",
+        "content_width": "small",
+        "content_position": "bottom-center",
+        "text_alignment": "center",
+        "overlay_opacity": 30,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16616191162185f622": {
+      "type": "rich-text",
+      "blocks": {
+        "6e9e4230-2f58-4d56-809d-11ff7f469f06": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Transform Your Apple Watch with the Ultimate Parisian Luxury: Chalonne Bands at La Samaritaine.",
+            "size": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "6e9e4230-2f58-4d56-809d-11ff7f469f06"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16623736356fb1e92f": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 25,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "1820e726-0294-49e9-9f77-af843a939581": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913251887__1820e726-0294-49e9-9f77-af843a939581-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "How does it work?",
+            "heading_size": "h4"
+          }
+        },
+        "subheading_c4q89W": {
+          "type": "subheading",
+          "settings": {
+            "text": "Bracelets Apple Watch de Luxe"
+          }
+        },
+        "d512dce4-0776-417b-bb03-1779c80d92c3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In the heart of Paris, where the world of high fashion converges, your Apple Watch can do more than track time—it can define your style.</p><p>Introducing <strong>Chalonne</strong>, a brand known for merging high-tech innovation with timeless elegance. </p><p></p><p>Now available exclusively at <strong>La Samaritaine</strong>, a historical icon of Parisian luxury.</p><p></p>"
+          }
+        },
+        "6bd4eca2-0715-44c4-b596-397e2239066e": {
+          "type": "space",
+          "settings": {
+            "height": 50
+          }
+        },
+        "228d76f0-bbf4-4fd6-8ab4-5cb08bf5f1eb": {
+          "type": "space",
+          "settings": {
+            "height": 20
+          }
+        },
+        "7de13853-1fc2-423f-b1fc-7d9c7563b5ed": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Still have questions?"
+          }
+        },
+        "8e6a0e4f-4bb5-49f6-b8fd-b529b9605269": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>If you still have questions please contact us at affiliates@chalonne.com<span style=\"text-decoration:underline\">,</span> and we will get right back to you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913251887__1820e726-0294-49e9-9f77-af843a939581-heading-1",
+        "subheading_c4q89W",
+        "d512dce4-0776-417b-bb03-1779c80d92c3",
+        "6bd4eca2-0715-44c4-b596-397e2239066e",
+        "228d76f0-bbf4-4fd6-8ab4-5cb08bf5f1eb",
+        "7de13853-1fc2-423f-b1fc-7d9c7563b5ed",
+        "8e6a0e4f-4bb5-49f6-b8fd-b529b9605269"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Ari_Roth_91FE6945-3591-43C7-BDAB-5B18AFF64996.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "large",
+        "desktop_image_width": "small",
+        "section_width": "full-width-row",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "e8305697-3c4e-4294-80fd-0f7b9fc9d12d": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        },
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Handcrafted in France, each Chalonne band is designed to enhance the Apple Watch experience, turning a functional device into a true fashion statement. </p><p></p><p>With meticulous attention to detail, the finest leathers, and the unmistakable touch of French craftsmanship, Chalonne bands offer unparalleled comfort, sophistication, and versatility.</p><p>Whether you're strolling by the Seine, attending a soirée, or simply savoring a café in Le Marais, <strong>Chalonne</strong> elevates your look with ease. </p><p>Switch effortlessly from day to night, from casual to couture—all with one elegant accessory.</p><p></p><p><strong>Experience Chalonne. Because your watch should be as extraordinary as you.</strong></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-heading-1",
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-button-1",
+        "template--15517913251887__e8305697-3c4e-4294-80fd-0f7b9fc9d12d-text-1"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_QxpkKG": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_XAGqrE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Find us now at <strong>La Samaritaine</strong> on the 2nd floor, Watches & Jewelry. </p><p>This limited-time showcase, in the heart of Paris near the Louvre, offers the perfect opportunity to discover why discerning women around the world choose Chalonne.</p><p><strong>9 rue de la Monnaie, 75001 Paris.</strong></p><p></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_XAGqrE"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Samitaine_dept_store.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662373455c24650d9": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 30,
+        "spacer_desktop": 15,
+        "border_separator": true,
+        "border_separator_full": true
+      }
+    },
+    "55367a10-6c7f-40d2-8383-1c27fae9f1a4": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-heading-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Become a Chalonne Affiliate",
+            "size": "h3"
+          }
+        },
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When you join Chalonne’s Affiliate Program you will have access to a range of banners and unique tracking links that may be placed within your website, blog, social media posts or email. When a user clicks on one of those links, they will be brought to Chalonne’s website, and their activity will be tracked by the <a href=\"https://www.shareasale.com/info/\" target=\"_blank\"><span style=\"text-decoration:underline\">ShareASale</span></a> platform.  </p><p>For each sale made through your links, a commission will be earned based on your commission level. </p><p></p>",
+            "size": "text-size-regular"
+          }
+        },
+        "a8257801-2eda-4667-9b00-a1a8a16f9a4f": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "How much do I earn?",
+            "size": "h4"
+          }
+        },
+        "112e5a36-a3a1-4e69-b479-9db7e8536aeb": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>The Chalonne Affiliate Program is managed via the <a href=\"https://www.shareasale.com/info/\" target=\"_blank\"><span style=\"text-decoration:underline\">ShareASale</span></a> platform.  </p><p>Commissions start at 10% of sales </p><p>All sales you make are tracked for 30 days. </p><p>Payments are made monthly net 30 for the previous month. </p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Join Now",
+            "link": "https://www.shareasale.com/shareasale.cfm?merchantID=94021",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-subheading-1",
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-heading-1",
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-text-1",
+        "a8257801-2eda-4667-9b00-a1a8a16f9a4f",
+        "112e5a36-a3a1-4e69-b479-9db7e8536aeb",
+        "template--15517913251887__55367a10-6c7f-40d2-8383-1c27fae9f1a4-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "426fb794-7930-4d73-a503-3e68283c146e": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Add a tagline"
+          }
+        },
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_size": "h1-xlarge"
+          }
+        },
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-text-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_size": "medium"
+          }
+        },
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-subheading-1",
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-heading-1",
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-text-1",
+        "template--15517913251887__426fb794-7930-4d73-a503-3e68283c146e-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "image": "shopify://shop_images/cafl9xhe.png",
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-350",
+        "content_width": "medium",
+        "content_position": "bottom-center",
+        "text_alignment": "center",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "c9bfc4c9-a2aa-49a0-8920-c58588cbe28a": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "tagline"
+          }
+        },
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-heading-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Become a Chalonne Affiliate",
+            "heading_size": "h4"
+          }
+        },
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When you join Chalonne’s Affiliate Program you will have access to a range of banners and unique tracking links that may be placed within your website, blog, social media posts or email. When a user clicks on one of those links, they will be brought to Chalonne’s website, and their activity will be tracked by the <a href=\"https://www.shareasale.com/info/\" target=\"_blank\"><span style=\"text-decoration:underline\">ShareASale</span></a> platform.  </p><p>For each sale made through your links, a commission will be earned based on your commission level. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-subheading-1",
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-heading-1",
+        "template--15517913251887__c9bfc4c9-a2aa-49a0-8920-c58588cbe28a-text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "full-width-row",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662373200967c613c": {
+      "type": "rich-text",
+      "blocks": {
+        "48c86247-a4e6-48fc-8438-52bfbed8c0a1": {
+          "type": "subheading",
+          "settings": {
+            "text": "let's connect"
+          }
+        },
+        "05722c02-ce4f-461f-a041-3e159cddb760": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>@chalonne.la </strong>on Instagram and TikTok</p>",
+            "size": "text-size-small"
+          }
+        }
+      },
+      "block_order": [
+        "48c86247-a4e6-48fc-8438-52bfbed8c0a1",
+        "05722c02-ce4f-461f-a041-3e159cddb760"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166161901464a25e50": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "2fab021a-1e4d-4e86-82ae-6e0ea46eb5e8": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_size": "h1-xlarge"
+          }
+        },
+        "3a75ea53-d411-4b2d-8e7d-2b83b0dd2bc3": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_size": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "2fab021a-1e4d-4e86-82ae-6e0ea46eb5e8",
+        "3a75ea53-d411-4b2d-8e7d-2b83b0dd2bc3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "image": "shopify://shop_images/201019_Chalonne_1152.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-350",
+        "content_width": "small",
+        "content_position": "middle-center",
+        "text_alignment": "center",
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16618593470c5f63bd": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "865fb091-83db-46e7-a020-319b6086f4fb": {
+          "type": "subheading",
+          "settings": {
+            "text": "Add a tagline"
+          }
+        },
+        "9e21a12c-1d1a-4d95-b396-8e81fad37c30": {
+          "type": "heading",
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_size": "h1-xlarge"
+          }
+        },
+        "850e42d5-8f04-4395-92d8-208e7cf24eb1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_size": "medium"
+          }
+        },
+        "baa48f62-cde3-466c-9436-e106114464af": {
+          "type": "space",
+          "settings": {
+            "height": 16
+          }
+        },
+        "ae255598-4fbf-4e23-ab04-fcc1cb5921d9": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "865fb091-83db-46e7-a020-319b6086f4fb",
+        "9e21a12c-1d1a-4d95-b396-8e81fad37c30",
+        "850e42d5-8f04-4395-92d8-208e7cf24eb1",
+        "baa48f62-cde3-466c-9436-e106114464af",
+        "ae255598-4fbf-4e23-ab04-fcc1cb5921d9"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_width": "medium",
+        "content_position": "middle-center",
+        "text_alignment": "center",
+        "overlay_opacity": 40,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166161906436c7d4d0": {
+      "type": "scrolling-text",
+      "blocks": {
+        "9d9e8f37-9405-41c0-8aae-b12e2e7dd931": {
+          "type": "text",
+          "settings": {
+            "text": "Add campaign text here.",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "50d83a95-0dc5-4ace-8d1c-18046a217345": {
+          "type": "text",
+          "settings": {
+            "text": "Add campaign text here.",
+            "link": "",
+            "outline_text": true
+          }
+        },
+        "d2138bca-4d73-4683-9ae9-808ad1af92c2": {
+          "type": "text",
+          "settings": {
+            "text": "Add campaign text here.",
+            "link": "",
+            "outline_text": false
+          }
+        },
+        "115e268e-6975-40d3-800b-7d36f8f8695a": {
+          "type": "text",
+          "settings": {
+            "text": "Add campaign text here.",
+            "link": "",
+            "outline_text": true
+          }
+        }
+      },
+      "block_order": [
+        "9d9e8f37-9405-41c0-8aae-b12e2e7dd931",
+        "50d83a95-0dc5-4ace-8d1c-18046a217345",
+        "d2138bca-4d73-4683-9ae9-808ad1af92c2",
+        "115e268e-6975-40d3-800b-7d36f8f8695a"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "height-auto",
+        "direction": "left",
+        "speed": "50s",
+        "text_size": 60,
+        "image_size": "large",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1661619131dc23111f": {
+      "type": "text-with-icons",
+      "blocks": {
+        "85dedff8-e727-4bc5-b7b9-bf6c8202f00a": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "heading": "Heading",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>"
+          }
+        },
+        "dc94c45c-2e32-4720-a11a-8da56770b0dc": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "heading": "Heading",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>"
+          }
+        },
+        "439272b3-4b0f-46fb-b6d8-83b4291c83ef": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "heading": "Heading",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>"
+          }
+        },
+        "d55297c4-70e0-4117-aa0f-91a4f3cfad96": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "heading": "Heading",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "85dedff8-e727-4bc5-b7b9-bf6c8202f00a",
+        "dc94c45c-2e32-4720-a11a-8da56770b0dc",
+        "439272b3-4b0f-46fb-b6d8-83b4291c83ef",
+        "d55297c4-70e0-4117-aa0f-91a4f3cfad96"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "medium",
+        "mobile_swipe": true,
+        "color_bg": "#ffffff",
+        "color_heading": "#151515",
+        "color_text": "#103a3a",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1661619177029ffd60": {
+      "type": "gallery",
+      "blocks": {
+        "f163c0af-1f8c-4f61-81b0-39eda897151b": {
+          "type": "image",
+          "settings": {
+            "subheading": "Add a tagline",
+            "title": "Column",
+            "text": "Pair text with an image to focus on your chosen image",
+            "link_label": "Explore",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "4cda1857-d6d6-4bad-9afc-d77dafb5a416": {
+          "type": "image",
+          "settings": {
+            "subheading": "Add a tagline",
+            "title": "Column",
+            "text": "Pair text with an image to focus on your chosen image",
+            "link_label": "Explore",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "314e4f85-f93a-40c2-b4e4-46779614c8ba": {
+          "type": "image",
+          "settings": {
+            "subheading": "Add a tagline",
+            "title": "Column",
+            "text": "Pair text with an image to focus on your chosen image",
+            "link_label": "Explore",
+            "link": "",
+            "use_text_button": false
+          }
+        }
+      },
+      "block_order": [
+        "f163c0af-1f8c-4f61-81b0-39eda897151b",
+        "4cda1857-d6d6-4bad-9afc-d77dafb5a416",
+        "314e4f85-f93a-40c2-b4e4-46779614c8ba"
+      ],
+      "disabled": true,
+      "settings": {
+        "columns_desktop": 2,
+        "section_width": "full-width-row-full",
+        "mobile_swipe": false,
+        "image_ratio": "square",
+        "content_position": "middle-center",
+        "text_alignment": "center",
+        "column_spacing": "small",
+        "heading_size": "h3",
+        "overlay_color": "#000000",
+        "overlay_opacity": 40,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_nXQEK4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AWrYLN": {
+          "type": "heading",
+          "settings": {
+            "text": "Shop online",
+            "size": "h3"
+          }
+        },
+        "text_yQcAa9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our selection of luxury bands available for delivery to France</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_pBEFYw": {
+          "type": "button",
+          "settings": {
+            "link_label": "browse the store",
+            "link": "shopify://collections/all",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_AWrYLN",
+        "text_yQcAa9",
+        "button_pBEFYw"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "68468a02-2a7d-438b-a831-83dadb68271e",
+    "34e61b17-d8e9-4491-9f46-75af39538c17",
+    "rich_text_VwwYcy",
+    "image_with_text_overlay_AkHzn9",
+    "16616191162185f622",
+    "16623736356fb1e92f",
+    "1820e726-0294-49e9-9f77-af843a939581",
+    "e8305697-3c4e-4294-80fd-0f7b9fc9d12d",
+    "image_with_text_QxpkKG",
+    "1662373455c24650d9",
+    "55367a10-6c7f-40d2-8383-1c27fae9f1a4",
+    "426fb794-7930-4d73-a503-3e68283c146e",
+    "c9bfc4c9-a2aa-49a0-8920-c58588cbe28a",
+    "1662373200967c613c",
+    "166161901464a25e50",
+    "16618593470c5f63bd",
+    "166161906436c7d4d0",
+    "1661619131dc23111f",
+    "1661619177029ffd60",
+    "rich_text_nXQEK4"
+  ]
+}

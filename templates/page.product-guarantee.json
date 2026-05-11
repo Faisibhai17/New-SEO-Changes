@@ -1,0 +1,1091 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_WqrkUd": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DKG8RP": {
+          "type": "heading",
+          "settings": {
+            "text": "Product Guarantee",
+            "size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DKG8RP"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "rich_text_aWwr7U": {
+      "type": "rich-text",
+      "blocks": {
+        "text_H3qbCC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We stand by our products and offer a 1-year warranty where we’ll replace your band in case of a manufacturing defect with the leather. So if the band fails during regular use within one year of purchase, we will replace it. If the metal hardware (connector and buckle) fails for some reason, we will repair it at no charge for the life of the band. </p><p>This guarantee does not cover normal wear and tear for edge paint or natural fur bands, which are prone to shedding especially on the edges. Products damaged by misuse, negligence, improper care or repetitive abuse of our guarantee may limit coverage. </p><h3>Repairs</h3><p>Each Chalonne band is carefully crafted with attention to quality. Despite this, with daily wear, your band may need to be repaired. If you’d like to send us your band for a wear and tear repair or refresh, please send photos and requirements to hello@chalonnebands.com and our Customer Service department will be happy to help. Unless deemed a defect of fabrication in creating the piece, repair costs are the responsibility of the customer. Please see our Product Care section to ensure your band is being handled and worn with care, which will extend the life of the product.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "text_H3qbCC"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "373ff3f1-8c6d-4881-ba55-5b417d255da7": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__373ff3f1-8c6d-4881-ba55-5b417d255da7-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "best watch bands"
+          }
+        },
+        "template--15552455311407__373ff3f1-8c6d-4881-ba55-5b417d255da7-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I just received my second 2nd band from you! The bands are gorgeous, well made and extremely comfortable! Best bands ever…I know they are a bit pricey but worth every penny! Very happy!</p><p>- Susan G.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__373ff3f1-8c6d-4881-ba55-5b417d255da7-16748628920fa6fde2-0",
+        "template--15552455311407__373ff3f1-8c6d-4881-ba55-5b417d255da7-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Insanely Gorgeous"
+          }
+        },
+        "template--15552455311407__ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I couldn’t be happier with my Chalonne strap! I was always a big fan of the apple watch and I wear mine everyday. However, they look too sporty for a going out outfit, so I always switch it to another watch when I dress up. I’m soooo happy I found this brand, as their straps are insanely gorgeous, super high quality, and most importantly: fit my most elegant dresses and my finest jewelry.</p><p> - Bianca B.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3-16748628920fa6fde2-0",
+        "template--15552455311407__ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "a0a68c3a-e695-4b75-9482-494b6112e0cb": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "3462d220-3509-469e-a482-cd9424293e68": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__3462d220-3509-469e-a482-cd9424293e68-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "A Must Have For All Apple Watch Users"
+          }
+        },
+        "template--15552455311407__3462d220-3509-469e-a482-cd9424293e68-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love my Chalonne apple watch band -- gone are the days when our apple watch doesn't become a fashion statement. I switched out my original apple band for my Chalonne band and love the effortless style upgrade! A must have for all apple watch users.</p><p>- Jessica G.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__3462d220-3509-469e-a482-cd9424293e68-16748628920fa6fde2-0",
+        "template--15552455311407__3462d220-3509-469e-a482-cd9424293e68-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "f7340e4d-b403-49f6-a559-d71f12580207": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "d39c744d-ae42-4afb-a497-59d7a3c79d34": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__d39c744d-ae42-4afb-a497-59d7a3c79d34-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "I Got So Many Compliments"
+          }
+        },
+        "template--15552455311407__d39c744d-ae42-4afb-a497-59d7a3c79d34-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In love with their craftsmanship! Such a stylish strap, I got so many compliments! Thinking to have another one to match with my going out outfits!</p><p>- Nataliya N.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__d39c744d-ae42-4afb-a497-59d7a3c79d34-16748628920fa6fde2-0",
+        "template--15552455311407__d39c744d-ae42-4afb-a497-59d7a3c79d34-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "245681f7-6598-4fe6-bb48-6bfd9cb2a099": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "7dccdec5-cce0-4b8f-886f-bdd5a72eabd4": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__7dccdec5-cce0-4b8f-886f-bdd5a72eabd4-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Statement Strap"
+          }
+        },
+        "template--15552455311407__7dccdec5-cce0-4b8f-886f-bdd5a72eabd4-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I recently purchased the Timbavati watch band and it's absolutely spectacular! It was a little large for my wrist size wise, and the customer service department helped me get additional holes punched into it for a perfect fit. Excellent quality item and exceptional customer service!</p><p>- Maddie H.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__7dccdec5-cce0-4b8f-886f-bdd5a72eabd4-16748628920fa6fde2-0",
+        "template--15552455311407__7dccdec5-cce0-4b8f-886f-bdd5a72eabd4-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "e50aa21e-5538-4340-9687-fc6860bbcc24": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "b1cb22f1-8c74-487f-b6b2-23a16bc31b4c": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__b1cb22f1-8c74-487f-b6b2-23a16bc31b4c-16748628920fa6fde2-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Exceptional Customer Service"
+          }
+        },
+        "template--15552455311407__b1cb22f1-8c74-487f-b6b2-23a16bc31b4c-16748628920fa6fde2-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I recently purchased the Timbavati watch band and it's absolutely spectacular! It was a little large for my wrist size wise, and the customer service department helped me get additional holes punched into it for a perfect fit. Excellent quality item and exceptional customer service!</p><p>- Stephani G.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__b1cb22f1-8c74-487f-b6b2-23a16bc31b4c-16748628920fa6fde2-0",
+        "template--15552455311407__b1cb22f1-8c74-487f-b6b2-23a16bc31b4c-16748628920fa6fde2-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "2f14d37b-e5a2-446f-b9a7-2c619fda64e0": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_22.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Fashion Watchbands for Wearables</p>",
+            "link_label": "Read It",
+            "link": "https://wwd.com/business-news/markets/chalonne-fashion-watchbands-1203335901/"
+          }
+        },
+        "cb1e2885-519d-4017-b397-03fbcc409485": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/35.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell and Chalonne celebrate the launch of its French hand-crafted luxury bands for Apple Watch</p>",
+            "link_label": "Read It",
+            "link": "https://www.eonline.com/photos/204/party-pics-hollywood/page/2"
+          }
+        },
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_6.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://extratv.com/photos/image_jpg_20221013_db617d57454d447e995561eca217094f/"
+          }
+        },
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_21.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://people.com/celebrity/star-tracks-wednesday-october-19-2022/"
+          }
+        },
+        "94edf012-3214-421c-b975-de01bec61728": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_20.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chani Jindal wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Elle-Article.pdf?v=1670427494"
+          }
+        },
+        "e293fc43-6577-4c10-bdf9-af918723a346": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_23.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://www.usmagazine.com/hot-pics/"
+          }
+        },
+        "bfe6c4e4-c870-4604-9e95-b7eebc6e355c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_16.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Joins the Fight Against Breast Cancer</p>",
+            "link_label": "Read It",
+            "link": "https://markets.businessinsider.com/news/stocks/chalonne-joins-the-fight-against-breast-cancer-1031271485"
+          }
+        },
+        "f2bd85a9-4d95-454d-bfe3-10468564409c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/32.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Annabelle Kajbaf wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://bazaarvietnam.vn/nhan-vat/annabelle-kajbaf-a-decade-in-the-international-journalism-industry/"
+          }
+        },
+        "395c6588-bbed-4351-af2d-aea24fe06113": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_17.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>All In The Details </p>",
+            "link_label": "Read It",
+            "link": "https://digital.modernluxury.com/publication/?m=3624&i=759806&p=26&ver=html5"
+          }
+        },
+        "35968953-8a71-4bd2-a48a-fcd5bc060a30": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/21.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Female Founders: Carlye Morgan Of Chalonne On The Five Things You Need To Thrive and Succeed as a Woman Founder</p>",
+            "link_label": "Read It",
+            "link": "https://medium.com/authority-magazine/female-founders-carlye-morgan-of chalonne-on-the-five-things-you-need-to-thrive-and-succeed-as-a-4a7ef7a8388d"
+          }
+        },
+        "9e7e41c8-fe0e-4fbe-a134-ad1a85c0aa33": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/23.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>19 Tangible Ways to Make Social Impact Part of Your Business Model</p>",
+            "link_label": "Read It",
+            "link": "https://www.nasdaq.com/articles/19-tangible-ways-to-make-social-impact-part-of-your-business-model"
+          }
+        },
+        "f2b48316-1625-411b-935a-bad5df7528fa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/24.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Doing Too Much Led To Work Exhaustion- Here’s How I Bounced Back</p>",
+            "link_label": "Read It",
+            "link": "https://www.createcultivate.com/blog/work-exhaustion/"
+          }
+        },
+        "28111a61-4bd0-4413-8e08-01f863ddbc55": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2022-11-22T164721.226.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet our Mentor: Caryle Morgan at Chalonne </p>",
+            "link_label": "Read It",
+            "link": "https://blogs.newschool.edu/tnschangemakers/2022/08/meet-our-mentor-carlye-morgan-chalonne/"
+          }
+        },
+        "d90bd261-3d70-41ac-a81b-eb020b62317f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/25.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>High-Achieving Women on How Exactly They Structure Their Days</p>",
+            "link_label": "Read It",
+            "link": "https://www.blogher.com/living/high-achieving-women-on-how-exactly-they-structure-their-days-35776/"
+          }
+        },
+        "ee3ccc55-3081-477d-b42a-cc38344a82b1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/36.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Joins the Fight Against Breast Cancer</p>",
+            "link_label": "Read It",
+            "link": "https://www.yahoo.com/now/chalonne-joins-fight-against-breast-190000303.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAJj7n7VYX0MgABC9D0Lhf7mVMHJRyfay1OyXjv31YKKBsYQgXX2zvSV2QfTJbOzC9m93F_29TM8UV8PknvFxIQtlxrWsYLnzDO5yuIhizfkx83wrgR1MG2NmDpVwmKU8zCo7O2HJBUDL4BW3fpJS-XhjShZ3v51MctwEAUdVe8PC"
+          }
+        },
+        "189447d6-60b6-48b3-a06e-00f078225f6f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/26.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan</p>",
+            "link_label": "Read It",
+            "link": "https://canvasrebel.com/meet-carlye-morgan/"
+          }
+        },
+        "b8967dfe-eedf-483a-9700-f8dfeedf424a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/27.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>The 50+ Best Tech Gift Ideas for Everyone</p>",
+            "link_label": "Read It",
+            "link": "https://www.hollywoodreporter.com/lifestyle/shopping/best-tech-gifts-1234948243/"
+          }
+        },
+        "286bc346-d01e-4959-a361-9f2f6e502e0c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/28.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>How To Increase Engagement Through Video Marketing</p>",
+            "link_label": "Read It",
+            "link": "https://www.forbes.com/sites/jiawertz/2022/10/30/how-to-increase-engagement-through-video-marketing/?sh=10e69cb2304a"
+          }
+        },
+        "3d3a917a-1017-4865-9bcc-94bc15673080": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/29.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Work-life balance: how to be a successful and happy woman at the same time.</p>",
+            "link_label": "Read It",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Marie_Claire_Holland.pdf?v=1670427497"
+          }
+        },
+        "40b42463-05d9-4aa6-aa09-007bfa0ee27c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/31.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chani Jindal wears Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Chani_Jindal_Like_a_Lion.jpg?v=1670427486"
+          }
+        },
+        "c7308ffb-01a9-4e4e-9110-9a52bad76e15": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/30.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell, stopping<br/>by Chalonne’s launch of its<br/>French, handcrafted luxury<br/>Apple Watch bands</p>",
+            "link_label": "Read It",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489"
+          }
+        },
+        "b5cb1bd2-f4f2-4a45-92ac-194cd0831c4b": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/33.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p></p>",
+            "link_label": "Read It",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Shoutout_LA_800_x_200_px.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan: Founder, CEO of Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://shoutoutla.com/meet-carlye-morgan-founder-ceo-of-chalonne/"
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2022-11-22T130757.756.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Luxury Gift Guide: VUE Magazine’s Top Gifts for 2021</p>",
+            "link_label": "Read It",
+            "link": "https://vuenj.com/luxury-gift-guide-vue-magazines-top-gifts-for-2021/"
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Who Runs The World? These Female Founded Brands Are Perfect For Your Holiday Gifts</p>",
+            "link_label": "Read It",
+            "link": "https://www.thequalityedit.com/articles/female-founded-holiday-gift-guide"
+          }
+        },
+        "6e091548-5a14-4998-8b00-201aea003f20": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_1.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>The 2021 Holiday Luxe List</p>",
+            "link_label": "Read It",
+            "link": "https://bellamag.co/the-2021-holiday-luxe-list/"
+          }
+        },
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_3.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Home Is Where The Heart Is... Holiday 2021 Gift Guide</p>",
+            "link_label": "Read It",
+            "link": "https://destinationluxury.com/home-heart-is-holidays-2021/"
+          }
+        },
+        "7b5c9868-8444-4d40-add1-1cd1bef8ed49": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_4.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Fabulous People: Carlye Morgan</p>",
+            "link_label": "Read It",
+            "link": "https://fabulouscalifornia.com/fabulous-people/fabulous-people-carlye-morgan/"
+          }
+        },
+        "4cd8073e-0fdc-4800-b3b2-21ca624d8da6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_5.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Gift ideas for the traveler in your life</p>",
+            "link_label": "Read It",
+            "link": "https://www.sfexaminer.com/culture/holiday-gift-ideas-for-the-traveler-in-your-life/article_967fbb0c-c326-586e-890c-e36227c49fb0.html"
+          }
+        },
+        "90b853f1-42e3-4af3-9b9d-1e6bcf89b2d4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_7.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan of Chalonne in Bel-Air</p>",
+            "link_label": "Read It",
+            "link": "http://voyagela.com/interview/meet-carlye-morgan-chalonne-bel-air/"
+          }
+        },
+        "14b1b368-379d-45d9-9f72-ab526edd128c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_8.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Best gift ideas and trends for Valentine’s Day</p>",
+            "link_label": "Read It",
+            "link": "https://mydigitalpublication.com/publication/frame.php?i=648333&p=18&pn=&ver=html5"
+          }
+        },
+        "79a06754-239c-4f2b-ba6f-c57f0def205f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_9.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>A fashionable statement: Apple Insider gets hand on with the meticulous craftsmanship of Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://appleinsider.com/articles/19/07/01/hands-on-with-chalonnes-1700-luxury-apple-watch-band"
+          }
+        },
+        "612378b9-3782-43d8-a04c-29a61e3d4263": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_10.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Calling all fashionistas! Feel like a French girl in Chalonne’s elegant style and practical function</p>",
+            "link_label": "Read It",
+            "link": "https://thelafashion.com/2019/07/24/feel-like-french-girl-chalonne-luxury-watch-straps/"
+          }
+        },
+        "15edc17c-d233-47a2-ac9f-46c5eed71327": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_11.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>A true upgrade for the tech-minded enthusiast</p>",
+            "link_label": "Read It",
+            "link": "https://instoremag.com/a-luxury-watch-strap-for-apple-watches-a-patented-ring-that-wont-spin-and-more-opening-lines-for-august/"
+          }
+        },
+        "478651bf-62ff-4b8e-ba05-5f18d341cd40": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_12.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Introduces a Collection of Ultra-Premium Apple Watch Straps</p>",
+            "link_label": "Read It",
+            "link": "https://luxexpose.com/chalonne-introduces-a-collection-of-ultra-premium-apple-watch-straps/"
+          }
+        },
+        "3feb5fab-1a99-4836-996e-2d544d091c7d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_13.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Charitable Luxury Watch Straps</p>",
+            "link_label": "",
+            "link": "https://www.trendhunter.com/trends/luxury-watch-straps"
+          }
+        },
+        "27bf4080-44b4-484e-b15d-8dab444a1a48": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_8.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Launches First of a Kind Apple Watch Straps</p>",
+            "link_label": "Read It",
+            "link": "http://www.mannpublications.com/fashionmannuscript/2019/05/19/chalonne-launches-first-of-a-kind-apple-watch-straps/"
+          }
+        },
+        "53c8dfd4-141e-4ee8-a69d-808a079a2b1c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_14.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>One of the more exciting companies I’ve heard of in years</p>",
+            "link_label": "Read It",
+            "link": "https://parade.com/547261/michellehaag/last-minute-valentines-day-gifts-that-make-you-seem-thoughtful/"
+          }
+        },
+        "06f56397-fc95-4c18-bbec-a531c3f1f46c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_25.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne brings a new definition of luxury in Hollywood at Wear the future</p>",
+            "link_label": "Read It",
+            "link": "https://ktla.com/business/press-releases/ein-presswire/606011685/chalonne-brings-a-new-definition-of-luxury-in-hollywood-at-wear-the-future/"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-0",
+        "cb1e2885-519d-4017-b397-03fbcc409485",
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a",
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d",
+        "94edf012-3214-421c-b975-de01bec61728",
+        "e293fc43-6577-4c10-bdf9-af918723a346",
+        "bfe6c4e4-c870-4604-9e95-b7eebc6e355c",
+        "f2bd85a9-4d95-454d-bfe3-10468564409c",
+        "395c6588-bbed-4351-af2d-aea24fe06113",
+        "35968953-8a71-4bd2-a48a-fcd5bc060a30",
+        "9e7e41c8-fe0e-4fbe-a134-ad1a85c0aa33",
+        "f2b48316-1625-411b-935a-bad5df7528fa",
+        "28111a61-4bd0-4413-8e08-01f863ddbc55",
+        "d90bd261-3d70-41ac-a81b-eb020b62317f",
+        "ee3ccc55-3081-477d-b42a-cc38344a82b1",
+        "189447d6-60b6-48b3-a06e-00f078225f6f",
+        "b8967dfe-eedf-483a-9700-f8dfeedf424a",
+        "286bc346-d01e-4959-a361-9f2f6e502e0c",
+        "3d3a917a-1017-4865-9bcc-94bc15673080",
+        "40b42463-05d9-4aa6-aa09-007bfa0ee27c",
+        "c7308ffb-01a9-4e4e-9110-9a52bad76e15",
+        "b5cb1bd2-f4f2-4a45-92ac-194cd0831c4b",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3",
+        "6e091548-5a14-4998-8b00-201aea003f20",
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5",
+        "7b5c9868-8444-4d40-add1-1cd1bef8ed49",
+        "4cd8073e-0fdc-4800-b3b2-21ca624d8da6",
+        "90b853f1-42e3-4af3-9b9d-1e6bcf89b2d4",
+        "14b1b368-379d-45d9-9f72-ab526edd128c",
+        "79a06754-239c-4f2b-ba6f-c57f0def205f",
+        "612378b9-3782-43d8-a04c-29a61e3d4263",
+        "15edc17c-d233-47a2-ac9f-46c5eed71327",
+        "478651bf-62ff-4b8e-ba05-5f18d341cd40",
+        "3feb5fab-1a99-4836-996e-2d544d091c7d",
+        "27bf4080-44b4-484e-b15d-8dab444a1a48",
+        "53c8dfd4-141e-4ee8-a69d-808a079a2b1c",
+        "06f56397-fc95-4c18-bbec-a531c3f1f46c"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "22b79fe4-9a91-4908-ba4d-1efe62898ed1": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__22b79fe4-9a91-4908-ba4d-1efe62898ed1-16748699510e8a5c1b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Elegant and Timeless"
+          }
+        },
+        "template--15552455311407__22b79fe4-9a91-4908-ba4d-1efe62898ed1-16748699510e8a5c1b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a longtime fan of Apple Watches, I haven't been able to find a stylish band that I love -- until I discovered Chalonne. If you're looking for something elegant and timeless, then you'll love this brand.</p><p>- Kara P.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__22b79fe4-9a91-4908-ba4d-1efe62898ed1-16748699510e8a5c1b-0",
+        "template--15552455311407__22b79fe4-9a91-4908-ba4d-1efe62898ed1-16748699510e8a5c1b-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "125d7659-97d1-4fe4-9d48-857774905ebb": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "d2b0d2fe-9ba5-4214-a6a6-c77cade99021": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__d2b0d2fe-9ba5-4214-a6a6-c77cade99021-16748699510e8a5c1b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Gift"
+          }
+        },
+        "template--15552455311407__d2b0d2fe-9ba5-4214-a6a6-c77cade99021-16748699510e8a5c1b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For the holiday's I purchased the Timbavati watch band for my wife. She couldn't be happier to finally be able to customize her Apple watch with an accessory that matches her fierce personality. The quality is excellent and the customer service was exceptional!</p><p>- Vlad L.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__d2b0d2fe-9ba5-4214-a6a6-c77cade99021-16748699510e8a5c1b-0",
+        "template--15552455311407__d2b0d2fe-9ba5-4214-a6a6-c77cade99021-16748699510e8a5c1b-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "03a01d9e-f31c-438f-aa11-3baa6449cc28": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "1913f268-babf-4b5a-90f0-63f9498bacc7": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__1913f268-babf-4b5a-90f0-63f9498bacc7-16748699510e8a5c1b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Quality"
+          }
+        },
+        "template--15552455311407__1913f268-babf-4b5a-90f0-63f9498bacc7-16748699510e8a5c1b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Great quality Apple watch bands! So much more elegant in person. I highly recommend you treat yourself to a Chalonne band. </p><p>- Jessica H.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__1913f268-babf-4b5a-90f0-63f9498bacc7-16748699510e8a5c1b-0",
+        "template--15552455311407__1913f268-babf-4b5a-90f0-63f9498bacc7-16748699510e8a5c1b-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "ff8b05cc-b933-4230-86f2-4fd89264bf51": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "e90318cb-f96f-44b3-ac19-563a98a5b5a2": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__e90318cb-f96f-44b3-ac19-563a98a5b5a2-16748699510e8a5c1b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "A Touch of Luxury"
+          }
+        },
+        "template--15552455311407__e90318cb-f96f-44b3-ac19-563a98a5b5a2-16748699510e8a5c1b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>These bands pair so well with all my outfits. They add a touch of luxury and complete my look. I love having an option that does not look like I came from the gym. Will definitely be getting my mom one for her birthday - she loves mine!</p><p>- Danielle O.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__e90318cb-f96f-44b3-ac19-563a98a5b5a2-16748699510e8a5c1b-0",
+        "template--15552455311407__e90318cb-f96f-44b3-ac19-563a98a5b5a2-16748699510e8a5c1b-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "f2bee3a8-4214-47bf-8f86-ef6de3fcb19a": {
+      "type": "spacer",
+      "disabled": true,
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "913442cb-b19d-4679-9b31-3d7447b1afc6": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15552455311407__913442cb-b19d-4679-9b31-3d7447b1afc6-16748699510e8a5c1b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Stylish Yet Sturdy"
+          }
+        },
+        "template--15552455311407__913442cb-b19d-4679-9b31-3d7447b1afc6-16748699510e8a5c1b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I’ve had it for almost two years and it doesn’t look a day older than when I bought it. That’s a first for me. It’s all about quality and the design works great as well. I have the black alligator band which fits very comfortably on my wrist. I highly recommend this stylish yet sturdy product.</p><p>- Bill C.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15552455311407__913442cb-b19d-4679-9b31-3d7447b1afc6-16748699510e8a5c1b-0",
+        "template--15552455311407__913442cb-b19d-4679-9b31-3d7447b1afc6-16748699510e8a5c1b-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_WqrkUd",
+    "rich_text_aWwr7U",
+    "373ff3f1-8c6d-4881-ba55-5b417d255da7",
+    "ebd9c092-95db-4b1e-9b4d-e7e1ae88f2d3",
+    "a0a68c3a-e695-4b75-9482-494b6112e0cb",
+    "3462d220-3509-469e-a482-cd9424293e68",
+    "f7340e4d-b403-49f6-a559-d71f12580207",
+    "d39c744d-ae42-4afb-a497-59d7a3c79d34",
+    "245681f7-6598-4fe6-bb48-6bfd9cb2a099",
+    "7dccdec5-cce0-4b8f-886f-bdd5a72eabd4",
+    "e50aa21e-5538-4340-9687-fc6860bbcc24",
+    "b1cb22f1-8c74-487f-b6b2-23a16bc31b4c",
+    "2f14d37b-e5a2-446f-b9a7-2c619fda64e0",
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6",
+    "22b79fe4-9a91-4908-ba4d-1efe62898ed1",
+    "125d7659-97d1-4fe4-9d48-857774905ebb",
+    "d2b0d2fe-9ba5-4214-a6a6-c77cade99021",
+    "03a01d9e-f31c-438f-aa11-3baa6449cc28",
+    "1913f268-babf-4b5a-90f0-63f9498bacc7",
+    "ff8b05cc-b933-4230-86f2-4fd89264bf51",
+    "e90318cb-f96f-44b3-ac19-563a98a5b5a2",
+    "f2bee3a8-4214-47bf-8f86-ef6de3fcb19a",
+    "913442cb-b19d-4679-9b31-3d7447b1afc6"
+  ]
+}

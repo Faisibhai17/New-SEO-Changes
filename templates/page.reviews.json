@@ -1,0 +1,1355 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "af6caa7c-5aef-4ff6-b769-6975980ecfa2": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Reviews",
+            "size": "h1"
+          }
+        },
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-0",
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-1",
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-2",
+        "template--15550698324015__af6caa7c-5aef-4ff6-b769-6975980ecfa2-1675832629c2da5f2c-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "763f12fd-4724-49b3-9ef8-eaae770d5681": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_6Caf6z": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great beautiful and well designed"
+          }
+        },
+        "text_qHeMbz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Great beautiful and well designed leather watch bands; amazing customer service; highest recommendations from a multi-repeat customer.</p><p>- Stella B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_YFgJXg": {
+          "type": "subheading",
+          "settings": {
+            "text": "Delighted"
+          }
+        },
+        "text_c3KeW6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love your bands! I am absolutely delighted that your company popped up on my social media!<br/><br/>- Beth S.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_YNkpRn": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Product"
+          }
+        },
+        "text_HNFrda": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You have great product, nothing else is even close.</p><p>- David B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_ycK6G6": {
+          "type": "subheading",
+          "settings": {
+            "text": "Lovely but long"
+          }
+        },
+        "text_AfTtk6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Love the look of the band but it was too long so I had to punch another hole in it.</p><p>- Jane R.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_KGpfXG": {
+          "type": "subheading",
+          "settings": {
+            "text": "Very Nice"
+          }
+        },
+        "text_JBPMXi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Very nice.</p><p>- Keith D.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_zdLWBh": {
+          "type": "subheading",
+          "settings": {
+            "text": "LOVE new azure Orleans watchband"
+          }
+        },
+        "text_cMxPRf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>LOVE my new azure Orleans Chalonne band! Especially sets it off with the black hardware that matches my watch. Thanks for making these available for those of us who like watchbands made from \"natural\" materials.</p><p>- Stella B</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__763f12fd-4724-49b3-9ef8-eaae770d5681-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Wonderful Customer Service"
+          }
+        },
+        "template--15550698324015__763f12fd-4724-49b3-9ef8-eaae770d5681-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love [my band] and I’ve passed your company name to other friends. Thank you so much for the wonderful customer service.  I look forward to wearing all of them.</p><p> - Robbie R.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_wDyD7C": {
+          "type": "subheading",
+          "settings": {
+            "text": "LOVE THE QUALITY"
+          }
+        },
+        "text_Mf9hQh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Love the color and the quality.</p><p>- Gail V. </p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_JHNnJe": {
+          "type": "subheading",
+          "settings": {
+            "text": "elevates my Apple watch"
+          }
+        },
+        "text_BetG7c": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I really like this watch band and had been looking for the right one for quite some time. It elevates my Apple watch and makes it look very stylish. It’s comfortable and nice quality. The shipping was about a week and the service was very quick when I sent an email with a question.</p><p>- Andrea D.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_6Caf6z",
+        "text_qHeMbz",
+        "subheading_YFgJXg",
+        "text_c3KeW6",
+        "subheading_YNkpRn",
+        "text_HNFrda",
+        "subheading_ycK6G6",
+        "text_AfTtk6",
+        "subheading_KGpfXG",
+        "text_JBPMXi",
+        "subheading_zdLWBh",
+        "text_cMxPRf",
+        "template--15550698324015__763f12fd-4724-49b3-9ef8-eaae770d5681-167579966908ccbda5-0",
+        "template--15550698324015__763f12fd-4724-49b3-9ef8-eaae770d5681-167579966908ccbda5-2",
+        "subheading_wDyD7C",
+        "text_Mf9hQh",
+        "subheading_JHNnJe",
+        "text_BetG7c"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "39491efb-5990-4770-8112-496878ccd236": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_EFh78G": {
+          "type": "subheading",
+          "settings": {
+            "text": "Beautiful"
+          }
+        },
+        "text_MNQgbf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s a beautiful watch band.</p><p>- Judi G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_FxTzKR": {
+          "type": "subheading",
+          "settings": {
+            "text": "Top-notch band"
+          }
+        },
+        "text_JidYnB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your company makes a top-notch band and obviously the customer service is equal to the quality of the product. </p><p>- Linda S.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_AHVBC7": {
+          "type": "subheading",
+          "settings": {
+            "text": "I love the new bands"
+          }
+        },
+        "text_dYr4ct": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The founder of this company is amazing and goes beyond the call to make sure her customers are happy. Unlimited options to personalize your watch band portfolio. ❤️❤️❤️</p><p>- Kiki G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_NpWnEP": {
+          "type": "subheading",
+          "settings": {
+            "text": "The band is amazing!"
+          }
+        },
+        "text_6UQyKg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It adds such a luxe feel to my Apple Watch! Thanks so much for your help! </p><p>- Lori H.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_HHpHBV": {
+          "type": "subheading",
+          "settings": {
+            "text": "I love it"
+          }
+        },
+        "text_gn7CAb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Very attractive and well made. </p><p>- Susan M.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_f6LUNb": {
+          "type": "subheading",
+          "settings": {
+            "text": "My total experience was wonderful!"
+          }
+        },
+        "text_zbnKiG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>My total experience was wonderful and I enjoy my new watch band very much.</p><p>- Christa K.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_yCnzqy": {
+          "type": "subheading",
+          "settings": {
+            "text": "Beautiful"
+          }
+        },
+        "text_ijhhtK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Beautiful \"touch\" to my iWatch.</p><p>- Maxine G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_zM6Br8": {
+          "type": "subheading",
+          "settings": {
+            "text": "Love my Chalonne!"
+          }
+        },
+        "text_jbDyrL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Beautiful watch strap, elevates my Apple watch. So comfortable yet elegant.</p><p>- Eliza L.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_ciXGUB": {
+          "type": "subheading",
+          "settings": {
+            "text": "Excellent Quality"
+          }
+        },
+        "text_cthRzz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Perfect fit and compliment to my watch. Elevated the entire look.</p><p>- Christine B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_tAiRwW": {
+          "type": "subheading",
+          "settings": {
+            "text": "Love it!"
+          }
+        },
+        "text_mQPgkg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Love it!</p><p>-Suzan B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_BdfdDb": {
+          "type": "subheading",
+          "settings": {
+            "text": "Gorgeous band but very expensive"
+          }
+        },
+        "text_MDLBEE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Gorgeous band but very expensive hence the 4 star instead of 5.</p><p>- Patty B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_4zwnHN": {
+          "type": "subheading",
+          "settings": {
+            "text": "Beautiful quality watch bands"
+          }
+        },
+        "text_rYzaPq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Love them all. I receive compliments on my bands. They stand out.</p><p>- Elizabeth C.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_Bxx3xt": {
+          "type": "subheading",
+          "settings": {
+            "text": "Tired of basic Apple Watch Bands?"
+          }
+        },
+        "text_dX7w9C": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I was tired of the Apple Watch bands. Needed something more<br/>sophisticated than a plastic band. Chalonne came into my Instagram. I am hooked!</p><p>- Kimberly K.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_xWaPVx": {
+          "type": "subheading",
+          "settings": {
+            "text": "Perfect Match"
+          }
+        },
+        "text_MHw6Fp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It came the very next day and the gold is a perfect match. Thank you! Trying to decide which one I need next.😀</p><p>- Sherry D.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_pW4Yrr": {
+          "type": "subheading",
+          "settings": {
+            "text": "Most splendiferous Apple watch bands ever"
+          }
+        },
+        "text_WAxbYV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Just got my beautiful and most unique navy Sedona Apple watch band and LOVE it!!!!! So glad I tried it. Right now I have it buckled in the middle \"hole,\" though the most comfortable fit for me is one hole looser. Regardless... I know I will want MORE of these fabulous bands!!!</p><p>- Stella B. </p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_AK6r3J": {
+          "type": "subheading",
+          "settings": {
+            "text": "Had to return"
+          }
+        },
+        "text_cFYEgV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I truly did love the band, but my wrist are so small that I’m<br/>going to have to stay with a Velcro band so my Apple Watch will fit me correctly. Thank you for your time and you truly do make beautiful watch bands.</p><p>- Sandy F.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "281da974-17df-427a-86d5-f0d83dfb16be": {
+          "type": "subheading",
+          "settings": {
+            "text": "GORGEOUS!!!!"
+          }
+        },
+        "b2a0d339-8e06-4ced-acd0-bc6c48c02449": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love love love my Chalonne Sedona watch band. It matches effortlessly with every outfit and takes my ordinary watch to the next level! The quality materials and stitching really stand out. Highly recommend!</p><p>- Amy F.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "3da74a9e-9353-4fcc-bc6d-e4b5c8e901b5": {
+          "type": "subheading",
+          "settings": {
+            "text": "ABSOLUTELY LOVE"
+          }
+        },
+        "fe4d2f06-6604-4908-b76f-731672f07a19": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I received my watch band and I absolutely love it. I had been unable to find a band that fit me and my Apple Watch. I searched high and low but it was only when I contacted the customer service person at CHALONNE did it happen for me. Thank you sooo much for making/creating a band in a smaller size for me. </p><p>-  Betty S.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "d6d999e3-c1f6-4530-8ba4-41735dd8d081": {
+          "type": "subheading",
+          "settings": {
+            "text": "BEAUTIFUL"
+          }
+        },
+        "927d6151-9f48-4d21-ab37-07594bbb2ec0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dimensional look. Rich color. Love love it!</p><p>- Deborah L.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_K3qRMN": {
+          "type": "subheading",
+          "settings": {
+            "text": "Really love your watch bands"
+          }
+        },
+        "text_BfjHty": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Really love your watch bands, wish they were less pricey, but very well made.</p><p>- Carol A.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_AFBxKi": {
+          "type": "subheading",
+          "settings": {
+            "text": "Lovely but too long"
+          }
+        },
+        "text_imKEdF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lovely but too long!</p><p>- Susan G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__39491efb-5990-4770-8112-496878ccd236-16772687340fe7631c-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "I LOVE THE WATCH BAND"
+          }
+        },
+        "template--15550698324015__39491efb-5990-4770-8112-496878ccd236-16772687340fe7631c-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love the watch band, it is soft and easy to wear. I will purchase other bands. Thank you for giving us a stylish option for our Apple Watches.<br/><br/>- Vanessa M.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "4da3f369-0834-42d7-9622-4298545a357f": {
+          "type": "subheading",
+          "settings": {
+            "text": "Highly recommend"
+          }
+        },
+        "ad85f152-23f8-4740-912a-e0bae3ccda91": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Orleans strap in fuchsia is stunning and looks even better in person than the photos suggest. The high-quality craftsmanship is obvious. I gave my wife the strap as a holiday present, and she could not be happier. I highly recommend a Chalonne strap as a way to dress up an Apple Watch.</p><p>- Michael T.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_3a8tGR": {
+          "type": "subheading",
+          "settings": {
+            "text": "Looks good"
+          }
+        },
+        "text_tyVpRw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Attractive but not for everyday wear as the hairs will rub off, very pricy for what it is, thin and lightweight. Maybe a bit of padding to add some weight.</p><p>- Rajinder B.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_Yc3PKi": {
+          "type": "subheading",
+          "settings": {
+            "text": "Love"
+          }
+        },
+        "text_fgJtK7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love the new band! </p><p>- Cathy W.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_EFh78G",
+        "text_MNQgbf",
+        "subheading_FxTzKR",
+        "text_JidYnB",
+        "subheading_AHVBC7",
+        "text_dYr4ct",
+        "subheading_NpWnEP",
+        "text_6UQyKg",
+        "subheading_HHpHBV",
+        "text_gn7CAb",
+        "subheading_f6LUNb",
+        "text_zbnKiG",
+        "subheading_yCnzqy",
+        "text_ijhhtK",
+        "subheading_zM6Br8",
+        "text_jbDyrL",
+        "subheading_ciXGUB",
+        "text_cthRzz",
+        "subheading_tAiRwW",
+        "text_mQPgkg",
+        "subheading_BdfdDb",
+        "text_MDLBEE",
+        "subheading_4zwnHN",
+        "text_rYzaPq",
+        "subheading_Bxx3xt",
+        "text_dX7w9C",
+        "subheading_xWaPVx",
+        "text_MHw6Fp",
+        "subheading_pW4Yrr",
+        "text_WAxbYV",
+        "subheading_AK6r3J",
+        "text_cFYEgV",
+        "281da974-17df-427a-86d5-f0d83dfb16be",
+        "b2a0d339-8e06-4ced-acd0-bc6c48c02449",
+        "3da74a9e-9353-4fcc-bc6d-e4b5c8e901b5",
+        "fe4d2f06-6604-4908-b76f-731672f07a19",
+        "d6d999e3-c1f6-4530-8ba4-41735dd8d081",
+        "927d6151-9f48-4d21-ab37-07594bbb2ec0",
+        "subheading_K3qRMN",
+        "text_BfjHty",
+        "subheading_AFBxKi",
+        "text_imKEdF",
+        "template--15550698324015__39491efb-5990-4770-8112-496878ccd236-16772687340fe7631c-0",
+        "template--15550698324015__39491efb-5990-4770-8112-496878ccd236-16772687340fe7631c-2",
+        "4da3f369-0834-42d7-9622-4298545a357f",
+        "ad85f152-23f8-4740-912a-e0bae3ccda91",
+        "subheading_3a8tGR",
+        "text_tyVpRw",
+        "subheading_Yc3PKi",
+        "text_fgJtK7"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "216dd984-ae81-4fad-a459-4e4c1b120adb": {
+      "type": "rich-text",
+      "blocks": {
+        "dfbc8669-2d54-449a-8f0f-da1de538d36f": {
+          "type": "subheading",
+          "settings": {
+            "text": "Gorgeous watch band!"
+          }
+        },
+        "f7fcf5f5-1a8e-4d04-b2c7-90c35e3e2604": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love my new Apple Watch band. It’s very high quality and the animal print is so fun!</p><p>- Amanda D.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "4e5281af-bc5b-4120-84e9-3a86be82f1a5": {
+          "type": "subheading",
+          "settings": {
+            "text": "I LOVE THE PATENT LEATHER"
+          }
+        },
+        "3d667954-f556-4854-b062-9da343efef68": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love the patent leather watch band I received. It is better than I thought it would be. Thank-You!!!</p><p>- Nancy M.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "859fe7eb-4b63-42b2-a536-064d836d3455": {
+          "type": "subheading",
+          "settings": {
+            "text": "HIGH END AND WORTH THE PRICE!"
+          }
+        },
+        "4e4b234f-7ef6-461e-b73c-5d67c67c2df0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The band is beautiful, and you can tell made from quality leather. Love it! Highly recommend.</p><p>- Holly R.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "077262fc-464c-45e7-b786-dfa512927683": {
+          "type": "subheading",
+          "settings": {
+            "text": "ONE OF THE MOST LUXURIOUS BANDS FOR MY APPLE WATCH"
+          }
+        },
+        "eb32e087-5978-43b2-8ff7-e9bf84c123cf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Extremely luxurious band for my Apple Watch! The details are amazing and it shines beautifully under the light! Love this brand! Highly recommend!</p><p>- Zana S.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Best Watch Bands!"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I just received my second 2nd band from you! The bands are gorgeous, well made and extremely comfortable! Best bands ever…I know they are a bit pricey but worth every penny! Very happy!</p><p>- Susan G.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "dfbc8669-2d54-449a-8f0f-da1de538d36f",
+        "f7fcf5f5-1a8e-4d04-b2c7-90c35e3e2604",
+        "4e5281af-bc5b-4120-84e9-3a86be82f1a5",
+        "3d667954-f556-4854-b062-9da343efef68",
+        "859fe7eb-4b63-42b2-a536-064d836d3455",
+        "4e4b234f-7ef6-461e-b73c-5d67c67c2df0",
+        "077262fc-464c-45e7-b786-dfa512927683",
+        "eb32e087-5978-43b2-8ff7-e9bf84c123cf",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "2af30e95-1287-4d50-841f-cb5c13cfec43": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__2af30e95-1287-4d50-841f-cb5c13cfec43-16757434641a08edac-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Outstanding Quality"
+          }
+        },
+        "template--15550698324015__2af30e95-1287-4d50-841f-cb5c13cfec43-16757434641a08edac-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I’m extremely happy with my purchase. Outstanding quality! I’m so happy with this purchase!</p><p>- Penny S.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__2af30e95-1287-4d50-841f-cb5c13cfec43-16757434641a08edac-0",
+        "template--15550698324015__2af30e95-1287-4d50-841f-cb5c13cfec43-16757434641a08edac-2"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "4f42eb87-feaa-44aa-8abc-cdeb4edcf01d": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__4f42eb87-feaa-44aa-8abc-cdeb4edcf01d-16757434641a08edac-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Insanely Gorgeous"
+          }
+        },
+        "template--15550698324015__4f42eb87-feaa-44aa-8abc-cdeb4edcf01d-16757434641a08edac-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I couldn’t be happier with my Chalonne strap! I was always a big fan of the apple watch and I wear mine everyday. However, they look too sporty for a going out outfit, so I always switch it to another watch when I dress up. I’m soooo happy I found this brand, as their straps are insanely gorgeous, super high quality, and most importantly: fit my most elegant dresses and my finest jewelry.</p><p> - Bianca B.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__4f42eb87-feaa-44aa-8abc-cdeb4edcf01d-16757434641a08edac-0",
+        "template--15550698324015__4f42eb87-feaa-44aa-8abc-cdeb4edcf01d-16757434641a08edac-2"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "04ff00e9-0180-4997-8e6e-553f84a62e3b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "A Must Have For All Apple Watch Users"
+          }
+        },
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love my Chalonne apple watch band -- gone are the days when our apple watch doesn't become a fashion statement. I switched out my original apple band for my Chalonne band and love the effortless style upgrade! A must have for all apple watch users.</p><p>- Jessica G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-0",
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-1",
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-2",
+        "template--15550698324015__04ff00e9-0180-4997-8e6e-553f84a62e3b-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "00724b02-724f-4033-9c30-3ec6b52085f8": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "I Got So Many Compliments"
+          }
+        },
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In love with their craftsmanship! Such a stylish strap, I got so many compliments! Thinking to have another one to match with my going out outfits!</p><p>- Nataliya N.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-0",
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-1",
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-2",
+        "template--15550698324015__00724b02-724f-4033-9c30-3ec6b52085f8-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "d03fa99a-5a1a-4d50-a059-043f9e63f2d6": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Statement Strap"
+          }
+        },
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I received the Waiheke in Cream and I am in love with it. I wear my Apple Watch every day, and have been looking for a “statement” strap. The leather is amazing quality and the soft shearling is so unique--I have received many compliments.</p><p>- Maddie H.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-0",
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-1",
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-2",
+        "template--15550698324015__d03fa99a-5a1a-4d50-a059-043f9e63f2d6-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "453dc683-d56b-49c3-900b-948050c69614": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Exceptional Customer Service"
+          }
+        },
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I recently purchased the Timbavati watch band and it's absolutely spectacular! It was a little large for my wrist size wise, and the customer service department helped me get additional holes punched into it for a perfect fit. Excellent quality item and exceptional customer service!</p><p>- Stephani G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-0",
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-1",
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-2",
+        "template--15550698324015__453dc683-d56b-49c3-900b-948050c69614-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "I am OBSESSED"
+          }
+        },
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chalonne's design and quality sure beats the standard Apple watch strap. No one has ever stopped me to comment on my Apple watch until I wore my GORGEOUS Waiheke strap to my husband's Christmas party. Worth every penny!</p><p>- Leena G.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-0",
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-1",
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-2",
+        "template--15550698324015__d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "139ff8ac-53bd-4609-8d50-f7d81ed8c735": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Worth the Price"
+          }
+        },
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I LOVE my new Chalonne strap! I got the Timbavati and I am so happy with it. It is stunning and I get compliments all the time! The quality is excellent and certainly worth the price. Highly recommend and will be buying more.</p><p>- Colette K.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-0",
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-1",
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-2",
+        "template--15550698324015__139ff8ac-53bd-4609-8d50-f7d81ed8c735-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "4a5805ea-eb83-4c04-a581-1c929b0f0a3c": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Superior Quality"
+          }
+        },
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The alligator watch band that I purchased from Chalonne is of superior quality. It’s very rich and takes my Apple watch to another level. Now that I travel with my Apple watch instead of my Rolex, I like having a strap that looks more upscale than what Apple offers.</p><p>- Barry O.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-0",
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-1",
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-2",
+        "template--15550698324015__4a5805ea-eb83-4c04-a581-1c929b0f0a3c-167579966908ccbda5-3"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "28cd8476-b9ad-4c3c-a313-f7d846f86fd4": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_PbWVWK": {
+          "type": "subheading",
+          "settings": {
+            "text": "Sophisticated"
+          }
+        },
+        "text_gRR4Qn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love my new Waiheke band. It's very sophisticated and soft. Love that they give back too.</p><p>- Caroline S.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_qpbhcb": {
+          "type": "subheading",
+          "settings": {
+            "text": "Elegant and Timeless"
+          }
+        },
+        "text_nJ6n6z": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a longtime fan of Apple Watches, I haven't been able to find a stylish band that I love -- until I discovered Chalonne. If you're looking for something elegant and timeless, then you'll love this brand.</p><p>- Kara P.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_dEQUyV": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Gift"
+          }
+        },
+        "text_nWBYXL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For the holiday's I purchased the Timbavati watch band for my wife. She couldn't be happier to finally be able to customize her Apple watch with an accessory that matches her fierce personality. The quality is excellent and the customer service was exceptional!</p><p>- Vlad L.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_PyDRHD": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Quality"
+          }
+        },
+        "text_CaBG3F": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Great quality Apple watch bands! So much more elegant in person. I highly recommend you treat yourself to a Chalonne band. </p><p>- Jessica H.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_CyaTRU": {
+          "type": "subheading",
+          "settings": {
+            "text": "A Touch of Luxury"
+          }
+        },
+        "text_4hTT9w": {
+          "type": "text",
+          "settings": {
+            "text": "<p>These bands pair so well with all my outfits. They add a touch of luxury and complete my look. I love having an option that does not look like I came from the gym. Will definitely be getting my mom one for her birthday - she loves mine!</p><p>- Danielle O.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_PprY6a": {
+          "type": "subheading",
+          "settings": {
+            "text": "Stylish Yet Sturdy"
+          }
+        },
+        "text_rmTPGU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I’ve had it for almost two years and it doesn’t look a day older than when I bought it. That’s a first for me. It’s all about quality and the design works great as well. I have the black alligator band which fits very comfortably on my wrist. I highly recommend this stylish yet sturdy product.</p><p>- Bill C.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_h8BP8e": {
+          "type": "subheading",
+          "settings": {
+            "text": "Always Look Fashionable"
+          }
+        },
+        "text_gmRRNy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a CEO on-the-go, I love the versatility of Chalonne’s bands. I can go from the boardroom, to an event or dinner, and always look fashionable. As a fellow female founder, I appreciate Chalonne’s commitment to giving back and supporting women.</p><p>- Jes A.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_4PyYwy": {
+          "type": "subheading",
+          "settings": {
+            "text": "5 Stars"
+          }
+        },
+        "text_kaQEq9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chalonne stands out with customer service. Thank you for getting my order to me in such an efficient manner. I want to say I'm in love with the stingray Bedarra line - they look incredible in person. Thank you again.</p><p>- Lana M.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_fppGLR": {
+          "type": "subheading",
+          "settings": {
+            "text": "Great Quality"
+          }
+        },
+        "text_DX3XHn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I highly recommend the Orleans strap. The quality and craftsmanship is excellent. It looks great and is super comfortable.</p><p>- J.R.R.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_jxrynR": {
+          "type": "subheading",
+          "settings": {
+            "text": "Love"
+          }
+        },
+        "text_YnHrdG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I love my new Chalonne band! I recently got the Bedarra in fuchsia and it's gorgeous. I love the way it shines. It really dresses up my Apple watch. I had some questions when I was ordering and their customer service was really helpful.</p><p>- Jenny K.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "subheading_Dx8CWq": {
+          "type": "subheading",
+          "settings": {
+            "text": "Beautiful"
+          }
+        },
+        "text_TbTLEF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Beautiful band. My girlfriend loved it. Such a great anniversary gift.</p><p>- Ethan D.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15550698324015__28cd8476-b9ad-4c3c-a313-f7d846f86fd4-167579966908ccbda5-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "I love it"
+          }
+        },
+        "template--15550698324015__28cd8476-b9ad-4c3c-a313-f7d846f86fd4-167579966908ccbda5-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Beautiful! Great quality, fits perfectly! Love it!</p><p>- Laura V.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_PbWVWK",
+        "text_gRR4Qn",
+        "subheading_qpbhcb",
+        "text_nJ6n6z",
+        "subheading_dEQUyV",
+        "text_nWBYXL",
+        "subheading_PyDRHD",
+        "text_CaBG3F",
+        "subheading_CyaTRU",
+        "text_4hTT9w",
+        "subheading_PprY6a",
+        "text_rmTPGU",
+        "subheading_h8BP8e",
+        "text_gmRRNy",
+        "subheading_4PyYwy",
+        "text_kaQEq9",
+        "subheading_fppGLR",
+        "text_DX3XHn",
+        "subheading_jxrynR",
+        "text_YnHrdG",
+        "subheading_Dx8CWq",
+        "text_TbTLEF",
+        "template--15550698324015__28cd8476-b9ad-4c3c-a313-f7d846f86fd4-167579966908ccbda5-0",
+        "template--15550698324015__28cd8476-b9ad-4c3c-a313-f7d846f86fd4-167579966908ccbda5-2"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "af6caa7c-5aef-4ff6-b769-6975980ecfa2",
+    "763f12fd-4724-49b3-9ef8-eaae770d5681",
+    "39491efb-5990-4770-8112-496878ccd236",
+    "216dd984-ae81-4fad-a459-4e4c1b120adb",
+    "2af30e95-1287-4d50-841f-cb5c13cfec43",
+    "4f42eb87-feaa-44aa-8abc-cdeb4edcf01d",
+    "04ff00e9-0180-4997-8e6e-553f84a62e3b",
+    "00724b02-724f-4033-9c30-3ec6b52085f8",
+    "d03fa99a-5a1a-4d50-a059-043f9e63f2d6",
+    "453dc683-d56b-49c3-900b-948050c69614",
+    "d0fa27b9-cf09-4bba-bdca-b1eb8c6a05d8",
+    "139ff8ac-53bd-4609-8d50-f7d81ed8c735",
+    "4a5805ea-eb83-4c04-a581-1c929b0f0a3c",
+    "28cd8476-b9ad-4c3c-a313-f7d846f86fd4",
+    "main"
+  ]
+}

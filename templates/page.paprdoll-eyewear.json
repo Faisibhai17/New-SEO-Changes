@@ -1,0 +1,476 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "image_with_text_VPrDXp": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_78b8DP": {
+          "type": "subheading",
+          "settings": {
+            "text": "The Perfect pair"
+          }
+        },
+        "heading_3X49Ga": {
+          "type": "heading",
+          "settings": {
+            "text": "Chalonne X Paprdoll Eyewear Giveaway",
+            "heading_size": "h3"
+          }
+        },
+        "text_B83yAq": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_78b8DP",
+        "heading_3X49Ga",
+        "text_B83yAq"
+      ],
+      "custom_css": [
+        "/* Define a controlled portrait-rectangle */.image-with-text__media {aspect-ratio: 4 / 5; /* rectangular but not tall */ overflow: hidden;}",
+        " /* Keep image natural, stop face zoom */.image-with-text__media img,.image-with-text__media picture img {object-fit: cover; object-position: center 22%;}"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/chalonne-paprdoll-eyewear-gelato-rosewater.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "large",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_overlay_eiNDHL": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_qNGaAL": {
+          "type": "subheading",
+          "settings": {
+            "text": "THE PERFECT PAIR"
+          }
+        },
+        "heading_yKtfd8": {
+          "type": "heading",
+          "settings": {
+            "text": "Chalonne X Paprdoll Eyewear",
+            "heading_size": "h2"
+          }
+        },
+        "text_kVGfNH": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>We’re excited to unveil a special collaboration between Chalonne and Paprdoll Eyewear—a thoughtful pairing of two design-driven brands, where interchangeable details come together to elevate the everyday.</p>",
+            "description_size": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_qNGaAL",
+        "heading_yKtfd8",
+        "text_kVGfNH"
+      ],
+      "disabled": true,
+      "name": "Image with text overlay",
+      "settings": {
+        "section_width": "grid",
+        "image": "shopify://shop_images/chalonne-paprdoll-eyewear-gelato-rosewater.jpg",
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_width": "medium",
+        "content_position": "bottom-center",
+        "text_alignment": "center",
+        "overlay_opacity": 30,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "spacer_hVQmmM": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_kfAQtc": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_jaa6T8": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "heading_QU3687": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h4"
+          }
+        },
+        "text_Abdhni": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’re excited to unveil a special collaboration between Chalonne and Paprdoll Eyewear—a thoughtful pairing of two design-driven brands, where interchangeable details come together to elevate the everyday.</p><p>To mark this collaboration, one entrant will be chosen to receive a curated piece from each brand: The Gelato in Rosewater luxury Apple watch band by Chalonne and a pair of Weslyn Readers with pink Applique’s by Paprdoll Eyewear.  </p><p> As a thank you, each entrant will also receive a discount code so you may sample the quality and design of each brand.  </p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_jaa6T8",
+        "heading_QU3687",
+        "text_Abdhni"
+      ],
+      "custom_css": [
+        "{padding-bottom: 0 !important;}"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "section_width": "full-width-row",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "176801788198e47845": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_rhejQY": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "Xkg54S"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_rhejQY"
+      ],
+      "settings": {}
+    },
+    "174440471611bd06c2": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_UrwkHK": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": ""
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_UrwkHK"
+      ],
+      "settings": {}
+    },
+    "1768231467021321c6": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_FtyJtX": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "<div class=\"klaviyo-form-TPScK6\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_FtyJtX"
+      ],
+      "settings": {}
+    },
+    "1768231490b20f2802": {
+      "type": "apps",
+      "blocks": {
+        "tinyseo_heading_two_block_HQHUWM": {
+          "type": "shopify://apps/tinyseo/blocks/heading-two-block/0605268f-f7c4-4e95-b560-e43df7d59ae4",
+          "settings": {
+            "heading_one": "What You'll Win",
+            "text_align": "center",
+            "font_size": 35,
+            "font_weight": "normal",
+            "line_height": 24,
+            "color": "#000000",
+            "margin_top": 20,
+            "margin_right": 5,
+            "margin_bottom": 20,
+            "margin_left": 5,
+            "custom_css": ""
+          }
+        }
+      },
+      "block_order": [
+        "tinyseo_heading_two_block_HQHUWM"
+      ],
+      "settings": {}
+    },
+    "spacer_QrRAnc": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "gallery_xtRnPg": {
+      "type": "gallery",
+      "blocks": {
+        "image_ERQMPB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne00007.jpg",
+            "subheading": "",
+            "title": "The Weslyn Reader",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "image_gTVpzV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/chalonne-gelato-rosewater-pink-leather-apple-watch-band-on-model.jpg",
+            "subheading": "",
+            "title": "Gelato in Rosewater",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        }
+      },
+      "block_order": [
+        "image_ERQMPB",
+        "image_gTVpzV"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "columns_desktop": 2,
+        "section_width": "grid",
+        "mobile_swipe": false,
+        "image_ratio": "landscape",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "small",
+        "heading_size": "h3",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "multicolumn_Rec9yY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_DPGeCq": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Elegant and universally flattering, the Weslyn Readers are made from high-performing materials, including acetate and TR90. These combine flexibility, durability, and lightweight, heat- and chemical-resistant properties. Lenses are made of acrylic with anti-blue-light coatings.  </p><p>Readers come with 2 custom-created PaprDoll Eyewear Applique’s--an eco-friendly, patented technology that transforms the eyewear aesthetic. The repositionable and reusable stickers are engineered for durability and can be reapplied multiple times when stored in the accompanying booklet. </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Bt4hWJ": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne’s Gelato Collection is a dreamy selection of pastel-hued Apple Watch bands inspired by the soft, creamy elegance of artisanal gelato. The Gelato in Rosewater features soft, pastel pink, calfskin leather with a luscious, pebbled texture. Each band is handcrafted in France in small batches with meticulous attention to detail, using only the finest quality leather. Fine royal purple goatskin lines the band for all-day soft and supple comfort. Our bands are intentionally designed with a thin, feminine profile with minimal padding, so they are lightweight and incredibly comfortable. Chalonne bands are compatible with all Apple Watch series and sizes with 10 hardware colors to choose from.<br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xRCpxC": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_hwDFVr": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_DPGeCq",
+        "column_Bt4hWJ",
+        "column_xRCpxC",
+        "column_hwDFVr"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "text_alignment": "left",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "spacer_ezGHzK": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 0,
+        "spacer_desktop": 40,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "multicolumn_hwRLWa": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Dtwifi": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "About Paprdoll",
+            "text": "<p>At PaprDoll, we believe eyewear should be as dynamic as you are—bold, expressive, and endlessly changeable. Our fashion-first frames are designed to evolve with your mood, your outfit, or your moment. The secret is our patented Appliqués: interchangeable, reusable peel-and-place frame overlays that transform your look in seconds. Whether you choose fire red for a bold statement or soft shimmer pink for a romantic touch, PaprDoll empowers you to change not only your style but also how the world sees you. Color becomes your language. Frame your day, your way. </p><p> </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_g84VCn": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "About Chalonne",
+            "text": "<p>Chalonne’s luxury women’s watch bands bring elegant style and timeless design to any Apple Watch. Hand-crafted in France, these brilliant bands incorporate the finest leathers, unique gemstones, and solid 14k gold into their stunning designs. <br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Ke6cnJ": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_iAJxXh": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Dtwifi",
+        "column_g84VCn",
+        "column_Ke6cnJ",
+        "column_iAJxXh"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "text_alignment": "left",
+        "heading_size": "h4",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "custom_liquid_MQg8BL": {
+      "type": "custom-liquid",
+      "name": "Custom liquid",
+      "settings": {
+        "custom_liquid": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_VPrDXp",
+    "image_with_text_overlay_eiNDHL",
+    "spacer_hVQmmM",
+    "rich_text_kfAQtc",
+    "176801788198e47845",
+    "174440471611bd06c2",
+    "1768231467021321c6",
+    "1768231490b20f2802",
+    "spacer_QrRAnc",
+    "gallery_xtRnPg",
+    "multicolumn_Rec9yY",
+    "spacer_ezGHzK",
+    "multicolumn_hwRLWa",
+    "custom_liquid_MQg8BL"
+  ]
+}

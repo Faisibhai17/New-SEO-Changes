@@ -1,0 +1,1101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "216dd984-ae81-4fad-a459-4e4c1b120adb": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Press",
+            "size": "h1"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "b5a84f8d-9ef5-40bb-b556-96ea22928c4a": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_QkRBtX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_500_x_250_px_600_x_220_px.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Liquid in Red featured in AC's Holiday Magazine</p><p><a href=\"https://acmagazine.accessoriescouncil.org/publication/?i=854559&p=40&view=issueViewer\" target=\"_blank\" title=\"https://acmagazine.accessoriescouncil.org/publication/?i=854559&p=40&view=issueViewer\">Read It</a><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_brmYHc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Bold-Journey-logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Story & Lesson Highlights</p><p><a href=\"https://boldjourney.com/story-lesson-highlights-with-carlye-morgan-of-los-angeles-ca-highlight/\" target=\"_blank\" title=\"https://boldjourney.com/story-lesson-highlights-with-carlye-morgan-of-los-angeles-ca-highlight/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "992ff4bf-0ed6-4e51-b58c-eca2b8b29bc9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Fashion-Mannuscript-Logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne featured on the cover of Fashion Manuscript;  Bel Air Watches Meets French Heritage</p><p><a href=\"https://www.mannpublications.com/fashionmannuscript/2023/06/01/chalonne-by-carlye-morgan-bel-air-watches-meets-french-heritage/\" target=\"_blank\" title=\"https://www.mannpublications.com/fashionmannuscript/2023/06/01/chalonne-by-carlye-morgan-bel-air-watches-meets-french-heritage/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "5050a475-5a14-4369-9f1b-62dc13c83065": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ChalonneLogo_45.png",
+            "image_full_width": false,
+            "retina": false,
+            "title": "",
+            "text": "<p>16 Best Luxury Designer Apple Watch Bands to Wear</p><p><a href=\"https://www.cosmopolitan.com/style-beauty/fashion/g39631596/best-designer-apple-watch-bands/\" target=\"_blank\" title=\"https://www.cosmopolitan.com/style-beauty/fashion/g39631596/best-designer-apple-watch-bands/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "fec58246-aa21-489f-b16d-c14cd294dc31": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vogue_logo_2.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Accessories & Swimwear </p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Chalonne_Luxury_Apple_Watch_Bands_X_Vogue.png?v=1693806007\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Chalonne_Luxury_Apple_Watch_Bands_X_Vogue.png?v=1693806007\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Harper_s_Bazaar_Logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Annabelle Kajbaf wears Chalonne</p><p><a href=\"https://bazaarvietnam.vn/nhan-vat/annabelle-kajbaf-a-decade-in-the-international-journalism-industry/\" target=\"_blank\" title=\"https://bazaarvietnam.vn/nhan-vat/annabelle-kajbaf-a-decade-in-the-international-journalism-industry/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "1da054d3-362b-4279-8970-9fb581b4e563": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/28.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>How To Increase Engagement Through Video Marketing</p><p><a href=\"https://www.forbes.com/sites/jiawertz/2022/10/30/how-to-increase-engagement-through-video-marketing/?sh=10e69cb2304a\" target=\"_blank\" title=\"https://www.forbes.com/sites/jiawertz/2022/10/30/how-to-increase-engagement-through-video-marketing/?sh=10e69cb2304a\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ELLE_logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Not Just Watch Straps, But Real Jewelry </p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Elle-Article.pdf?v=1670427494\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Elle-Article.pdf?v=1670427494\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/WWD_logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Fashion Watchbands for Wearables</p><p><a href=\"https://wwd.com/feature/chalonne-fashion-watchbands-1203335901/\" target=\"_blank\" title=\"https://wwd.com/feature/chalonne-fashion-watchbands-1203335901/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_fTJkdV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_25.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Étoile Launch mentioned on KTLA</p><p><a href=\"https://ktla.com/business/press-releases/ein-presswire/842782649/chalonne-unveils-the-etoile-band-a-collaboration-with-artist-amadour/\" target=\"_blank\" title=\"https://ktla.com/business/press-releases/ein-presswire/842782649/chalonne-unveils-the-etoile-band-a-collaboration-with-artist-amadour/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "81f58904-28a7-45e4-9518-3be1bf5abb5d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_6.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://extratv.com/photos/image_jpg_20221013_db617d57454d447e995561eca217094f/\" target=\"_blank\" title=\"https://extratv.com/photos/image_jpg_20221013_db617d57454d447e995561eca217094f/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Marie_Claire_logo.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Work-life balance</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Marie_Claire_Holland.pdf?v=1670427497\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Marie_Claire_Holland.pdf?v=1670427497\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "881a7033-4fdd-4100-94ef-cc6c06068d8b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_17.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>All In The Details </p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Angeleno_743757f9-8332-4478-bdb7-cc7a68fe8654.jpg?v=1686937024\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Angeleno_743757f9-8332-4478-bdb7-cc7a68fe8654.jpg?v=1686937024\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "3025ac34-c619-415b-a121-d90939c0fedc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/23.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne is redefining wearable technology to both be functional and fashionable.</p><p><a href=\"https://www.nasdaq.com/articles/how-carlye-morgan-is-redefining-wearable-technology-to-both-be-functional-and-fashionable\" target=\"_blank\" title=\"https://www.nasdaq.com/articles/how-carlye-morgan-is-redefining-wearable-technology-to-both-be-functional-and-fashionable\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "3ec60ad8-5e2c-4d4b-9ded-45f8c0defd23": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_7.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Exploring Life & Business with Carlye Morgan of Chalonne</p><p><a href=\"http://voyagela.com/interview/exploring-life-business-with-carlye-morgan-of-chalonne/\" target=\"_blank\" title=\"http://voyagela.com/interview/exploring-life-business-with-carlye-morgan-of-chalonne/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "e06ada05-5b3b-44bb-9ecd-0b11f712765d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2023-01-27_at_10.33.28_PM.png",
+            "image_full_width": false,
+            "retina": false,
+            "title": "",
+            "text": "<p>The Best Apple Watch Bands for Styling Your Right-Hand Tech Tool</p><p><a href=\"https://www.hollywoodreporter.com/lifestyle/shopping/most-stylish-apple-watch-bands-1235541431/\" target=\"_blank\" title=\"https://www.hollywoodreporter.com/lifestyle/shopping/most-stylish-apple-watch-bands-1235541431/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "1c73e204-4136-4abe-b7ae-944c1694fc24": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Hearst-Lab-Press-Hits-Logo.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Female founders on their most successful pitching strategies</p><p><a href=\"https://www.linkedin.com/pulse/female-founders-most-valuable-pitching-strategies-investors/?trackingId=sS6nhwqETf6rZd4kEaqldw%3D%3D\" target=\"_blank\" title=\"https://www.linkedin.com/pulse/female-founders-most-valuable-pitching-strategies-investors/?trackingId=sS6nhwqETf6rZd4kEaqldw%3D%3D\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "3768b55b-c998-4337-aa8f-6f463b36693a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logo_49_98aaf88d-f4e5-4cdf-a81f-2f64fbb9ba56.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Disney star, Deja Monique Cruz wears Chalonne's Palladio in gray band</p><p><a href=\"https://www.justjaredjr.com/2023/03/31/get-to-know-10-fun-facts-about-the-crossover-star-deja-monique-cruz-exclusive/\" target=\"_blank\" title=\"https://www.justjaredjr.com/2023/03/31/get-to-know-10-fun-facts-about-the-crossover-star-deja-monique-cruz-exclusive/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "e58ccd92-f446-458c-8121-8e51c96669cd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logo_50.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Gifts for Fashionistas</p><p><a href=\"https://www.hautelivingsf.com/2023/03/13/snappy-dressing-gifts-for-fashionistas/\" target=\"_blank\" title=\"https://www.hautelivingsf.com/2023/03/13/snappy-dressing-gifts-for-fashionistas/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "8c8ca343-a447-4042-a2d6-0c6f274e89f0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logo_48_1c5cc0ad-3e75-45ae-bc7d-24a12c6e8698.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Sophisticated Luxury Watch Bands</p><p><a href=\"https://gosolo.subkit.com/chalonne/\" target=\"_blank\" title=\"https://gosolo.subkit.com/chalonne/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "138168d8-fefb-4e57-aaf8-eb3e437787a3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_28.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Anna Boyar wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/1MoevirMagazineNovemberIssue202231.jpg?v=1675265906\" target=\"_blank\" title=\"Anna Boyar wears Chalonne\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "928b891b-2509-4798-9b4b-546d7501785d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_25.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne brings a new definition of luxury in Hollywood</p><p><a href=\"https://ktla.com/business/press-releases/ein-presswire/606011685/chalonne-brings-a-new-definition-of-luxury-in-hollywood-at-wear-the-future/\" target=\"_blank\" title=\"https://ktla.com/business/press-releases/ein-presswire/606011685/chalonne-brings-a-new-definition-of-luxury-in-hollywood-at-wear-the-future/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "3fc2bdbb-4a57-45c5-964f-28db7a8c7f54": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2023-01-27_at_10.33.28_PM.png",
+            "image_full_width": false,
+            "retina": false,
+            "title": "",
+            "text": "<p>The Best Luxury Gifts for Valentine’s Day</p><p><a href=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-luxury-gifts-1235033677/\" target=\"_blank\" title=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-luxury-gifts-1235033677/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_PJJ3eb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_36_3d3ff4fc-d1c3-4d71-89f4-0197d849c973.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne bridges the gap between jewellery and technology</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Jewellery_Time.png?v=1680932373\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Jewellery_Time.png?v=1680932373\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_f7wHaf": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_37.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Editor's Pick</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/PARADIS.png?v=1680932045\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/PARADIS.png?v=1680932045\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_cJDz88": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/30.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_QkRBtX",
+        "column_brmYHc",
+        "992ff4bf-0ed6-4e51-b58c-eca2b8b29bc9",
+        "5050a475-5a14-4369-9f1b-62dc13c83065",
+        "fec58246-aa21-489f-b16d-c14cd294dc31",
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-1",
+        "1da054d3-362b-4279-8970-9fb581b4e563",
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-0",
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-2",
+        "column_fTJkdV",
+        "81f58904-28a7-45e4-9518-3be1bf5abb5d",
+        "template--15550672142383__b5a84f8d-9ef5-40bb-b556-96ea22928c4a-167865612899532a05-3",
+        "881a7033-4fdd-4100-94ef-cc6c06068d8b",
+        "3025ac34-c619-415b-a121-d90939c0fedc",
+        "3ec60ad8-5e2c-4d4b-9ded-45f8c0defd23",
+        "e06ada05-5b3b-44bb-9ecd-0b11f712765d",
+        "1c73e204-4136-4abe-b7ae-944c1694fc24",
+        "3768b55b-c998-4337-aa8f-6f463b36693a",
+        "e58ccd92-f446-458c-8121-8e51c96669cd",
+        "8c8ca343-a447-4042-a2d6-0c6f274e89f0",
+        "138168d8-fefb-4e57-aaf8-eb3e437787a3",
+        "928b891b-2509-4798-9b4b-546d7501785d",
+        "3fc2bdbb-4a57-45c5-964f-28db7a8c7f54",
+        "column_PJJ3eb",
+        "column_f7wHaf",
+        "column_cJDz88"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6": {
+      "type": "multicolumn",
+      "blocks": {
+        "49611033-fd49-40e5-99c0-3b99240f6c6d": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logo_39_a481ccd7-0d86-488b-b7a0-b2b458021767.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Female founders on their most successful pitching strategies</p><p><a href=\"https://www.linkedin.com/pulse/female-founders-most-valuable-pitching-strategies-investors/?trackingId=sS6nhwqETf6rZd4kEaqldw%3D%3D\" title=\"https://www.linkedin.com/pulse/female-founders-most-valuable-pitching-strategies-investors/?trackingId=sS6nhwqETf6rZd4kEaqldw%3D%3D\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "28dc1862-da53-4cb0-8457-55a497d8f87d": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_28.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Anna Boyar wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/1MoevirMagazineNovemberIssue202231.jpg?v=1675265906\" target=\"_blank\" title=\"Anna Boyar wears Chalonne\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "06f56397-fc95-4c18-bbec-a531c3f1f46c": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_25.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne brings a new definition of luxury in Hollywood</p><p><a href=\"https://ktla.com/business/press-releases/ein-presswire/606011685/chalonne-brings-a-new-definition-of-luxury-in-hollywood-at-wear-the-future/\" target=\"_blank\" title=\"https://ktla.com/business/press-releases/ein-presswire/606011685/chalonne-brings-a-new-definition-of-luxury-in-hollywood-at-wear-the-future/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "43c6488f-9495-484e-86f5-27fdaf8730ac": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2023-01-27_at_10.33.28_PM.png",
+            "image_full_width": false,
+            "retina": false,
+            "title": "",
+            "text": "<p>The Best Luxury Gifts for Valentine’s Day</p><p><a href=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-luxury-gifts-1235033677/\" target=\"_blank\" title=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-luxury-gifts-1235033677/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "41128bf4-7ae9-4061-95e0-a36ef65de62a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_37.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Editor's Pick</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/PARADIS.png?v=1680932045\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/PARADIS.png?v=1680932045\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "c7308ffb-01a9-4e4e-9110-9a52bad76e15": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/30.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489\">Read It</a></p>",
+            "link_label": "",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Star_Sightings.pdf?v=1670427489"
+          }
+        },
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_6.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://extratv.com/photos/image_jpg_20221013_db617d57454d447e995561eca217094f/\" target=\"_blank\" title=\"https://extratv.com/photos/image_jpg_20221013_db617d57454d447e995561eca217094f/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ebd4aaf3-f563-4af9-be1f-e2858b6fe7a7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_500_x_250_px_600_x_220_px.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Timeless Elegance</p><p><a href=\"https://digitaleditions.sheridan.com/publication/?m=65722&i=766543&p=50&pre=1&ver=html5\" target=\"_blank\" title=\"https://digitaleditions.sheridan.com/publication/?m=65722&i=766543&p=50&pre=1&ver=html5\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "bfe6c4e4-c870-4604-9e95-b7eebc6e355c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_16.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Joins the Fight Against Breast Cancer</p><p><a href=\"https://markets.businessinsider.com/news/stocks/chalonne-joins-the-fight-against-breast-cancer-1031271485\" target=\"_blank\" title=\"https://markets.businessinsider.com/news/stocks/chalonne-joins-the-fight-against-breast-cancer-1031271485\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "35968953-8a71-4bd2-a48a-fcd5bc060a30": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/21.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Five Things You Need To Thrive and Succeed as a Woman Founder</p><p><a href=\"https://medium.com/authority-magazine/female-founders-carlye-morgan-of-chalonne-on-the-five-things-you-need-to-thrive-and-succeed-as-a-4a7ef7a8388d\" target=\"_blank\" title=\"https://medium.com/authority-magazine/female-founders-carlye-morgan-of-chalonne-on-the-five-things-you-need-to-thrive-and-succeed-as-a-4a7ef7a8388d\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "9e7e41c8-fe0e-4fbe-a134-ad1a85c0aa33": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/23.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>19 Tangible Ways to Make Social Impact Part of Your Business Model</p><p><a href=\"https://www.nasdaq.com/articles/19-tangible-ways-to-make-social-impact-part-of-your-business-model\" target=\"_blank\" title=\"https://www.nasdaq.com/articles/19-tangible-ways-to-make-social-impact-part-of-your-business-model\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "f2b48316-1625-411b-935a-bad5df7528fa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/24.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Doing Too Much Led To Work Exhaustion - Here’s How I Bounced Back</p><p><a href=\"https://www.createcultivate.com/blog/work-exhaustion/\" target=\"_blank\" title=\"https://www.createcultivate.com/blog/work-exhaustion/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cb1e2885-519d-4017-b397-03fbcc409485": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/35.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/E_News.jpg?v=1675265489\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/E_News.jpg?v=1675265489\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "28111a61-4bd0-4413-8e08-01f863ddbc55": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2022-11-22T164721.226.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet our Mentor: Caryle Morgan at Chalonne </p><p><a href=\"https://blogs.newschool.edu/tnschangemakers/2022/08/meet-our-mentor-carlye-morgan-chalonne/\" target=\"_blank\" title=\"https://blogs.newschool.edu/tnschangemakers/2022/08/meet-our-mentor-carlye-morgan-chalonne/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "d90bd261-3d70-41ac-a81b-eb020b62317f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/25.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>High-Achieving Women on How Exactly They Structure Their Days</p><p><a href=\"https://www.blogher.com/living/high-achieving-women-on-how-exactly-they-structure-their-days-35776/\" target=\"_blank\" title=\"https://www.blogher.com/living/high-achieving-women-on-how-exactly-they-structure-their-days-35776/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ee3ccc55-3081-477d-b42a-cc38344a82b1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/36.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Joins the Fight Against Breast Cancer</p><p><a href=\"https://www.yahoo.com/now/chalonne-joins-fight-against-breast-190000303.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAJj7n7VYX0MgABC9D0Lhf7mVMHJRyfay1OyXjv31YKKBsYQgXX2zvSV2QfTJbOzC9m93F_29TM8UV8PknvFxIQtlxrWsYLnzDO5yuIhizfkx83wrgR1MG2NmDpVwmKU8zCo7O2HJBUDL4BW3fpJS-XhjShZ3v51MctwEAUdVe8PC\" target=\"_blank\" title=\"https://www.yahoo.com/now/chalonne-joins-fight-against-breast-190000303.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAJj7n7VYX0MgABC9D0Lhf7mVMHJRyfay1OyXjv31YKKBsYQgXX2zvSV2QfTJbOzC9m93F_29TM8UV8PknvFxIQtlxrWsYLnzDO5yuIhizfkx83wrgR1MG2NmDpVwmKU8zCo7O2HJBUDL4BW3fpJS-XhjShZ3v51MctwEAUdVe8PC\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "189447d6-60b6-48b3-a06e-00f078225f6f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/26.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan</p><p><a href=\"https://canvasrebel.com/meet-carlye-morgan/\" target=\"_blank\" title=\"https://canvasrebel.com/meet-carlye-morgan/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_21.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Kristen Bell wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Screen_Shot_2022-10-19_at_12.23.55_PM.png?v=1675265554\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Screen_Shot_2022-10-19_at_12.23.55_PM.png?v=1675265554\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "b8967dfe-eedf-483a-9700-f8dfeedf424a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/27.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>The 50+ Best Tech Gift Ideas for Everyone</p><p><a href=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-tech-gifts-1234948243/\" target=\"_blank\" title=\"https://www.hollywoodreporter.com/lifestyle/shopping/best-tech-gifts-1234948243/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "40b42463-05d9-4aa6-aa09-007bfa0ee27c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/31.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chani Jindal wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Chani_Jindal_Like_a_Lion.jpg?v=1670427486\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Chani_Jindal_Like_a_Lion.jpg?v=1670427486\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Shoutout_LA_800_x_200_px.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan: Founder, CEO of Chalonne</p><p><a href=\"https://shoutoutla.com/meet-carlye-morgan-founder-ceo-of-chalonne/\" target=\"_blank\" title=\"https://shoutoutla.com/meet-carlye-morgan-founder-ceo-of-chalonne/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2": {
+          "type": "column",
+          "settings": {
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Luxury Gift Guide: VUE Magazine’s Top Gifts for 2021</p><p><a href=\"https://vuenj.com/luxury-gift-guide-vue-magazines-top-gifts-for-2021/\" target=\"_blank\" title=\"https://vuenj.com/luxury-gift-guide-vue-magazines-top-gifts-for-2021/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>These Female Founded Brands Are Perfect For Your Holiday Gifts</p><p><a href=\"https://www.thequalityedit.com/articles/female-founded-holiday-gift-guide\" target=\"_blank\" title=\"https://www.thequalityedit.com/articles/female-founded-holiday-gift-guide\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "6e091548-5a14-4998-8b00-201aea003f20": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_1.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>The 2021 Holiday Luxe List</p><p><a href=\"https://bellamag.co/the-2021-holiday-luxe-list/\" target=\"_blank\" title=\"https://bellamag.co/the-2021-holiday-luxe-list/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_3.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Holiday 2021 Gift Guide</p><p><a href=\"https://destinationluxury.com/home-heart-is-holidays-2021/\" target=\"_blank\" title=\"https://destinationluxury.com/home-heart-is-holidays-2021/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "7b5c9868-8444-4d40-add1-1cd1bef8ed49": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_4.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Fabulous People: Carlye Morgan</p><p><a href=\"https://fabulouscalifornia.com/fabulous-people/fabulous-people-carlye-morgan/\" target=\"_blank\" title=\"https://fabulouscalifornia.com/fabulous-people/fabulous-people-carlye-morgan/\">Read It</a></p>",
+            "link_label": "",
+            "link": "https://fabulouscalifornia.com/fabulous-people/fabulous-people-carlye-morgan/"
+          }
+        },
+        "4cd8073e-0fdc-4800-b3b2-21ca624d8da6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_5.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Gift ideas for the traveler in your life</p><p><a href=\"https://www.sfexaminer.com/culture/holiday-gift-ideas-for-the-traveler-in-your-life/article_967fbb0c-c326-586e-890c-e36227c49fb0.html\" target=\"_blank\" title=\"https://www.sfexaminer.com/culture/holiday-gift-ideas-for-the-traveler-in-your-life/article_967fbb0c-c326-586e-890c-e36227c49fb0.html\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "90b853f1-42e3-4af3-9b9d-1e6bcf89b2d4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_7.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Meet Carlye Morgan of Chalonne in Bel-Air</p><p><a href=\"http://voyagela.com/interview/meet-carlye-morgan-chalonne-bel-air/\" target=\"_blank\" title=\"http://voyagela.com/interview/meet-carlye-morgan-chalonne-bel-air/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "14b1b368-379d-45d9-9f72-ab526edd128c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_500_x_250_px_600_x_220_px.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Best gift ideas and trends for Valentine’s Day</p><p><a href=\"https://mydigitalpublication.com/publication/frame.php?i=648333&p=18&pn=&ver=html5\" target=\"_blank\" title=\"https://mydigitalpublication.com/publication/frame.php?i=648333&p=18&pn=&ver=html5\">Read It</a></p>",
+            "link_label": "",
+            "link": "https://mydigitalpublication.com/publication/frame.php?i=648333&p=18&pn=&ver=html5"
+          }
+        },
+        "79a06754-239c-4f2b-ba6f-c57f0def205f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_9.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Hands on with the meticulous craftsmanship of Chalonne</p>",
+            "link_label": "Read It",
+            "link": "https://appleinsider.com/articles/19/07/01/hands-on-with-chalonnes-1700-luxury-apple-watch-band"
+          }
+        },
+        "612378b9-3782-43d8-a04c-29a61e3d4263": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_10.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Feel like a French girl in Chalonne’s elegant style and practical function</p>",
+            "link_label": "Read It",
+            "link": "https://thelafashion.com/2019/07/24/feel-like-french-girl-chalonne-luxury-watch-straps/"
+          }
+        },
+        "15edc17c-d233-47a2-ac9f-46c5eed71327": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_11.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>A true upgrade for the tech-minded enthusiast</p>",
+            "link_label": "Read It",
+            "link": "https://instoremag.com/a-luxury-watch-strap-for-apple-watches-a-patented-ring-that-wont-spin-and-more-opening-lines-for-august/"
+          }
+        },
+        "478651bf-62ff-4b8e-ba05-5f18d341cd40": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_12.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Introduces a Collection of Ultra-Premium Apple Watch Straps</p><p><a href=\"https://luxexpose.com/chalonne-introduces-a-collection-of-ultra-premium-apple-watch-straps/\" target=\"_blank\" title=\"https://luxexpose.com/chalonne-introduces-a-collection-of-ultra-premium-apple-watch-straps/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "3feb5fab-1a99-4836-996e-2d544d091c7d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_13.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Charitable Luxury Watch Straps</p><p><a href=\"https://www.trendhunter.com/trends/luxury-watch-straps\" target=\"_blank\" title=\"https://www.trendhunter.com/trends/luxury-watch-straps\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "27bf4080-44b4-484e-b15d-8dab444a1a48": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Fashion-Mannuscript-Logo.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne Launches First of a Kind Apple Watch Straps</p><p><a href=\"http://www.mannpublications.com/fashionmannuscript/2019/05/19/chalonne-launches-first-of-a-kind-apple-watch-straps/\" target=\"_blank\" title=\"http://www.mannpublications.com/fashionmannuscript/2019/05/19/chalonne-launches-first-of-a-kind-apple-watch-straps/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ed56e8e8-e31b-4cf5-ba25-212109506c30": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_23.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide1.png?v=1676910833\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide1.png?v=1676910833\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "b5085a09-c562-4698-9a65-4861bdbcdaa5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_41.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide2.png?v=1676910834\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide2.png?v=1676910834\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "714f6b22-d0a6-42f3-b782-42fbf43c4f0d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_6.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/EXTRA_Jamie_Lynn_Sigler_Wears_Chalonne_Apple_Watch_Band.png?v=1680931790\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/EXTRA_Jamie_Lynn_Sigler_Wears_Chalonne_Apple_Watch_Band.png?v=1680931790\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "a697c572-7c23-4c2c-a2e0-c270a2db2a4c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4_41956c1f-1e6a-4aa7-838b-3fc52d7f757a.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide4.png?v=1676910833\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide4.png?v=1676910833\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "f122aaf1-e99e-4a7f-adb2-ac3b68fc73ca": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_42.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Jamie Lynn Sigler wears Chalonne</p><p><a href=\"https://pagesix.com/2020/02/18/madonnas-daughter-lourdes-hits-the-town-and-more-star-snaps/#13\" target=\"_blank\" title=\"https://pagesix.com/2020/02/18/madonnas-daughter-lourdes-hits-the-town-and-more-star-snaps/#13\">Read it</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "b47b077f-e382-49c4-9234-9aa12f5f0724": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_14.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>One of the more exciting companies I’ve heard of in years</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide5.png?v=1676910833\" target=\"_blank\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "f3e9c916-f768-4530-8719-c03f01d830a9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_32.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Our Top Fashion Picks during Covid19</p><p><a href=\"https://gothamology.com/lifestyle/fashion/our-top-fashion-picks-during-covid-19/\" target=\"_blank\" title=\"https://gothamology.com/lifestyle/fashion/our-top-fashion-picks-during-covid-19/\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "94123425-82a9-4ae0-a058-10322bce8988": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_34_486e4874-c3c3-46aa-9413-c2da45cdd96f.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>Unparalleled Luxury for Your Wrist</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide10.png?v=1676910833\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide10.png?v=1676910833\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "f326579b-dce1-4124-a63d-9addaef4e619": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_36_3d3ff4fc-d1c3-4d71-89f4-0197d849c973.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Chalonne bridges the gap between jewellery and technology</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Jewellery_Time.png?v=1680932373\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Jewellery_Time.png?v=1680932373\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "72f6e4d0-27db-42f2-9415-dce6b4d338a2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_38.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>Interchangeable Watch Bands from Chalonne</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide9.png?v=1676910833\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/Slide9.png?v=1676910833\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "1f14e1f6-d49e-4449-a427-37bace1b0c92": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_33.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>A fun fashion item that goes great with an Apple Watch</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/MYL.A.LIFESTYLE.png?v=1680932176\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/MYL.A.LIFESTYLE.png?v=1680932176\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "49611033-fd49-40e5-99c0-3b99240f6c6d",
+        "28dc1862-da53-4cb0-8457-55a497d8f87d",
+        "06f56397-fc95-4c18-bbec-a531c3f1f46c",
+        "43c6488f-9495-484e-86f5-27fdaf8730ac",
+        "41128bf4-7ae9-4061-95e0-a36ef65de62a",
+        "c7308ffb-01a9-4e4e-9110-9a52bad76e15",
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a",
+        "ebd4aaf3-f563-4af9-be1f-e2858b6fe7a7",
+        "bfe6c4e4-c870-4604-9e95-b7eebc6e355c",
+        "35968953-8a71-4bd2-a48a-fcd5bc060a30",
+        "9e7e41c8-fe0e-4fbe-a134-ad1a85c0aa33",
+        "f2b48316-1625-411b-935a-bad5df7528fa",
+        "cb1e2885-519d-4017-b397-03fbcc409485",
+        "28111a61-4bd0-4413-8e08-01f863ddbc55",
+        "d90bd261-3d70-41ac-a81b-eb020b62317f",
+        "ee3ccc55-3081-477d-b42a-cc38344a82b1",
+        "189447d6-60b6-48b3-a06e-00f078225f6f",
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d",
+        "b8967dfe-eedf-483a-9700-f8dfeedf424a",
+        "40b42463-05d9-4aa6-aa09-007bfa0ee27c",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3",
+        "6e091548-5a14-4998-8b00-201aea003f20",
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5",
+        "7b5c9868-8444-4d40-add1-1cd1bef8ed49",
+        "4cd8073e-0fdc-4800-b3b2-21ca624d8da6",
+        "90b853f1-42e3-4af3-9b9d-1e6bcf89b2d4",
+        "14b1b368-379d-45d9-9f72-ab526edd128c",
+        "79a06754-239c-4f2b-ba6f-c57f0def205f",
+        "612378b9-3782-43d8-a04c-29a61e3d4263",
+        "15edc17c-d233-47a2-ac9f-46c5eed71327",
+        "478651bf-62ff-4b8e-ba05-5f18d341cd40",
+        "3feb5fab-1a99-4836-996e-2d544d091c7d",
+        "27bf4080-44b4-484e-b15d-8dab444a1a48",
+        "ed56e8e8-e31b-4cf5-ba25-212109506c30",
+        "b5085a09-c562-4698-9a65-4861bdbcdaa5",
+        "714f6b22-d0a6-42f3-b782-42fbf43c4f0d",
+        "a697c572-7c23-4c2c-a2e0-c270a2db2a4c",
+        "f122aaf1-e99e-4a7f-adb2-ac3b68fc73ca",
+        "b47b077f-e382-49c4-9234-9aa12f5f0724",
+        "f3e9c916-f768-4530-8719-c03f01d830a9",
+        "94123425-82a9-4ae0-a058-10322bce8988",
+        "f326579b-dce1-4124-a63d-9addaef4e619",
+        "72f6e4d0-27db-42f2-9415-dce6b4d338a2",
+        "1f14e1f6-d49e-4449-a427-37bace1b0c92"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "c4fc13f0-156f-49ee-b1b0-213ae7ee5a00": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15550672142383__c4fc13f0-156f-49ee-b1b0-213ae7ee5a00-167582683804d074a4-1": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Logos_33.png",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>A fun fashion item that goes great with an Apple Watch</p><p><a href=\"https://cdn.shopify.com/s/files/1/2600/9266/files/MYL.A.LIFESTYLE.png?v=1680932176\" target=\"_blank\" title=\"https://cdn.shopify.com/s/files/1/2600/9266/files/MYL.A.LIFESTYLE.png?v=1680932176\">Read It</a></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15550672142383__c4fc13f0-156f-49ee-b1b0-213ae7ee5a00-167582683804d074a4-1"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "216dd984-ae81-4fad-a459-4e4c1b120adb",
+    "b5a84f8d-9ef5-40bb-b556-96ea22928c4a",
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6",
+    "c4fc13f0-156f-49ee-b1b0-213ae7ee5a00"
+  ]
+}

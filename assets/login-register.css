@@ -1,0 +1,581 @@
+/* Chalonne Auth Styles */
+* {
+  box-sizing: border-box;
+}
+
+.chalonne-auth-wrapper {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--auth-bg-color, #f8f8f8);
+  padding: 0;
+  margin: 0;
+}
+
+/* Background Image Layout */
+.chalonne-auth-wrapper.layout-background-image,
+.chalonne-auth-wrapper.layout-background-image-left,
+.chalonne-auth-wrapper.layout-background-image-right {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.chalonne-auth-wrapper.layout-background-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.chalonne-auth-wrapper.layout-background-image .chalonne-auth-container {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.chalonne-auth-wrapper.layout-background-image .chalonne-auth-forms {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+/* Background Image with Form Positioned Left or Right */
+.chalonne-auth-wrapper.layout-background-image-left .chalonne-auth-container,
+.chalonne-auth-wrapper.layout-background-image-right .chalonne-auth-container {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  justify-content: flex-start;
+}
+
+.chalonne-auth-wrapper.layout-background-image-right .chalonne-auth-container {
+  justify-content: flex-end;
+}
+
+.chalonne-auth-wrapper.layout-background-image-left .chalonne-auth-forms,
+.chalonne-auth-wrapper.layout-background-image-right .chalonne-auth-forms {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  max-width: 550px;
+}
+
+@media (min-width: 768px) {
+  .chalonne-auth-wrapper.layout-background-image-left .chalonne-auth-forms,
+  .chalonne-auth-wrapper.layout-background-image-right .chalonne-auth-forms {
+    max-width: 550px;
+  }
+}
+
+.chalonne-auth-container {
+  display: flex;
+  max-width: 100%;
+  width: 100%;
+  background: white;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .chalonne-auth-wrapper {
+    padding: 20px 20px;
+  }
+  
+  .chalonne-auth-container {
+    max-width: 1100px;
+    flex-direction: row;
+    min-height: 650px;
+            background-color: transparent;
+  }
+
+  /* Image Right Layout */
+  .chalonne-auth-wrapper.layout-image-right .chalonne-auth-container {
+    flex-direction: row-reverse;
+  }
+}
+
+/* Left Side - Image */
+.chalonne-auth-image {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .chalonne-auth-image {
+    display: block;
+    flex: 0 0 45%;
+  }
+
+  /* Hide image for background layouts */
+  .layout-background-image .chalonne-auth-image,
+  .layout-background-color .chalonne-auth-image {
+    display: none;
+  }
+}
+
+.chalonne-auth-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right Side - Forms */
+.chalonne-auth-forms {
+  flex: 1;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background-color: var(--form-bg-color, #fafafa);
+}
+
+@media (min-width: 768px) {
+  .chalonne-auth-forms {
+    padding: 40px 50px;
+    justify-content: center;
+  }
+
+  /* Full width for background layouts */
+  .layout-background-image .chalonne-auth-forms,
+  .layout-background-color .chalonne-auth-forms {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .chalonne-auth-forms {
+    padding: 40px 50px;
+  }
+}
+
+.chalonne-auth-header {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .chalonne-auth-header {
+    margin-bottom: 10px;
+  }
+}
+
+.chalonne-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  color: #666;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  max-width: 245px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chalonne-logo img {
+  max-height: 45px;
+  width: auto;
+}
+
+.chalonne-logo svg {
+  width: 24px;
+  height: 24px;
+  color: #888;
+}
+
+.chalonne-auth-subtitle {
+  font-size: 21px;
+  line-height: 1.5;
+  color: #666;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Tabs */
+.chalonne-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #d9d9d9;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .chalonne-tabs {
+    margin-bottom: 35px;
+  }
+}
+
+.chalonne-tab {
+  background: none;
+  border: none;
+  padding: 0 30px 12px;
+  font-size: 36px;
+  color: #999999;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.chalonne-tab:hover {
+  color: #666;
+}
+
+.chalonne-tab-active {
+  color: #000;
+}
+
+.chalonne-tab-active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #000;
+}
+
+/* Form Wrapper - Centered and Responsive */
+.chalonne-form-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .chalonne-form-wrapper {
+    max-width: 450px;
+  }
+}
+
+.chalonne-form-wrapper#recover {
+  display: none;
+}
+
+.chalonne-form-wrapper#recover:target {
+  display: flex;
+}
+
+.chalonne-form-wrapper#recover:target ~ #login {
+  display: none;
+}
+
+/* Form Groups */
+.chalonne-form-group {
+  margin-bottom: 0;
+  position: relative;
+}
+
+.chalonne-form-group label {
+  display: block;
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.chalonne-form-group input {
+  width: 100%;
+  padding: 11px 0;
+  border: none;
+  border-bottom: 1px solid #999999;
+  font-size: 13px;
+  transition: border-color 0.2s ease;
+  background-color: transparent;
+  font-family: inherit;
+  color: #1a1a1a;
+  max-height: fit-content;
+}
+
+.chalonne-form-group input:focus {
+  outline: none;
+  border-bottom-color: #1a1a1a;
+}
+
+.chalonne-form-group input.error {
+  border-bottom-color: #e74c3c;
+}
+
+.chalonne-form-group input::placeholder {
+  color: #999999;
+  font-size: 13px;
+}
+
+/* Password Toggle */
+.chalonne-password-toggle {
+  position: absolute;
+  right: 0;
+  bottom: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #999999;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.chalonne-password-toggle:hover {
+  color: #666;
+}
+
+.chalonne-password-toggle.active {
+  color: #1a1a1a;
+}
+
+/* Forgot Password Link */
+.chalonne-forgot-link {
+  text-align: center;
+  margin: 8px 0 20px;
+}
+
+.chalonne-forgot-link a {
+  font-size: 12px;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.chalonne-forgot-link a:hover {
+  color: #1a1a1a;
+}
+
+/* Checkbox */
+.chalonne-form-options {
+  margin-bottom: 10px;
+}
+
+.chalonne-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #202020;
+  line-height: 1.6;
+  cursor: pointer;
+  user-select: none;
+}
+
+.chalonne-checkbox input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.chalonne-checkbox .checkmark {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #d9d9d9;
+  position: relative;
+  transition: all 0.2s ease;
+  margin-top: 2px;
+  background-color: transparent;
+}
+
+.chalonne-checkbox input:checked ~ .checkmark {
+  background-color: #4285f4;
+  border-color: #4285f4;
+}
+
+span.checkmark {
+  margin-top: 5px;
+}
+
+.chalonne-checkbox .checkmark::after {
+  content: '';
+  position: absolute;
+  display: none;
+  left: 5px;
+  top: 2px;
+  width: 3px;
+  height: 7px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.chalonne-checkbox input:checked ~ .checkmark::after {
+  display: block;
+}
+
+.chalonne-checkbox .checkbox-text {
+  flex: 1;
+}
+
+/* Primary Button */
+.chalonne-btn-primary {
+  width: 100%;
+  padding: 14px 20px;
+  background-color: #1a1a1a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  text-transform: uppercase;
+  font-family: inherit;
+}
+
+.chalonne-btn-primary:hover {
+  background-color: #333;
+}
+
+.chalonne-btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Form Footer */
+.chalonne-form-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #666;
+}
+
+.chalonne-form-footer span {
+  color: #151515;
+}
+
+.chalonne-link {
+  color: #1a1a1a;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+  font-weight: 400;
+}
+
+.chalonne-link:hover {
+  color: #666;
+}
+
+/* Error Messages */
+.chalonne-error-message {
+  background-color: #fff5f5;
+  border: 1px solid #fed7d7;
+  color: #c53030;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+a.chalonne-link.forgot {
+  font-size: 14px;
+  text-align: center;
+  width: 100%;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .chalonne-auth-forms {
+    padding: 25px 20px;
+  }
+
+  .chalonne-auth-header {
+    margin-bottom: 15px;
+  }
+
+  .chalonne-logo {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .chalonne-auth-subtitle {
+    font-size: 12px;
+  }
+
+  .chalonne-tabs {
+    gap: 0;
+    margin-bottom: 25px;
+  }
+
+  .chalonne-tab {
+    font-size: 20px;
+    padding: 0 20px 10px;
+    width: 50%;
+  }
+
+  .chalonne-form-wrapper {
+    max-width: 100%;
+  }
+
+  .chalonne-form-group {
+    margin-bottom: 0;
+  }
+
+  .chalonne-btn-primary {
+    padding: 13px 20px;
+    font-size: 11px;
+  }
+
+  .chalonne-form-footer {
+    font-size: 12px;
+    margin-top: 15px;
+  }
+
+  .chalonne-checkbox {
+    font-size: 12px;
+  }
+
+  .chalonne-forgot-link {
+    margin: 6px 0 18px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 374px) {
+  .chalonne-auth-forms {
+    padding: 20px 15px;
+  }
+
+  .chalonne-tab {
+    font-size: 18px;
+    padding: 0 15px 10px;
+  }
+
+  .chalonne-form-wrapper {
+    max-width: 100%;
+  }
+}
+
+/* Large tablets and small desktops */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .chalonne-form-wrapper {
+    max-width: 420px;
+  }
+}
+
+/* Large desktops */
+@media (min-width: 1440px) {
+  .chalonne-form-wrapper {
+    max-width: 480px;
+  }
+}
+
+/* Remove old styles compatibility */
+.thb-form-container,
+.thb-login-form,
+.thb-register-form {
+  display: none !important;
+}

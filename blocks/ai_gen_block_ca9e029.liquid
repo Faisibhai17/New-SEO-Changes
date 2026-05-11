@@ -1,0 +1,105 @@
+{% doc %}
+  @prompt
+    Create a custom heading 3 (H3) block with separate font size controls for desktop and mobile devices. Include settings to adjust the heading text, desktop font size, and mobile font size independently.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-custom-heading-{{ ai_gen_id }} {
+    margin: 0;
+    font-family: {{ settings.heading_font.family }}, {{ settings.heading_font.fallback_families }};
+    font-weight: {{ settings.heading_font.weight }};
+    font-style: {{ settings.heading_font.style }};
+    color: {{ block.settings.text_color }};
+    text-align: {{ block.settings.text_alignment }};
+    line-height: 1.2;
+    font-size: {{ block.settings.font_size_mobile }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .ai-custom-heading-{{ ai_gen_id }} {
+      font-size: {{ block.settings.font_size_desktop }}px;
+    }
+  }
+{% endstyle %}
+
+<h3 
+  class="ai-custom-heading-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  {{ block.settings.heading_text }}
+</h3>
+
+{% schema %}
+{
+  "name": "Custom heading 3",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading_text",
+      "label": "Heading text",
+      "default": "Your heading text"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "min": 12,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "label": "Desktop font size",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "min": 12,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Mobile font size",
+      "default": 24
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#151515"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom heading 3"
+    }
+  ],
+  "tag": null
+}
+{% endschema %}

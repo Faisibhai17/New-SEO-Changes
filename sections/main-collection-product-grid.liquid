@@ -1,0 +1,145 @@
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+{%- liquid
+	assign full_width = section.settings.full_width
+	assign enable_filtering = section.settings.enable_filtering
+	assign enable_sorting = section.settings.enable_sorting
+	assign pagination_type = section.settings.pagination_type
+	assign products_per_page = section.settings.products_per_page
+	assign columns_desktop = section.settings.columns_desktop
+	assign facets_desktop = section.settings.facets_desktop
+-%}
+{%- render 'facets-mobile', results: collection, enable_filtering: enable_filtering, enable_sorting: enable_sorting -%}
+<div class="row {% if full_width %}full-width-row{% endif %}">
+	<div class="small-12 columns">
+		{%- paginate collection.products by products_per_page -%}
+			<div class="collection-container section-spacing-bottom">
+				<div id="ProductGridContainer">
+					<div class="sidebar-container facets--{{ facets_desktop }} results--{{ collection.products.size }}">
+						{%- if facets_desktop == 'sidebar' -%}
+							{%- render 'facets-desktop', results: collection, enable_filtering: enable_filtering, enable_sorting: enable_sorting -%}
+						{%- endif -%}
+						<div>
+							{%- if collection.products.size == 0 -%}
+								<div class="collection-empty">
+									{% render 'svg-icons' with 'thb-no-products' %}
+									<p>
+										{{ 'sections.collection_template.empty' | t }}<br>
+										{%- if collection.terms -%}
+										{{ 'sections.collection_template.use_fewer_filters_html' | t: link: collection.url }}
+										{%- endif -%}
+									</p>
+								</div>
+							{%- else -%}
+								{%- render 'facets-bar', results: collection, enable_filtering: enable_filtering, enable_sorting: enable_sorting -%}
+								<ul id="product-grid" data-id="{{ section.id }}" class="products collection row small-up-2 medium-up-{{ columns_desktop }} pagination--{{ pagination_type }}">
+									{%- for product in collection.products -%}
+                                      {% unless product.tags contains 'hidden' %}
+										<li class="column">
+											{% render 'product-card', product_card_product: product %}
+										</li>
+                                          {% endunless %}
+									{%- endfor -%}
+								</ul>
+								{% render 'pagination', paginate: paginate, pagination_type: pagination_type, id: section.id %}
+
+							{%- endif -%}
+						</div>
+					</div>
+				</div>
+			</div>
+		{%- endpaginate -%}
+	</div>
+</div>
+
+{%- if enable_filtering -%}
+{{ 'facets.css' | asset_url | stylesheet_tag }}
+{{ 'nouislider.js' | asset_url | script_tag }}
+<script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
+{%- endif -%}
+
+{% schema %}
+  {
+    "name": "Product grid",
+    "settings": [
+			{
+				"type": "checkbox",
+				"id": "full_width",
+				"default": false,
+				"label": "Make section full width"
+			},
+			{
+        "type": "range",
+        "id": "products_per_page",
+        "min": 2,
+        "max": 24,
+        "step": 1,
+        "label": "Number of products",
+        "default": 12
+      },
+			{
+        "type": "range",
+        "id": "columns_desktop",
+        "min": 2,
+        "max": 5,
+        "step": 1,
+        "label": "Number of columns on desktop",
+        "default": 3
+      },
+			{
+	      "type": "select",
+	      "id": "pagination_type",
+	      "options": [
+	        {
+	          "value": "paginated",
+	          "label": "Paginated"
+	        },
+	        {
+	          "value": "loadmore",
+	          "label": "Click to load"
+	        },
+	        {
+	          "value": "infinite",
+	          "label": "Infinite"
+	        }
+	      ],
+	      "default": "paginated",
+	      "label": "Pagination",
+	      "info": "Choose how additional pages of products are navigated."
+	    },
+	    {
+	      "type": "header",
+	      "content": "Filtering and sorting"
+	    },
+	    {
+	      "type": "checkbox",
+	      "id": "enable_filtering",
+	      "default": true,
+	      "label": "Enable filtering",
+	      "info": "Customize [filters](/admin/menus)"
+	    },
+	    {
+	      "type": "checkbox",
+	      "id": "enable_sorting",
+	      "default": true,
+	      "label": "Enable sorting"
+	    },
+			{
+	      "type": "select",
+	      "id": "facets_desktop",
+	      "options": [
+	        {
+	          "value": "sidebar",
+	          "label": "Sidebar"
+	        },
+	        {
+	          "value": "drawer",
+	          "label": "Drawer"
+	        }
+	      ],
+	      "default": "sidebar",
+	      "label": "Desktop position",
+	      "info": "Position of filters on desktop"
+	    }
+    ]
+  }
+{% endschema %}

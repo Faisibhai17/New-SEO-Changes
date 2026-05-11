@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1760478445d1a5cfe1": {
+      "type": "apps",
+      "blocks": {
+        "tinyseo_heading_one_block_grarn6": {
+          "type": "shopify://apps/tinyseo/blocks/heading-one-block/0605268f-f7c4-4e95-b560-e43df7d59ae4",
+          "settings": {
+            "heading_one": "Blog",
+            "text_align": "center",
+            "font_size": 49,
+            "font_weight": "normal",
+            "line_height": 36,
+            "color": "#000000",
+            "margin_top": 20,
+            "margin_right": 5,
+            "margin_bottom": 20,
+            "margin_left": 5,
+            "custom_css": ""
+          }
+        }
+      },
+      "block_order": [
+        "tinyseo_heading_one_block_grarn6"
+      ],
+      "settings": {}
+    },
+    "rich_text_XtGWTM": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_GDx78g": {
+          "type": "subheading",
+          "settings": {
+            "text": "Apple Watch Band Style Guides"
+          }
+        },
+        "text_8hYYwe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you're exploring luxury Apple Watch bands, these guides offer helpful insights into materials, craftsmanship, and styling.</p><p><a href=\"/blogs/journal/best-luxury-apple-watch-bands-for-women\" title=\"Best Luxury Apple Watch Bands for Women (2026 Style Guide)\">Best Luxury Apple Watch Bands for Women</a><br/><a href=\"/blogs/journal/best-alternatives-to-hermes-apple-watch-bands\" title=\"The Best Alternatives to Hermès Apple Watch Bands\">Best Alternatives to Hermès Apple Watch Bands</a><br/><a href=\"/blogs/journal/apple-watch-bands-that-look-like-jewelry\" title=\"Apple Watch Bands That Look Like Jewelry\">Apple Watch Bands That Look Like Jewelry</a><br/><a href=\"/blogs/journal/build-your-apple-watch-band-wardrobe\" title=\"Build Your Apple Watch Band Wardrobe\">Build Your Apple Watch Band Wardrobe</a><br/><a href=\"/blogs/journal/luxury-apple-watch-bands-handcrafted-in-france\" title=\"Luxury Apple Watch Bands Handcrafted in France\">Luxury Apple Watch Bands Handcrafted in France</a></p><p>Featured stories:<br/><a href=\"/blogs/journal/an-invitation-to-be-first-this-valentine-s-day\" title=\"An Invitation to be First this Valentine's Day\">An Invitation to be First this Valentine's Day</a><br/><a href=\"/blogs/journal/ac-design-of-excellence-finalist\" title=\"AC Design of Excellence Finalist\">AC Design of Excellence Finalist</a><br/><a href=\"/blogs/journal/meet-the-calafate-1\" title=\"Meet the Calafate\">Meet the Calafate</a><br/><a href=\"/blogs/journal/meet-the-bedarra\" title=\"Meet the Bedarra\">Meet the Bedarra</a><br/><a href=\"/blogs/journal/transform-your-apple-watch-chalonne-bands-at-samaritaine\" title=\"Transform Your Apple Watch: Chalonne Bands at Samaritaine\">Transform Your Apple Watch: Chalonne Bands at Samaritaine</a></p><p></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_GDx78g",
+        "text_8hYYwe"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "main-blog-header": {
+      "type": "main-blog-header",
+      "disabled": true,
+      "settings": {
+        "heading": "Blog",
+        "description": "<h3>Apple Watch Band Style Guides</h3><p>If you're exploring luxury Apple Watch bands, these guides offer helpful insights into materials, craftsmanship, and styling.</p><p>• Best Luxury Apple Watch Bands for Women<br/><br/>• Designer Apple Watch Bands for Women<br/><br/>• Best Alternatives to Hermès Apple Watch Bands<br/><br/>• Apple Watch Bands That Look Like Jewelry<br/><br/>• Build Your Apple Watch Band Wardrobe<br/><br/>• Luxury Apple Watch Bands Handcrafted in France</p><p></p>",
+        "show_category_list": false
+      }
+    },
+    "main-blog": {
+      "type": "main-blog",
+      "settings": {
+        "image_ratio": "landscape",
+        "show_date": false,
+        "show_excerpt": true
+      }
+    }
+  },
+  "order": [
+    "1760478445d1a5cfe1",
+    "rich_text_XtGWTM",
+    "main-blog-header",
+    "main-blog"
+  ]
+}

@@ -1,0 +1,325 @@
+{% doc %}
+  @prompt
+    Create a customizable H1 heading block with separate font size controls for mobile and desktop devices. Include options for text alignment, color, and spacing that work responsively across all screen sizes.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-heading-block-{{ ai_gen_id }} {
+    padding-top: {{ block.settings.spacing_top_mobile }}px;
+    padding-bottom: {{ block.settings.spacing_bottom_mobile }}px;
+    padding-left: {{ block.settings.spacing_horizontal_mobile }}px;
+    padding-right: {{ block.settings.spacing_horizontal_mobile }}px;
+  }
+
+  .ai-heading-{{ ai_gen_id }} {
+    font-family: {{ block.settings.heading_font.family }}, {{ block.settings.heading_font.fallback_families }};
+    font-weight: {{ block.settings.heading_font.weight }};
+    font-style: {{ block.settings.heading_font.style }};
+    color: {{ block.settings.text_color }};
+    text-align: {{ block.settings.text_alignment_mobile }};
+    font-size: {{ block.settings.font_size_mobile }}px;
+    line-height: {{ block.settings.line_height }};
+    letter-spacing: {{ block.settings.letter_spacing }}em;
+    margin: 0;
+    word-wrap: break-word;
+    {% if block.settings.text_transform != 'none' %}
+      text-transform: {{ block.settings.text_transform }};
+    {% endif %}
+    {% if block.settings.font_weight != 'normal' %}
+      font-weight: {{ block.settings.font_weight }};
+    {% endif %}
+  }
+
+  @media screen and (min-width: 750px) {
+    .ai-heading-block-{{ ai_gen_id }} {
+      padding-top: {{ block.settings.spacing_top_desktop }}px;
+      padding-bottom: {{ block.settings.spacing_bottom_desktop }}px;
+      padding-left: {{ block.settings.spacing_horizontal_desktop }}px;
+      padding-right: {{ block.settings.spacing_horizontal_desktop }}px;
+    }
+
+    .ai-heading-{{ ai_gen_id }} {
+      font-size: {{ block.settings.font_size_desktop }}px;
+      text-align: {{ block.settings.text_alignment_desktop }};
+    }
+  }
+{% endstyle %}
+
+<div class="ai-heading-block-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  {% if block.settings.heading_text != blank %}
+    <h1 class="ai-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h1>
+  {% else %}
+    <h1 class="ai-heading-{{ ai_gen_id }}" style="color: #999; font-style: italic;">Add your heading text</h1>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Custom H1 heading",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "textarea",
+      "id": "heading_text",
+      "label": "Heading text",
+      "default": "Your custom heading"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "font_picker",
+      "id": "heading_font",
+      "label": "Font",
+      "default": "cardo_n4"
+    },
+    {
+      "type": "select",
+      "id": "font_weight",
+      "label": "Font weight",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "bold",
+          "label": "Bold"
+        },
+        {
+          "value": "100",
+          "label": "100 - Thin"
+        },
+        {
+          "value": "200",
+          "label": "200 - Extra Light"
+        },
+        {
+          "value": "300",
+          "label": "300 - Light"
+        },
+        {
+          "value": "400",
+          "label": "400 - Normal"
+        },
+        {
+          "value": "500",
+          "label": "500 - Medium"
+        },
+        {
+          "value": "600",
+          "label": "600 - Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "700 - Bold"
+        },
+        {
+          "value": "800",
+          "label": "800 - Extra Bold"
+        },
+        {
+          "value": "900",
+          "label": "900 - Black"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "type": "select",
+      "id": "text_transform",
+      "label": "Text transform",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        },
+        {
+          "value": "lowercase",
+          "label": "Lowercase"
+        },
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "range",
+      "id": "line_height",
+      "min": 0.8,
+      "max": 2,
+      "step": 0.1,
+      "label": "Line height",
+      "default": 1.2
+    },
+    {
+      "type": "range",
+      "id": "letter_spacing",
+      "min": -0.1,
+      "max": 0.5,
+      "step": 0.1,
+      "unit": "em",
+      "label": "Letter spacing",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Font size"
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "min": 16,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile font size",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "min": 20,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop font size",
+      "default": 48
+    },
+    {
+      "type": "header",
+      "content": "Alignment"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment_mobile",
+      "label": "Mobile alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment_desktop",
+      "label": "Desktop alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#151515"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "spacing_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Top spacing (mobile)",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "spacing_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom spacing (mobile)",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "spacing_horizontal_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Horizontal spacing (mobile)",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "spacing_top_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Top spacing (desktop)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "spacing_bottom_desktop",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom spacing (desktop)",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "spacing_horizontal_desktop",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Horizontal spacing (desktop)",
+      "default": 20
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom H1 heading"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,177 @@
+{{ 'login-register.css' | asset_url | stylesheet_tag }}
+
+<style>
+  :root {
+    --auth-bg-color: {{ settings.background_color | default: '#f8f8f8' }};
+    --form-bg-color: {{ settings.form_background_color | default: '#fafafa' }};
+  }
+</style>
+
+{% assign layout_style = settings.layout_style | default: 'image_left' %}
+{% assign layout_class = 'layout-' | append: layout_style | replace: '_', '-' %}
+
+<div class="chalonne-auth-wrapper {{ layout_class }}"
+     {% if layout_style == 'background_image' or layout_style == 'background_image_left' or layout_style == 'background_image_right' %}
+       {% if settings.background_image %}
+         style="background-image: url('{{ settings.background_image | image_url }}');"
+       {% endif %}
+     {% endif %}>
+  <div class="chalonne-auth-container">
+    <!-- Left/Right Side - Image -->
+    {% if settings.login_image and layout_style != 'background_image' and layout_style != 'background_image_left' and layout_style != 'background_image_right' and layout_style != 'background_color' %}
+    <div class="chalonne-auth-image">
+      <img src="{{ settings.login_image | image_url }}" alt="Chalonne Fashion" />
+    </div>
+    {% endif %}
+
+    <!-- Right/Left Side - Forms -->
+    <div class="chalonne-auth-forms">
+      <div class="chalonne-auth-header">
+        <div class="chalonne-logo">
+          {% if settings.logo_image %}
+            <img src="{{ settings.logo_image | image_url }}" alt="{{ shop.name }}" />
+          {% else %}
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1"/>
+              <path d="M10 6v8M6 10h8" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <span>CHALONNE</span>
+          {% endif %}
+        </div>
+        {% if settings.auth_subtitle != blank %}
+        <p class="chalonne-auth-subtitle">
+          {{ settings.auth_subtitle }}
+        </p>
+        {% endif %}
+      </div>
+
+      <!-- Password Recovery Form -->
+      <div class="chalonne-form-wrapper" id="recover">
+        <div class="chalonne-tabs">
+          <a href="#login" class="chalonne-tab">Sign in</a>
+          <button class="chalonne-tab chalonne-tab-active">Reset Password</button>
+        </div>
+
+        {%- form 'recover_customer_password' -%}
+          <h4 class="chalonne-form-title">{{ 'customer.recover_password.title' | t }}</h4>
+          <p class="chalonne-form-description">{{ 'customer.recover_password.subtext' | t }}</p>
+
+          {%- if form.errors -%}
+            <div class="chalonne-error-message">
+              {{ form.errors.messages['form'] }}
+            </div>
+          {%- endif -%}
+
+          <div class="chalonne-form-group">
+            <label for="RecoverEmail">Email Address</label>
+            <input 
+              type="email"
+              value=""
+              name="email"
+              id="RecoverEmail"
+              autocorrect="off"
+              autocapitalize="off"
+              autocomplete="email"
+              placeholder="you@email.com"
+              {% if form.errors %}
+                aria-invalid="true"
+                aria-describedby="RecoverEmail-email-error"
+                autofocus
+              {% endif %}
+            >
+          </div>
+
+          <button type="submit" class="chalonne-btn-primary">
+            {{ 'customer.login_page.submit' | t | escape }}
+          </button>
+
+          <div class="chalonne-form-footer">
+            <a href="#login" class="chalonne-link">
+              {{ 'customer.login_page.cancel' | t }}
+            </a>
+          </div>
+        {%- endform -%}
+      </div>
+
+      <!-- Login Form -->
+      <div class="chalonne-form-wrapper" id="login">
+        <div class="chalonne-tabs">
+          <button class="chalonne-tab chalonne-tab-active">Sign in</button>
+          <a href="{{ routes.account_register_url }}" class="chalonne-tab">Sign up</a>
+        </div>
+
+        {% form 'customer_login', novalidate: 'novalidate' %}
+          {% if form.errors %}
+            <div class="chalonne-error-message">
+              {{ form.errors | default_errors }}
+            </div>
+          {% endif %}
+
+          <div class="chalonne-form-group">
+            <label for="customer_email">Email Address</label>
+            <input 
+              type="email" 
+              name="customer[email]" 
+              id="customer_email"
+              value=""
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="off"
+              placeholder="you@email.com"
+            />
+          </div>
+
+          <div class="chalonne-form-group">
+            <label for="customer_password">Password</label>
+            <input 
+              type="password" 
+              name="customer[password]" 
+              id="customer_password"
+              value="" 
+              placeholder="••••••••"
+            />
+            <button type="button" class="chalonne-password-toggle" onclick="togglePassword('customer_password', this)">
+              <svg class="eye-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M10 4C5 4 1.73 7.11 1 10c.73 2.89 4 6 9 6s8.27-3.11 9-6c-.73-2.89-4-6-9-6zm0 10a4 4 0 110-8 4 4 0 010 8zm0-6a2 2 0 100 4 2 2 0 000-4z" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="chalonne-form-options">
+
+            {% comment %} <label class="chalonne-checkbox">
+              <input type="checkbox" name="remember" checked>
+              <span class="checkmark"></span>
+              Sign up to our newsletter and be the first one to know about drops, news and more!
+            </label> {% endcomment %}
+          </div>
+
+          <a href="#recover" class="chalonne-link forgot">Forgot Password?</a>
+          
+          <button type="submit" class="chalonne-btn-primary">
+            SIGN IN NOW
+          </button>
+
+          <div class="chalonne-form-footer">
+            <span>Don't have an account</span>
+            <span class="chalonne-divider"> ?</span>
+            <a href="{{ routes.account_register_url }}" class="chalonne-link">Create Now</a>
+          </div>
+        {% endform %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function togglePassword(inputId, button) {
+  const input = document.getElementById(inputId);
+  if (input.type === 'password') {
+    input.type = 'text';
+    button.classList.add('active');
+  } else {
+    input.type = 'password';
+    button.classList.remove('active');
+  }
+}
+</script>

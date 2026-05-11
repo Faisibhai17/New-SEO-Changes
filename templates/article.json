@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "settings": {}
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "tags": {
+          "type": "tags",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "article_show_excerpt": false,
+            "excerpt_length": 20,
+            "article_show_sharing": true
+          }
+        },
+        "featured_image": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "image_ratio": "adapt"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "tags",
+        "title",
+        "featured_image",
+        "content"
+      ],
+      "settings": {
+        "article_show_date": false,
+        "article_show_author": false
+      }
+    },
+    "48ba991e-5d65-4fcd-8ae3-8319d945002a": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 100,
+        "border_separator": true,
+        "border_separator_full": true
+      }
+    },
+    "860cc4da-74cb-4d69-a042-5975b0f5a7db": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "heading": "Shop Our Bestsellers",
+        "heading_left": false,
+        "description": "",
+        "full_width": true,
+        "collection": "bestsellers",
+        "display_type": "grid",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "mobile_swipe": true,
+        "show_progress_bar": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main-article",
+    "48ba991e-5d65-4fcd-8ae3-8319d945002a",
+    "860cc4da-74cb-4d69-a042-5975b0f5a7db"
+  ]
+}

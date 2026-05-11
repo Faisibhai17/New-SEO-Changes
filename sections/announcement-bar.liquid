@@ -1,0 +1,314 @@
+{%- if section.settings.announcement_bar -%}
+    {%- liquid
+        assign speed = section.settings.speed
+        assign direction = section.settings.direction
+        assign show_announcement_bar = true
+        if section.settings.announcement_bar_homepage_only
+            if template == 'index'
+                assign show_announcement_bar = true
+            else
+                assign show_announcement_bar = false
+            endif
+        endif
+
+        # Identify if the current visitor is a subscriber
+        assign is_subscriber = false
+        if customer
+          if customer.email_marketing_consent.state == 'subscribed' or customer.accepts_marketing or customer.tags contains 'vip'
+            assign is_subscriber = true
+          endif
+        endif
+    -%}
+
+    {%- if show_announcement_bar -%}
+        {{- 'announcement-bar.css' | asset_url | stylesheet_tag -}}
+        <div class="announcement-bar">
+            <div class="announcement-bar--inner">
+                {%- capture scrolling_text -%}
+                <div>
+                    {%- for block in section.blocks -%}
+                        {%- liquid
+                          assign display_block = false
+                          assign block_content = ''
+
+                          if block.type == 'text'
+                             assign display_block = true
+                             assign block_content = block.settings.text
+                          
+                          elsif block.type == 'subscriber_logic'
+                             if is_subscriber
+                                assign display_block = true
+                                if block.settings.plp_price_subtext_subscriber_mode == 'random'
+                                   assign random_pick = "now" | date: "%N" | modulo: 2
+                                   if random_pick == 0
+                                      assign block_content = block.settings.plp_price_subtext_subscriber_html_a
+                                   else
+                                      assign block_content = block.settings.plp_price_subtext_subscriber_html_b
+                                   endif
+                                else
+                                   if block.settings.plp_price_subtext_subscriber_selected == 'a'
+                                      assign block_content = block.settings.plp_price_subtext_subscriber_html_a
+                                   else
+                                      assign block_content = block.settings.plp_price_subtext_subscriber_html_b
+                                   endif
+                                endif
+                             else
+                                if block.settings.plp_price_subtext_non_subscriber_html != blank
+                                   assign display_block = true
+                                   assign block_content = block.settings.plp_price_subtext_non_subscriber_html
+                                endif
+                             endif
+                          endif
+                        -%}
+
+                        {%- if display_block -%}
+                          <div class="announcement-bar--item" {{ block.shopify_attributes }}>
+                              {%- if block.settings.link -%}
+                                  <a href="{{ block.settings.link }}" target="_blank">
+                              {%- endif -%}
+                              
+                              {%- if block.settings.icon != 'none' -%}
+                                {% render 'svg-icons-inline', icon: block.settings.icon %}
+                              {%- endif -%}
+                              
+                              {{ block_content }}
+
+                              {%- if block.settings.link -%}
+                                  </a>
+                              {%- endif -%}
+                          </div>
+                        {%- endif -%}
+                    {%- endfor -%}
+                </div>
+                {%- endcapture -%}
+                {{ scrolling_text }}
+            </div>
+        </div>
+    {%- endif -%}
+{%- endif -%}
+
+{% schema %}
+{
+    "name": "Announcement bar",
+    "class": "announcement-bar-section",
+    "max_blocks": 5,
+    "settings": [
+        {
+            "type": "checkbox",
+            "id": "announcement_bar",
+            "label": "Enable announcement bar",
+            "default": true
+        },
+        {
+            "type": "checkbox",
+            "id": "announcement_bar_homepage_only",
+            "label": "Show on home page only",
+            "default": false
+        },
+        {
+            "type": "select",
+            "id": "direction",
+            "options": [
+                { "value": "left", "label": "Left" },
+                { "value": "right", "label": "Right" }
+            ],
+            "default": "left",
+            "label": "Direction"
+        },
+        {
+            "type": "select",
+            "id": "speed",
+            "options": [
+                { "value": "10s", "label": "Fast" },
+                { "value": "20s", "label": "Normal" },
+                { "value": "30s", "label": "Slow" },
+                { "value": "50s", "label": "Very slow" }
+            ],
+            "default": "20s",
+            "label": "Speed"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "text",
+            "name": "Text",
+            "settings": [
+                {
+                    "type": "select",
+                    "id": "icon",
+                    "options": [
+                        { "value": "none", "label": "None" },
+                        { "value": "apple", "label": "Apple" },
+                        { "value": "banana", "label": "Banana" },
+                        { "value": "bottle", "label": "Bottle" },
+                        { "value": "box", "label": "Box" },
+                        { "value": "carrot", "label": "Carrot" },
+                        { "value": "chat_bubble", "label": "Chat bubble" },
+                        { "value": "check_mark", "label": "Check mark" },
+                        { "value": "clipboard", "label": "Clipboard" },
+                        { "value": "dairy", "label": "Dairy" },
+                        { "value": "dairy_free", "label": "Dairy free" },
+                        { "value": "dryer", "label": "Dryer" },
+                        { "value": "eye", "label": "Eye" },
+                        { "value": "fire", "label": "Fire" },
+                        { "value": "gluten_free", "label": "Gluten free" },
+                        { "value": "heart", "label": "Heart" },
+                        { "value": "iron", "label": "Iron" },
+                        { "value": "leaf", "label": "Leaf" },
+                        { "value": "leather", "label": "Leather" },
+                        { "value": "lightning_bolt", "label": "Lightning bolt" },
+                        { "value": "lipstick", "label": "Lipstick" },
+                        { "value": "lock", "label": "Lock" },
+                        { "value": "map_pin", "label": "Map pin" },
+                        { "value": "nut_free", "label": "Nut free" },
+                        { "value": "pants", "label": "Pants" },
+                        { "value": "paw_print", "label": "Paw print" },
+                        { "value": "pepper", "label": "Pepper" },
+                        { "value": "perfume", "label": "Perfume" },
+                        { "value": "plane", "label": "Plane" },
+                        { "value": "plant", "label": "Plant" },
+                        { "value": "price_tag", "label": "Price tag" },
+                        { "value": "question_mark", "label": "Question mark" },
+                        { "value": "recycle", "label": "Recycle" },
+                        { "value": "return", "label": "Return" },
+                        { "value": "ruler", "label": "Ruler" },
+                        { "value": "serving_dish", "label": "Serving dish" },
+                        { "value": "shirt", "label": "Shirt" },
+                        { "value": "shoe", "label": "Shoe" },
+                        { "value": "silhouette", "label": "Silhouette" },
+                        { "value": "snowflake", "label": "Snowflake" },
+                        { "value": "star", "label": "Star" },
+                        { "value": "stopwatch", "label": "Stopwatch" },
+                        { "value": "truck", "label": "Truck" },
+                        { "value": "washing", "label": "Washing" }
+                    ],
+                    "default": "ruler",
+                    "label": "Icon"
+                },
+                {
+                    "type": "text",
+                    "id": "text",
+                    "label": "Content",
+                    "default": "Add campaign text here."
+                },
+                {
+                    "id": "link",
+                    "type": "url",
+                    "label": "Link"
+                }
+            ]
+        },
+        {
+          "type": "subscriber_logic",
+          "name": "Subscriber Logic Block",
+          "settings": [
+            { "type": "header", "content": "Subscriber Messaging" },
+            {
+              "type": "html",
+              "id": "plp_price_subtext_subscriber_html_a",
+              "label": "Subscriber HTML – Option A",
+              "default": "Welcome back! Check our VIP deals."
+            },
+            {
+              "type": "html",
+              "id": "plp_price_subtext_subscriber_html_b",
+              "label": "Subscriber HTML – Option B",
+              "default": "Free shipping for our subscribers!"
+            },
+            {
+              "type": "select",
+              "id": "plp_price_subtext_subscriber_mode",
+              "label": "Subscriber HTML Mode",
+              "options": [
+                { "value": "select", "label": "Manually select A or B" },
+                { "value": "random", "label": "Random A/B" }
+              ],
+              "default": "select"
+            },
+            {
+              "type": "select",
+              "id": "plp_price_subtext_subscriber_selected",
+              "label": "Which Subscriber HTML to show",
+              "options": [
+                { "value": "a", "label": "Option A" },
+                { "value": "b", "label": "Option B" }
+              ],
+              "default": "a"
+            },
+            { "type": "header", "content": "Non-Subscriber Messaging" },
+            {
+              "type": "html",
+              "id": "plp_price_subtext_non_subscriber_html",
+              "label": "Non-Subscriber HTML Message",
+              "default": "Join our list for 10% off!"
+            },
+            { "type": "header", "content": "Common Settings" },
+            {
+              "type": "select",
+              "id": "icon",
+              "label": "Icon",
+              "default": "none",
+              "options": [
+                { "value": "none", "label": "None" },
+                { "value": "apple", "label": "Apple" },
+                { "value": "banana", "label": "Banana" },
+                { "value": "bottle", "label": "Bottle" },
+                { "value": "box", "label": "Box" },
+                { "value": "carrot", "label": "Carrot" },
+                { "value": "chat_bubble", "label": "Chat bubble" },
+                { "value": "check_mark", "label": "Check mark" },
+                { "value": "clipboard", "label": "Clipboard" },
+                { "value": "dairy", "label": "Dairy" },
+                { "value": "dairy_free", "label": "Dairy free" },
+                { "value": "dryer", "label": "Dryer" },
+                { "value": "eye", "label": "Eye" },
+                { "value": "fire", "label": "Fire" },
+                { "value": "gluten_free", "label": "Gluten free" },
+                { "value": "heart", "label": "Heart" },
+                { "value": "iron", "label": "Iron" },
+                { "value": "leaf", "label": "Leaf" },
+                { "value": "leather", "label": "Leather" },
+                { "value": "lightning_bolt", "label": "Lightning bolt" },
+                { "value": "lipstick", "label": "Lipstick" },
+                { "value": "lock", "label": "Lock" },
+                { "value": "map_pin", "label": "Map pin" },
+                { "value": "nut_free", "label": "Nut free" },
+                { "value": "pants", "label": "Pants" },
+                { "value": "paw_print", "label": "Paw print" },
+                { "value": "pepper", "label": "Pepper" },
+                { "value": "perfume", "label": "Perfume" },
+                { "value": "plane", "label": "Plane" },
+                { "value": "plant", "label": "Plant" },
+                { "value": "price_tag", "label": "Price tag" },
+                { "value": "question_mark", "label": "Question mark" },
+                { "value": "recycle", "label": "Recycle" },
+                { "value": "return", "label": "Return" },
+                { "value": "ruler", "label": "Ruler" },
+                { "value": "serving_dish", "label": "Serving dish" },
+                { "value": "shirt", "label": "Shirt" },
+                { "value": "shoe", "label": "Shoe" },
+                { "value": "silhouette", "label": "Silhouette" },
+                { "value": "snowflake", "label": "Snowflake" },
+                { "value": "star", "label": "Star" },
+                { "value": "stopwatch", "label": "Stopwatch" },
+                { "value": "truck", "label": "Truck" },
+                { "value": "washing", "label": "Washing" }
+              ]
+            },
+            {
+              "type": "url",
+              "id": "link",
+              "label": "Link"
+            }
+          ]
+        }
+    ],
+  "default": {
+    "blocks": [
+      {
+        "type": "text"
+      }
+    ]
+  }
+}
+{% endschema %}

@@ -1,0 +1,1005 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "0e2928e3-0860-4f64-992f-854f4d0a09c2": {
+      "type": "background-video",
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "subheading": "",
+        "heading": "",
+        "text": "",
+        "lightbox_button": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_hosted": "shopify://files/videos/chalonne_homepage_video (1080p).mp4",
+        "overlay_opacity": 25,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "efad5011-3252-4568-b944-d745f3d2904f": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "template--15517913120815__efad5011-3252-4568-b944-d745f3d2904f-1669042486ffbf2773-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hand-crafted by artisans in France with the finest leathers, gemstones, and solid gold.</p>",
+            "description_size": "large"
+          }
+        },
+        "template--15517913120815__efad5011-3252-4568-b944-d745f3d2904f-1669042486ffbf2773-3": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": "shopify://collections",
+            "button_outline": true
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__efad5011-3252-4568-b944-d745f3d2904f-1669042486ffbf2773-2",
+        "template--15517913120815__efad5011-3252-4568-b944-d745f3d2904f-1669042486ffbf2773-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "image": "shopify://shop_images/Chalonne_Homepage.jpg",
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_width": "medium",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "overlay_opacity": 12,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1760139136ab13ffbb": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_b41e0d8_GVfpkB": {
+          "type": "ai_gen_block_b41e0d8",
+          "settings": {
+            "heading_text": "Luxury Apple Watch bands hand-crafted by artisans",
+            "heading_font": "cardo_n4",
+            "font_weight": "normal",
+            "text_transform": "none",
+            "line_height": 1.2,
+            "letter_spacing": 0,
+            "font_size_mobile": 24,
+            "font_size_desktop": 34,
+            "text_alignment_mobile": "center",
+            "text_alignment_desktop": "center",
+            "text_color": "#151515",
+            "spacing_top_mobile": 30,
+            "spacing_bottom_mobile": 0,
+            "spacing_horizontal_mobile": 10,
+            "spacing_top_desktop": 0,
+            "spacing_bottom_desktop": 0,
+            "spacing_horizontal_desktop": 100
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_ee5c0c4_WHbXF4": {
+          "type": "ai_gen_block_ee5c0c4",
+          "settings": {
+            "heading_text": "<h2>in the heart of France using only the finest leathers, gemstones, and solid gold.</h2>",
+            "font_family": "cardo_n4",
+            "font_size": 34,
+            "font_size_mobile": 24,
+            "line_height": 1.2,
+            "line_height_mobile": 1.2,
+            "letter_spacing": 0,
+            "letter_spacing_mobile": 0,
+            "text_transform": "none",
+            "text_decoration": "none",
+            "text_color": "#151515",
+            "background_color": "rgba(0,0,0,0)",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "margin_top_mobile": 0,
+            "margin_bottom_mobile": 0,
+            "padding_top": 0,
+            "padding_bottom": 20,
+            "padding_horizontal": 100,
+            "padding_top_mobile": 0,
+            "padding_bottom_mobile": 0,
+            "padding_horizontal_mobile": 15,
+            "border_width": 0,
+            "border_color": "#e2e2e2",
+            "border_radius": 0,
+            "shadow_enabled": false,
+            "shadow_horizontal": 0,
+            "shadow_vertical": 2,
+            "shadow_blur": 4,
+            "shadow_color": "#0000001a",
+            "text_shadow_enabled": false,
+            "text_shadow_horizontal": 1,
+            "text_shadow_vertical": 1,
+            "text_shadow_blur": 2,
+            "text_shadow_color": "#0000004d"
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_c23fb46_XVf3yk": {
+          "type": "ai_gen_block_c23fb46",
+          "disabled": true,
+          "settings": {
+            "heading_text": "using only the finest leathers, gemstones, and solid gold.",
+            "font_family": "cardo_n4",
+            "font_size": 32,
+            "font_size_mobile": 24,
+            "line_height": 1.2,
+            "line_height_mobile": 1.2,
+            "letter_spacing": 0,
+            "letter_spacing_mobile": 0,
+            "text_transform": "none",
+            "text_decoration": "none",
+            "text_color": "#151515",
+            "background_color": "rgba(0,0,0,0)",
+            "text_alignment": "center",
+            "text_alignment_mobile": "left",
+            "margin_top": 0,
+            "margin_bottom": 20,
+            "margin_top_mobile": 0,
+            "margin_bottom_mobile": 15,
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "padding_horizontal": 0,
+            "padding_top_mobile": 0,
+            "padding_bottom_mobile": 0,
+            "padding_horizontal_mobile": 0,
+            "border_width": 0,
+            "border_color": "#e2e2e2",
+            "border_radius": 0,
+            "text_shadow_enabled": false,
+            "text_shadow_horizontal": 1,
+            "text_shadow_vertical": 1,
+            "text_shadow_blur": 2,
+            "text_shadow_color": "#0000004d",
+            "shadow_enabled": false,
+            "shadow_horizontal": 0,
+            "shadow_vertical": 2,
+            "shadow_blur": 4,
+            "shadow_color": "#0000001a"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_b41e0d8_GVfpkB",
+        "ai_gen_block_ee5c0c4_WHbXF4",
+        "ai_gen_block_c23fb46_XVf3yk"
+      ],
+      "settings": {}
+    },
+    "1760067340ffde7a33": {
+      "type": "apps",
+      "settings": {}
+    },
+    "ae041853-6df9-4778-93ab-935697414b03": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "The Ultimate Accessory"
+          }
+        },
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><strong>Interchangeable Luxury Watch Bands Designed to Fit Your Style</strong></p><p></p><p></p>",
+            "size": "text-size-large"
+          }
+        },
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-0",
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-2",
+        "template--15517913120815__ae041853-6df9-4778-93ab-935697414b03-167000318896b80055-3"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "0d6dfebd-277e-4769-90fe-433cd7c8e8fb": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Our Collections",
+            "size": "h3"
+          }
+        },
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        },
+        "subheading_fXYMPt": {
+          "type": "subheading",
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "subheading_mKqFjP": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "heading_YQw4ah": {
+          "type": "heading",
+          "settings": {
+            "text": "My total experience was wonderful!",
+            "size": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-1",
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-2",
+        "template--15517913120815__0d6dfebd-277e-4769-90fe-433cd7c8e8fb-1673666115aa8cd69c-3",
+        "subheading_fXYMPt",
+        "subheading_mKqFjP",
+        "heading_YQw4ah"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "e682d1e7-da53-49e8-9a48-a2958afa1c7a": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 50,
+        "spacer_desktop": 0,
+        "border_separator": true,
+        "border_separator_full": false
+      }
+    },
+    "image_with_text_HQf46p": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_rgiCUN": {
+          "type": "subheading",
+          "settings": {
+            "text": "MOTHER’S DAY GIFTING"
+          }
+        },
+        "heading_9Rnmrz": {
+          "type": "heading",
+          "settings": {
+            "text": "A beautiful detail for Mother’s Day",
+            "heading_size": "h3"
+          }
+        },
+        "text_Jhi6aC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For a limited time, enjoy <strong>complimentary gift wrapping </strong>and a <strong>travel pouch </strong>with any purchase, as a finishing touch to your Mother’s day gift.<br/><br/></p>"
+          }
+        },
+        "button_dKyBg6": {
+          "type": "button",
+          "settings": {
+            "button_text": "SHOP MOTHER'S DAY EDIT",
+            "button_link": "shopify://collections/mothers-day-edit"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_rgiCUN",
+        "heading_9Rnmrz",
+        "text_Jhi6aC",
+        "button_dKyBg6"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/gift_wrap_and_pouch_533fa4f9-2aca-4218-9f18-6c1faba4d705.png",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "collection_tabs_kN6kQE": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_byaN8N": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "pretty-in-pink"
+          }
+        }
+      },
+      "block_order": [
+        "collection_byaN8N"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "<h3><a href=\"https://chalonne.com/collections/pretty-in-pink\" title=\"https://chalonne.com/collections/pretty-in-pink\">Shop Pink</a></h3><p>In honor of Breast Cancer Awareness Month, enjoy 15% off any pink band for the month of October. Chalonne proudly makes a donation to the Breast Cancer Research Foundation for every band sold</p>",
+        "full_width": true,
+        "product_limit": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16614195534fb74bc3": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_JBCyVC": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "mothers-day-edit"
+          }
+        },
+        "collection_nNTN7X": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "fresh-picks-for-spring"
+          }
+        },
+        "collection_bYmBwh": {
+          "type": "collection",
+          "settings": {
+            "collection": "the-fall-edit"
+          }
+        },
+        "collection_TpRdGL": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "the-summer-edit"
+          }
+        }
+      },
+      "block_order": [
+        "collection_JBCyVC",
+        "collection_nNTN7X",
+        "collection_bYmBwh",
+        "collection_TpRdGL"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "<p> </p>",
+        "full_width": true,
+        "product_limit": 10,
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_progress_bar": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "featured_collection_8jfb6G": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "heading": "Trending Favorites",
+        "heading_left": false,
+        "description": "<p><a href=\"https://chalonne.com/collections/topsellers\" title=\"Best Selling Luxury Apple Watch Bands\">Shop Now</a></p>",
+        "full_width": true,
+        "collection": "topsellers",
+        "display_type": "carousel",
+        "product_limit": 4,
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "mobile_swipe": true,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "promotional_banner_nyTkj9": {
+      "type": "promotional-banner",
+      "blocks": {
+        "subheading_E4TnHG": {
+          "type": "subheading",
+          "settings": {
+            "text": "Bracelets Apple Watch de Luxe"
+          }
+        },
+        "heading_q9U3mR": {
+          "type": "heading",
+          "settings": {
+            "text": "Ultimate Parisian Luxury",
+            "heading_size": "h2"
+          }
+        },
+        "text_kqR8qG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chalonne bands are now available at La Samaritaine, a historical icon, in the heart of Paris. 2nd floor, Watches & Jewelry. </p>"
+          }
+        },
+        "button_YqXd3E": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": "",
+            "button_outline": true
+          }
+        }
+      },
+      "block_order": [
+        "subheading_E4TnHG",
+        "heading_q9U3mR",
+        "text_kqR8qG",
+        "button_YqXd3E"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "image": "shopify://shop_images/Samitaine-department-store.jpg",
+        "image_height": "small",
+        "image_width": "split",
+        "frame_border": true,
+        "content_position": "text-center",
+        "split_layout": "image_first",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_yAzdqF": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "3474ea6e-0e0f-4318-84d4-d258a88be647": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "The Ultimate Accessory"
+          }
+        },
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Elevate Your Everyday",
+            "heading_size": "h3"
+          }
+        },
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Transform your Apple Watch with a fresh design that elevates your whole look. Take Chalonne from day to night and everything in between. </p><p>Perfectly match your watch with our wide selection of hardware colors, including Gold, Rose Gold, Silver, Black and more!<br/><strong><br/></strong><a href=\"https://chalonne.com/blogs/journal/best-luxury-apple-watch-bands-for-women\" title=\"https://chalonne.com/blogs/journal/best-luxury-apple-watch-bands-for-women\"><strong>Learn more in our guide to the best luxury Apple Watch bands for women.</strong></a></p>"
+          }
+        },
+        "477aa821-e4c7-49d7-b7d8-5b396b0a66ae": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop All",
+            "button_link": "https://chalonne.com/collections/all-products"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-0",
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-1",
+        "template--15517913120815__3474ea6e-0e0f-4318-84d4-d258a88be647-1674617007a16f982b-2",
+        "477aa821-e4c7-49d7-b7d8-5b396b0a66ae"
+      ],
+      "settings": {
+        "use_video": true,
+        "video": "https://vimeo.com/781595210",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_KyQ3UQ": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 10,
+        "spacer_desktop": 0,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "1f2125d6-a891-4c05-8e96-c5b44d11dde8": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Fashion Meets Function"
+          }
+        },
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-1": {
+          "type": "heading",
+          "settings": {
+            "text": "All the power of the Apple Watch with the beauty of a luxury watch",
+            "heading_size": "h3"
+          }
+        },
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our luxury bands are compatible with all Apple Watch Series and sizes including Series 11 and Ultra 3.</p><p>We offer free U.S. shipping, 30 day returns and a one year guarantee.</p>"
+          }
+        },
+        "b4ddb6b2-2b44-4f84-b9f7-7d865cbeb77d": {
+          "type": "button",
+          "settings": {
+            "button_text": "shop all",
+            "button_link": "https://chalonne.com/collections/all-products"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-0",
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-1",
+        "template--15517913120815__1f2125d6-a891-4c05-8e96-c5b44d11dde8-1669057219e3a8fabb-2",
+        "b4ddb6b2-2b44-4f84-b9f7-7d865cbeb77d"
+      ],
+      "settings": {
+        "use_video": true,
+        "video": "https://vimeo.com/781595868",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "f0b3c5e8-1492-4f5c-8556-bc560c95ae57": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "Fashion For Good"
+          }
+        },
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Chalonne Gives Back",
+            "heading_size": "h3"
+          }
+        },
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Since day one, Chalonne has made a donation to the Breast Cancer Research Foundation for every band sold online.</p>"
+          }
+        },
+        "5b2e00f4-1c9f-40af-bf5d-1ffb7b944fe1": {
+          "type": "button",
+          "settings": {
+            "button_text": "Learn More",
+            "button_link": "/"
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-0",
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-1",
+        "template--15517913120815__f0b3c5e8-1492-4f5c-8556-bc560c95ae57-167000298880aa8287-2",
+        "5b2e00f4-1c9f-40af-bf5d-1ffb7b944fe1"
+      ],
+      "settings": {
+        "use_video": true,
+        "video": "https://vimeo.com/781591130",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662368401fce27368": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 15,
+        "spacer_desktop": 50,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "16615358507b6ff1a8": {
+      "type": "testimonials",
+      "blocks": {
+        "e1034655-0526-4c3b-88cd-093f23afdce2": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"I have purchased several bands from Chalonne but I am particularly captivated by the Orleans. The texture, shine and distinctive markings in the brown leather make this band an elegant and versatile neutral.\"",
+            "author": "Diana V."
+          }
+        },
+        "02fe31e6-c19e-4f20-b6cf-f1b7c709a73e": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"Excellent quality! Superior customer service! I will be a loyal customer of this company!\"",
+            "author": "Piera G."
+          }
+        },
+        "4990a99b-588e-43d3-8159-ce4bf19368c5": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"Your bands are lovely, and so beautifully made. I am sure I will be a repeat customer. It is so nice to see such wonderful quality. 💖It is so comfortable and classy looking. No more rubber for me.\"",
+            "author": "Nancy L."
+          }
+        },
+        "a476c037-6075-4e3d-b35a-d46c94ffd950": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"Your company makes a top-notch band and obviously the customer service is equal to the quality of the product.\"",
+            "author": "Linda S."
+          }
+        },
+        "af8a44de-624e-45fe-b651-bd738571632f": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"I was tired of the Apple Watch bands. Needed something more sophisticated than a plastic band. Chalonne came into my Instagram and I am hooked!\"",
+            "author": "Kimberly K."
+          }
+        },
+        "quote_HaY6Cn": {
+          "type": "quote",
+          "settings": {
+            "stars": "",
+            "text": "\"Great beautiful and well designed leather watch bands; amazing customer service; highest recommendations from a multi-repeat customer.\"",
+            "author": "Stella B. "
+          }
+        }
+      },
+      "block_order": [
+        "e1034655-0526-4c3b-88cd-093f23afdce2",
+        "02fe31e6-c19e-4f20-b6cf-f1b7c709a73e",
+        "4990a99b-588e-43d3-8159-ce4bf19368c5",
+        "a476c037-6075-4e3d-b35a-d46c94ffd950",
+        "af8a44de-624e-45fe-b651-bd738571632f",
+        "quote_HaY6Cn"
+      ],
+      "settings": {
+        "full_width": true,
+        "text_size": "small",
+        "pagination": "dots",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16479477632637c9a7": {
+      "type": "slideshow",
+      "blocks": {
+        "52163fda-7b9e-4fe8-8f30-d2bd4ec29713": {
+          "type": "slide",
+          "settings": {
+            "video_background": false,
+            "video": "https://vimeo.com/493781625",
+            "subheading": "",
+            "heading": "Sophisticated Luxury Watch Bands",
+            "heading_size": "h1",
+            "content": "Hand-crafted by artisans in France with the finest leathers, gemstones, and solid\ngold.",
+            "description_size": "medium",
+            "content_position": "middle-left",
+            "text_alignment": "left",
+            "content_size": "large",
+            "overlay_color": "#ffffff",
+            "overlay_opacity": 1,
+            "overlay_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.4) 100%)",
+            "button_1_text": "Shop Now",
+            "button_1_link": "shopify://collections",
+            "button_1_outline": true,
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "52163fda-7b9e-4fe8-8f30-d2bd4ec29713"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "desktop-height-550",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "fade": false,
+        "autoplay": false,
+        "autoplay_length": 5,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "ec4731d8-8e40-499c-9dc8-086881310289": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 35,
+        "spacer_desktop": 35,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "d6e59205-178e-4757-acf2-08b995a63c25": {
+      "type": "logo-list",
+      "blocks": {
+        "513214d0-ebe7-45a2-9ce4-85ce8d49c1b8": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Marie_Clair_Logo__Chalonne_Press_Hit_1.png",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Marie_Claire_Holland.pdf?v=1670427497"
+          }
+        },
+        "28287107-8647-4965-b1df-7b7de76c1151": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/1_6c6676c9-648e-461f-8507-d4762f2dc5bb.png",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Elle-Article.pdf?v=1670427494"
+          }
+        },
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-0": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/5.png",
+            "link": ""
+          }
+        },
+        "eef465bf-7018-4976-b5f1-df2f8e8dfbed": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/2_53caee04-fe1b-4643-aaf5-e0d34910c519.png",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Chalonne_WWD_article.pdf?3158"
+          }
+        },
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-1": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "link": ""
+          }
+        },
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-4": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/3_9fb658d1-f72d-406b-85c8-f66500f2726c.png",
+            "link": ""
+          }
+        },
+        "e047841d-6f29-4bd4-afc6-071b46947226": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Vogue-Logo.png",
+            "link": "https://cdn.shopify.com/s/files/1/2600/9266/files/Chalonne_Luxury_Apple_Watch_Bands_X_Vogue.png?v=1693806007"
+          }
+        },
+        "e760275d-21ce-4d9a-9970-9b82b6880626": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Harpers_Bazaar_Logo__Chalonne_Press_Hit.png",
+            "link": "https://bazaarvietnam.vn/nhan-vat/annabelle-kajbaf-a-decade-in-the-international-journalism-industry/"
+          }
+        },
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-3": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Untitled_240_x_100_px.png",
+            "link": "https://www.forbes.com/sites/jiawertz/2022/10/30/how-to-increase-engagement-through-video-marketing/?sh=7ab0139e2304&fbclid=IwAR03cTkcDN8ItjLdVlrIjjgN5Dt5QcNvfvkHvqUksmBycVdzbgEgko3IoKM"
+          }
+        },
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-2": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/2_46033fed-d49a-4311-98ae-c930faff2269.png",
+            "link": ""
+          }
+        },
+        "89380761-bfbd-4181-b520-8bb5bb089501": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/1_16566832-d849-41e6-9e4c-f95b00b0d2c0.png",
+            "link": ""
+          }
+        },
+        "c972ff2f-70db-4e44-b8fc-39339518177b": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "513214d0-ebe7-45a2-9ce4-85ce8d49c1b8",
+        "28287107-8647-4965-b1df-7b7de76c1151",
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-0",
+        "eef465bf-7018-4976-b5f1-df2f8e8dfbed",
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-1",
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-4",
+        "e047841d-6f29-4bd4-afc6-071b46947226",
+        "e760275d-21ce-4d9a-9970-9b82b6880626",
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-3",
+        "template--15517913120815__d6e59205-178e-4757-acf2-08b995a63c25-166905500833b2e3d4-2",
+        "89380761-bfbd-4181-b520-8bb5bb089501",
+        "c972ff2f-70db-4e44-b8fc-39339518177b"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "columns": 5,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "167303533190c86af0": {
+      "type": "apps",
+      "blocks": {
+        "b67d4139-7b44-4e70-980b-5b1ec543a3ec": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "b67d4139-7b44-4e70-980b-5b1ec543a3ec"
+      ],
+      "settings": {}
+    },
+    "176037776391bd5c56": {
+      "type": "apps",
+      "settings": {}
+    },
+    "1760379715a490213d": {
+      "type": "_blocks",
+      "settings": {}
+    }
+  },
+  "order": [
+    "0e2928e3-0860-4f64-992f-854f4d0a09c2",
+    "efad5011-3252-4568-b944-d745f3d2904f",
+    "1760139136ab13ffbb",
+    "1760067340ffde7a33",
+    "ae041853-6df9-4778-93ab-935697414b03",
+    "0d6dfebd-277e-4769-90fe-433cd7c8e8fb",
+    "e682d1e7-da53-49e8-9a48-a2958afa1c7a",
+    "image_with_text_HQf46p",
+    "collection_tabs_kN6kQE",
+    "16614195534fb74bc3",
+    "featured_collection_8jfb6G",
+    "promotional_banner_nyTkj9",
+    "spacer_yAzdqF",
+    "3474ea6e-0e0f-4318-84d4-d258a88be647",
+    "spacer_KyQ3UQ",
+    "1f2125d6-a891-4c05-8e96-c5b44d11dde8",
+    "f0b3c5e8-1492-4f5c-8556-bc560c95ae57",
+    "1662368401fce27368",
+    "16615358507b6ff1a8",
+    "16479477632637c9a7",
+    "ec4731d8-8e40-499c-9dc8-086881310289",
+    "d6e59205-178e-4757-acf2-08b995a63c25",
+    "167303533190c86af0",
+    "176037776391bd5c56",
+    "1760379715a490213d"
+  ]
+}

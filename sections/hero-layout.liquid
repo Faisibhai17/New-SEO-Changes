@@ -1,0 +1,868 @@
+
+
+{%- liquid
+  assign content_position     = section.settings.layout_position
+  assign show_rating          = section.settings.show_rating
+  assign show_second_cta      = section.settings.show_second_cta
+  assign show_connector       = section.settings.show_connector
+  assign show_product_callout = section.settings.show_product_callout
+  assign show_press_row       = section.settings.show_press_row
+  assign mobile_rating_order  = section.settings.mobile_rating_order
+  assign mobile_cta_placement = section.settings.mobile_cta_placement
+  assign press_logos          = section.blocks | where: 'type', 'press_logo'
+  assign use_marquee          = section.settings.logos_marquee
+
+  comment
+    Pick mobile image: use dedicated mobile image if set, otherwise fall back to primary
+  endcomment
+  if section.settings.mobile_image != blank
+    assign mob_image = section.settings.mobile_image
+  else
+    assign mob_image = section.settings.primary_image
+  endif
+-%}
+
+<section
+  class="ch-hero ch-hero--{{ content_position }} ch-hero--mob-rating-{{ mobile_rating_order }} ch-hero--mob-cta-{{ mobile_cta_placement }}"
+  data-section-id="{{ section.id }}"
+  style="
+    --ch-bg:               {{ section.settings.background_color }};
+    --ch-radius:           {{ section.settings.border_radius }}px;
+    --ch-max-w:            {{ section.settings.max_width }}px;
+    --ch-pad-desk:         {{ section.settings.padding_desktop }}px;
+    --ch-pad-mob-btm:      {{ section.settings.padding_mobile_bottom }}px;
+    --ch-pad-mob-sides:    {{ section.settings.padding_mobile_sides }}px;
+    --ch-star-color:       {{ section.settings.star_color }};
+    --ch-headline-color:   {{ section.settings.headline_color }};
+    --ch-body-color:       {{ section.settings.body_color }};
+    --ch-primary-bg:       {{ section.settings.primary_btn_bg }};
+    --ch-primary-text:     {{ section.settings.primary_btn_text_color }};
+    --ch-secondary-border: {{ section.settings.secondary_btn_border_color }};
+    --ch-secondary-text:   {{ section.settings.secondary_btn_text_color }};
+    --ch-connector-color:  {{ section.settings.connector_color }};
+    --ch-inset-w:          {{ section.settings.inset_image_width }}px;
+    --ch-inset-h:          {{ section.settings.inset_image_height }}px;
+    --ch-inset-radius:     {{ section.settings.inset_border_radius }}px;
+    --ch-logo-h:           {{ section.settings.logo_max_height }}px;
+    --ch-mob-min-h:        {{ section.settings.mobile_min_height }}px;
+    --ch-grad-stop:        {{ section.settings.gradient_fade_stop }}%;
+    --ch-grad-opac:        {{ section.settings.gradient_opacity | divided_by: 10.0 }};
+    --ch-marquee-speed:    {{ section.settings.marquee_speed }}s;
+  "
+>
+  <div class="ch-hero__outer">
+
+    
+    <div class="ch-hero__card">
+
+      
+      <div class="ch-hero__content">
+
+        {%- if show_rating -%}
+          <div class="ch-hero__rating">
+            {%- if section.settings.rating_link != blank -%}
+              <a href="{{ section.settings.rating_link }}" class="ch-hero__rating-link" aria-label="{{ section.settings.rating_text }}">
+            {%- endif -%}
+            <span class="ch-hero__stars" aria-hidden="true">
+              {%- for i in (1..5) -%}
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M9 1.5L11.163 6.514L16.5 7.007L12.563 10.562L13.854 15.75L9 12.875L4.146 15.75L5.438 10.562L1.5 7.007L6.838 6.514L9 1.5Z" fill="currentColor"/>
+                </svg>
+              {%- endfor -%}
+            </span>
+            {%- if section.settings.rating_text != blank -%}
+              <span class="ch-hero__rating-text">{{ section.settings.rating_text }}</span>
+            {%- endif -%}
+            {%- if section.settings.rating_link != blank -%}</a>{%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- if section.settings.headline != blank -%}
+          <h1 class="ch-hero__headline">{{ section.settings.headline }}</h1>
+        {%- endif -%}
+
+        {%- if section.settings.body_copy != blank -%}
+          <div class="ch-hero__body">{{ section.settings.body_copy }}</div>
+        {%- endif -%}
+
+        <div class="ch-hero__ctas">
+          {%- if section.settings.primary_cta_label != blank -%}
+            <a href="{{ section.settings.primary_cta_url | default: '#' }}"
+               class="ch-hero__btn ch-hero__btn--primary"
+               {% if section.settings.primary_cta_url == blank %}aria-disabled="true"{% endif %}>
+              {{ section.settings.primary_cta_label }}
+              
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" fill="none">
+<path d="M16.8848 6.13838C16.7439 6.13838 16.661 6.13838 16.5787 6.13838C11.4104 6.13838 6.24204 6.13784 1.07371 6.14057C0.91243 6.14057 0.742632 6.14822 0.592142 6.19577C0.193486 6.32258 -0.0507045 6.72651 0.00892352 7.11677C0.0747983 7.54802 0.410419 7.85247 0.85053 7.87706C0.942528 7.88198 1.03509 7.88089 1.12709 7.88089C6.27384 7.88089 11.4212 7.88089 16.5679 7.88089C16.6519 7.88089 16.736 7.88089 16.8785 7.88089C16.7928 7.96998 16.7411 8.02737 16.6855 8.08094C15.18 9.53103 13.6745 10.9817 12.1668 12.4296C11.968 12.6203 11.8261 12.8318 11.8278 13.1106C11.83 13.4713 11.9976 13.7446 12.3332 13.9026C12.6762 14.0644 13.009 14.0218 13.3116 13.796C13.3787 13.7463 13.436 13.684 13.4962 13.626C15.5344 11.6643 17.5725 9.70265 19.6106 7.74042C20.1274 7.24303 20.1297 6.77898 19.618 6.28651C17.5543 4.29967 15.4901 2.31448 13.4292 0.326559C13.1827 0.0887949 12.9045 -0.0489442 12.5518 0.0160993C12.2037 0.0805961 11.9601 0.279553 11.851 0.605863C11.7426 0.93108 11.817 1.22624 12.0572 1.4793C12.11 1.53451 12.1662 1.58698 12.2213 1.64C13.7069 3.07041 15.1931 4.50082 16.6786 5.93123C16.7337 5.98424 16.786 6.0389 16.8848 6.13838Z" fill="white"/>
+</svg>
+            </a>
+          {%- endif -%}
+          {%- if show_second_cta and section.settings.secondary_cta_label != blank -%}
+            <a href="{{ section.settings.secondary_cta_url | default: '#' }}"
+               class="ch-hero__btn ch-hero__btn--secondary"
+               {% if section.settings.secondary_cta_url == blank %}aria-disabled="true"{% endif %}>
+              {{ section.settings.secondary_cta_label }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" fill="none">
+<path d="M16.8848 6.13838C16.7439 6.13838 16.661 6.13838 16.5787 6.13838C11.4104 6.13838 6.24204 6.13784 1.07371 6.14057C0.91243 6.14057 0.742632 6.14822 0.592142 6.19577C0.193486 6.32258 -0.0507045 6.72651 0.00892352 7.11677C0.0747983 7.54802 0.410419 7.85247 0.85053 7.87706C0.942528 7.88198 1.03509 7.88089 1.12709 7.88089C6.27384 7.88089 11.4212 7.88089 16.5679 7.88089C16.6519 7.88089 16.736 7.88089 16.8785 7.88089C16.7928 7.96998 16.7411 8.02737 16.6855 8.08094C15.18 9.53103 13.6745 10.9817 12.1668 12.4296C11.968 12.6203 11.8261 12.8318 11.8278 13.1106C11.83 13.4713 11.9976 13.7446 12.3332 13.9026C12.6762 14.0644 13.009 14.0218 13.3116 13.796C13.3787 13.7463 13.436 13.684 13.4962 13.626C15.5344 11.6643 17.5725 9.70265 19.6106 7.74042C20.1274 7.24303 20.1297 6.77898 19.618 6.28651C17.5543 4.29967 15.4901 2.31448 13.4292 0.326559C13.1827 0.0887949 12.9045 -0.0489442 12.5518 0.0160993C12.2037 0.0805961 11.9601 0.279553 11.851 0.605863C11.7426 0.93108 11.817 1.22624 12.0572 1.4793C12.11 1.53451 12.1662 1.58698 12.2213 1.64C13.7069 3.07041 15.1931 4.50082 16.6786 5.93123C16.7337 5.98424 16.786 6.0389 16.8848 6.13838Z" fill="#151515"/>
+</svg>
+            </a>
+          {%- endif -%}
+        </div>
+
+      </div>
+
+      
+      {%- if section.settings.inset_image != blank or show_product_callout -%}
+        <div class="ch-hero__middle">
+          {%- if section.settings.inset_image != blank -%}
+            <div class="ch-hero__inset-wrap">
+              {{ section.settings.inset_image | image_url: width: 500 | image_tag:
+                  class: 'ch-hero__inset-img',
+                  alt: section.settings.inset_image_alt | default: section.settings.inset_image.alt | default: '',
+                  loading: 'lazy' }}
+            </div>
+          {%- endif -%}
+          {%- if show_connector -%}
+            <div class="ch-hero__connector" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="51" viewBox="0 0 12 51" fill="none">
+              <path d="M5.77344 51L11.5469 41H-6.53267e-05L5.77344 51ZM5.77344 0H4.77344V42H5.77344H6.77344V0H5.77344Z" fill="{{ section.settings.connector_color }}"/>
+              </svg>
+            </div>
+          {%- endif -%}
+          {%- if show_product_callout -%}
+            <div class="ch-hero__callout">
+              {%- if section.settings.callout_link != blank -%}
+                <a href="{{ section.settings.callout_link }}" class="ch-hero__callout-inner">
+              {%- else -%}
+                <div class="ch-hero__callout-inner">
+              {%- endif -%}
+              {%- if section.settings.product_name != blank -%}
+                <span class="ch-hero__product-name">{{ section.settings.product_name }}</span>
+              {%- endif -%}
+              {%- if section.settings.product_subtext != blank -%}
+                <span class="ch-hero__product-sub">({{ section.settings.product_subtext }})</span>
+              {%- endif -%}
+              {%- if section.settings.callout_link != blank -%}</a>{%- else -%}</div>{%- endif -%}
+            </div>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+
+      
+      <div class="ch-hero__model-col">
+        {%- if section.settings.primary_image != blank -%}
+          {{ section.settings.primary_image | image_url: width: 900 | image_tag:
+              class: 'ch-hero__model-img',
+              alt: section.settings.primary_image_alt | default: section.settings.primary_image.alt | default: '',
+              loading: 'eager',
+              fetchpriority: 'high',
+              style: 'object-position: ' | append: section.settings.primary_image_focal_point }}
+        {%- else -%}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'ch-hero__model-img ch-hero__model-img--svg' }}
+        {%- endif -%}
+      </div>
+
+
+    </div>
+
+    
+    <div class="ch-hero__mob-card">
+
+      
+      <div class="ch-hero__mob-img-wrap">
+        {%- if mob_image != blank -%}
+          {{ mob_image | image_url: width: 800 | image_tag:
+              class: 'ch-hero__mob-img',
+              alt: section.settings.mobile_image_alt | default: mob_image.alt | default: '',
+              loading: 'eager',
+              fetchpriority: 'high',
+              style: 'object-position: ' | append: section.settings.mobile_image_focal_point }}
+        {%- else -%}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'ch-hero__mob-img ch-hero__mob-img--svg' }}
+        {%- endif -%}
+      </div>
+
+      
+      <div class="ch-hero__mob-gradient" aria-hidden="true"></div>
+
+      
+      <div class="ch-hero__mob-content">
+
+        {%- if show_rating -%}
+          <div class="ch-hero__rating ch-hero__rating--mob">
+            {%- if section.settings.rating_link != blank -%}
+              <a href="{{ section.settings.rating_link }}" class="ch-hero__rating-link" aria-label="{{ section.settings.rating_text }}">
+            {%- endif -%}
+            <span class="ch-hero__stars" aria-hidden="true">
+              {%- for i in (1..5) -%}
+                <svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M9 1.5L11.163 6.514L16.5 7.007L12.563 10.562L13.854 15.75L9 12.875L4.146 15.75L5.438 10.562L1.5 7.007L6.838 6.514L9 1.5Z" fill="currentColor"/>
+                </svg>
+              {%- endfor -%}
+            </span>
+            {%- if section.settings.rating_text != blank -%}
+              <span class="ch-hero__rating-text">{{ section.settings.rating_text }}</span>
+            {%- endif -%}
+            {%- if section.settings.rating_link != blank -%}</a>{%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- if section.settings.headline != blank -%}
+          <h1 class="ch-hero__mob-headline">{{ section.settings.headline }}</h1>
+        {%- endif -%}
+
+        {%- if section.settings.body_copy != blank -%}
+          <div class="ch-hero__mob-body">{{ section.settings.body_copy }}</div>
+        {%- endif -%}
+
+        <div class="ch-hero__ctas ch-hero__ctas--mob">
+          {%- if section.settings.primary_cta_label != blank -%}
+            <a href="{{ section.settings.primary_cta_url | default: '#' }}"
+               class="ch-hero__btn ch-hero__btn--primary"
+               {% if section.settings.primary_cta_url == blank %}aria-disabled="true"{% endif %}>
+              {{ section.settings.primary_cta_label }}
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M3.75 9H14.25M14.25 9L10.5 5.25M14.25 9L10.5 12.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          {%- endif -%}
+          {%- if show_second_cta and section.settings.secondary_cta_label != blank -%}
+            <a href="{{ section.settings.secondary_cta_url | default: '#' }}"
+               class="ch-hero__btn ch-hero__btn--secondary"
+               {% if section.settings.secondary_cta_url == blank %}aria-disabled="true"{% endif %}>
+              {{ section.settings.secondary_cta_label }}
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M3.75 9H14.25M14.25 9L10.5 5.25M14.25 9L10.5 12.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          {%- endif -%}
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </div>
+
+  {%- if show_press_row and press_logos.size > 0 -%}
+    <div class="ch-hero__press-banner{% if use_marquee %} ch-hero__press-row--marquee{% endif %}">
+      {%- if use_marquee -%}
+        <div class="ch-hero__press-inner">
+          {%- for block in press_logos -%}
+            {%- if block.settings.logo != blank -%}
+              {%- if block.settings.logo_link != blank -%}
+                <a href="{{ block.settings.logo_link }}" class="ch-hero__press-item" target="_blank" rel="noopener" {{ block.shopify_attributes }}>
+              {%- else -%}
+                <span class="ch-hero__press-item" {{ block.shopify_attributes }}>
+              {%- endif -%}
+              {{ block.settings.logo | image_url: width: 200 | image_tag: class: 'ch-hero__press-logo', alt: block.settings.logo_alt | default: block.settings.logo.alt | default: '', loading: 'lazy' }}
+              {%- if block.settings.logo_link != blank -%}</a>{%- else -%}</span>{%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+          {%- for block in press_logos -%}
+            {%- if block.settings.logo != blank -%}
+              {%- if block.settings.logo_link != blank -%}
+                <a href="{{ block.settings.logo_link }}" class="ch-hero__press-item" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              {%- else -%}
+                <span class="ch-hero__press-item" aria-hidden="true">
+              {%- endif -%}
+              {{ block.settings.logo | image_url: width: 200 | image_tag: class: 'ch-hero__press-logo', alt: '', loading: 'lazy' }}
+              {%- if block.settings.logo_link != blank -%}</a>{%- else -%}</span>{%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- else -%}
+        <div class="ch-hero__press-track">
+          {%- for block in press_logos -%}
+            {%- if block.settings.logo != blank -%}
+              {%- if block.settings.logo_link != blank -%}
+                <a href="{{ block.settings.logo_link }}" class="ch-hero__press-item" target="_blank" rel="noopener" {{ block.shopify_attributes }}>
+              {%- else -%}
+                <span class="ch-hero__press-item" {{ block.shopify_attributes }}>
+              {%- endif -%}
+              {{ block.settings.logo | image_url: width: 200 | image_tag: class: 'ch-hero__press-logo', alt: block.settings.logo_alt | default: block.settings.logo.alt | default: '', loading: 'lazy' }}
+              {%- if block.settings.logo_link != blank -%}</a>{%- else -%}</span>{%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+
+</section>
+
+{% stylesheet %}
+
+
+.ch-hero { width: 100%; box-sizing: border-box; max-width: 1360px; margin: auto; padding-top: 20px; }
+
+.ch-hero__outer {
+  max-width: var(--ch-max-w, 1360px);
+  margin: 0 auto;
+      margin-top: 20px;
+}
+
+
+.ch-hero__press-logo {
+  width: auto;
+  height: var(--ch-logo-h, 24px);
+  max-width: 110px;
+  object-fit: contain;
+  display: block;
+}
+
+
+.ch-hero__press-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  opacity: 0.6;
+  flex-shrink: 0;
+  transition: opacity 0.2s;
+}
+.ch-hero__press-item:hover { opacity: 1; }
+
+
+.ch-hero__rating { display: flex; align-items: center; gap: 6px; }
+.ch-hero__rating-link { display: flex; align-items: center; gap: 6px; text-decoration: none; }
+.ch-hero__rating-link:hover .ch-hero__rating-text { text-decoration: underline; }
+.ch-hero__stars { display: flex; gap: 2px; color: var(--ch-star-color, #F5A623); }
+.ch-hero__rating-text { font-size: 14px; font-weight: 500; color: var(--ch-body-color, #333); }
+
+
+.ch-hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ch-hero__btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 22px; border-radius: 100px;
+  font-size: 15px; font-weight: 600; text-decoration: none;
+  white-space: nowrap; cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+.ch-hero__btn.ch-hero__btn--primary:hover { opacity: 0.84; transform: translateY(-1px); color: #fff;}
+.ch-hero__btn--primary  { background-color: var(--ch-primary-bg, #2D1B69); color: var(--ch-primary-text, #fff); border: 2px solid transparent; }
+.ch-hero__btn--secondary { background-color: transparent; color: var(--ch-secondary-text, #333); border: 2px solid var(--ch-secondary-border, #333); }
+.ch-hero__btn--primary:hiver {
+    color: var(--ch-primary-text, #fff);
+}
+
+.ch-hero__inset-wrap {
+  position: relative;
+  width: var(--ch-inset-w, 228px); height: var(--ch-inset-h, 284px);
+  border-radius: var(--ch-inset-radius, 200px);
+  background: #fff;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12); flex-shrink: 0;
+}
+.ch-hero__inset-wrap::after {
+  content: '';
+  position: absolute;
+  bottom: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-top: 13px solid #fff;
+  filter: drop-shadow(0 3px 3px rgba(0,0,0,0.08));
+}
+.ch-hero__inset-img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+.ch-hero__press-banner {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+  height: calc(var(--ch-logo-h, 26px) + 28px);
+  margin-top: 12px;
+  border-radius: var(--ch-radius, 16px);
+  box-sizing: border-box;
+}
+.ch-hero__press-banner:not(.ch-hero__press-row--marquee) { justify-content: center; }
+.ch-hero__press-banner:not(.ch-hero__press-row--marquee) .ch-hero__press-item { padding: 0 16px; }
+.ch-hero__press-banner.ch-hero__press-row--marquee .ch-hero__press-item { padding: 0 28px; }
+.ch-hero__press-banner.ch-hero__press-row--marquee::before,
+.ch-hero__press-banner.ch-hero__press-row--marquee::after {
+  content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2; pointer-events: none;
+}
+.ch-hero__press-banner.ch-hero__press-row--marquee::before { left: 0;  background: linear-gradient(to right, #ffffff, transparent); }
+.ch-hero__press-banner.ch-hero__press-row--marquee::after  { right: 0; background: linear-gradient(to left,  #ffffff, transparent); }
+
+
+.ch-hero__connector { display: flex; justify-content: center; margin: 2px 0; }
+.ch-hero__callout { text-align: center; margin-top: 2px; }
+.ch-hero__callout-inner { display: flex; flex-direction: column; align-items: center; text-decoration: none; gap: 1px; }
+a.ch-hero__callout-inner:hover .ch-hero__product-name { text-decoration: underline; }
+.ch-hero__product-name { display: block; font-size: 15px; font-weight: 700; color: #1a1a1a; line-height: 1.3; }
+.ch-hero__product-sub  { display: block; font-size: 13px; color: #555; line-height: 1.3; }
+
+
+@keyframes ch-marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.ch-hero__press-row--marquee {
+  position: relative;
+  overflow: hidden;
+  height: calc(var(--ch-logo-h, 26px) + 24px);
+}
+
+.ch-hero__press-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  display: flex;
+  width: max-content;
+  align-items: center;
+  will-change: transform;
+  animation: ch-marquee var(--ch-marquee-speed, 28s) linear infinite;
+}
+
+
+@media screen and (min-width: 1024px) {
+
+  
+  .ch-hero__card     { display: grid; }
+  .ch-hero__mob-card { display: none; margin-top: 20px;}
+
+  .ch-hero__outer {
+    border-radius: var(--ch-radius, 16px);
+    overflow: hidden;
+  }
+
+
+  
+  .ch-hero__card {
+    grid-template-columns: 42fr 22fr 36fr;
+    grid-template-rows: 1fr;
+    min-height: 420px;
+    background: var(--ch-bg, #f0efed);
+    overflow: hidden;
+    position: relative;
+  }
+
+  
+  .ch-hero__content {
+    grid-row: 1; grid-column: 1;
+    display: flex; flex-direction: column; justify-content: center; gap: 20px;
+    padding: var(--ch-pad-desk, 48px) 32px var(--ch-pad-desk, 48px) var(--ch-pad-desk, 48px);
+  }
+
+  
+  .ch-hero__middle {
+    grid-row: 1; grid-column: 2;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 24px 0; position: relative; z-index: 2;
+  }
+
+  
+  .ch-hero__model-col {
+    grid-row: 1; grid-column: 3;
+    position: relative; overflow: hidden;
+  }
+
+  
+  .ch-hero--right .ch-hero__model-col { grid-column: 1; }
+  .ch-hero--right .ch-hero__middle    { grid-column: 2; }
+  .ch-hero--right .ch-hero__content   { grid-column: 3; padding: var(--ch-pad-desk, 48px) var(--ch-pad-desk, 48px) var(--ch-pad-desk, 48px) 32px; }
+  .ch-hero--right .ch-hero__model-img { object-position: left center; }
+
+  .ch-hero__model-img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center top; display: block;
+  }
+  .ch-hero__model-img--svg { position: static; width: 100%; height: 100%; }
+
+  
+  .ch-hero__model-col::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 45%;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      color-mix(in srgb, var(--ch-bg, #f0efed) 40%, transparent) 50%,
+      color-mix(in srgb, var(--ch-bg, #f0efed) 80%, transparent) 75%,
+      var(--ch-bg, #f0efed) 100%
+    );
+    pointer-events: none; z-index: 1;
+  }
+
+  
+  .ch-hero__press-row--desktop {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    padding: 12px 0;
+    background: var(--ch-bg, #f0efed);
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  
+  .ch-hero__press-row--desktop:not(.ch-hero__press-row--marquee) { justify-content: center; }
+  .ch-hero__press-row--desktop:not(.ch-hero__press-row--marquee) .ch-hero__press-track {
+    display: flex; align-items: center; justify-content: center; width: 100%;
+  }
+  .ch-hero__press-row--desktop:not(.ch-hero__press-row--marquee) .ch-hero__press-item {
+    flex: 1 1 0; justify-content: center; padding: 0 12px;
+  }
+
+  
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee { display: block; }
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee::before,
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee::after {
+    content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2; pointer-events: none;
+  }
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee::before { left: 0;  background: linear-gradient(to right, var(--ch-bg, #f0efed), transparent); }
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee::after  { right: 0; background: linear-gradient(to left,  var(--ch-bg, #f0efed), transparent); }
+  .ch-hero__press-row--desktop.ch-hero__press-row--marquee .ch-hero__press-item { padding: 0 28px; }
+
+  
+  @media screen and (max-width: 1280px) {
+    .ch-hero__content { padding: 36px 24px 36px 36px; gap: 16px; }
+    .ch-hero__headline { font-size: clamp(22px, 2.5vw, 38px); }
+    .ch-hero__inset-wrap {
+      width: calc(var(--ch-inset-w, 228px) * 0.82);
+      height: calc(var(--ch-inset-h, 286px) * 0.82);
+    }
+  }
+}
+
+
+.ch-hero__headline {
+  font-size: clamp(26px, 3vw, 46px);
+  font-weight: 700; line-height: 1.15;
+  color: var(--ch-headline-color, #2D1B69); margin: 0;
+}
+.ch-hero__body { font-size: clamp(13px, 1vw, 15px); line-height: 1.65; color: var(--ch-body-color, #333); }
+.ch-hero__body p { margin: 0; }
+
+
+@media screen and (max-width: 1023px) {
+
+  
+  .ch-hero__card { display: none !important; }
+
+  
+  .ch-hero__mob-card {
+    display: block;
+    position: relative;
+    min-height: var(--ch-mob-min-h, 560px);
+    border-radius: var(--ch-radius, 14px);
+    overflow: hidden;
+    background: var(--ch-bg, #f0efed);
+  }
+
+  
+  .ch-hero__mob-img-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+  .ch-hero__mob-img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .ch-hero__mob-img--svg { position: static; width: 100%; height: 100%; }
+
+  
+  .ch-hero__mob-gradient {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      transparent 35%,
+      color-mix(in srgb, var(--ch-bg, #f0efed) calc(40% * var(--ch-grad-opac, 1)), transparent) 50%,
+      color-mix(in srgb, var(--ch-bg, #f0efed) calc(85% * var(--ch-grad-opac, 1)), transparent) 62%,
+      color-mix(in srgb, var(--ch-bg, #f0efed) calc(100% * var(--ch-grad-opac, 1)), transparent) var(--ch-grad-stop, 72%)
+    );
+  }
+
+  
+  .ch-hero__mob-content {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 0 var(--ch-pad-mob-sides, 20px) var(--ch-pad-mob-btm, 28px);
+    text-align: center;
+  }
+
+  
+  .ch-hero__rating--mob { justify-content: center; }
+
+  
+  .ch-hero__mob-headline {
+    font-size: clamp(22px, 5.5vw, 32px);
+    font-weight: 700 !important; line-height: 1.2;
+    color: var(--ch-headline-color, #2D1B69);
+    margin: 0; text-align: center;
+  }
+
+  
+  .ch-hero__mob-body {
+    font-size: 14px; line-height: 1.6;
+    color: var(--ch-body-color, #333);
+    text-align: center; max-width: 340px;
+  }
+  .ch-hero__mob-body p { margin: 0; }
+
+  
+  .ch-hero__ctas--mob {
+    flex-wrap: wrap; justify-content: center;
+    gap: 10px; width: 100%;
+  }
+  .ch-hero__ctas--mob .ch-hero__btn {
+    flex: 1 1 auto; justify-content: center;
+    padding: 13px 16px; font-size: 14px;
+    min-width: 130px; max-width: 195px;
+  }
+
+  
+  .ch-hero__press-row--mobile {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 8px 0 0;
+  }
+
+  
+  .ch-hero__press-row--mobile:not(.ch-hero__press-row--marquee) {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .ch-hero__press-row--mobile:not(.ch-hero__press-row--marquee) .ch-hero__press-track {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%;
+  }
+  .ch-hero__press-row--mobile:not(.ch-hero__press-row--marquee) .ch-hero__press-item {
+    padding: 0 4px;
+  }
+
+  
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee { display: block; }
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee::before,
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee::after {
+    content: ''; position: absolute; top: 0; bottom: 0; width: 40px; z-index: 2; pointer-events: none;
+  }
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee::before { left: 0;  background: linear-gradient(to right, var(--ch-bg, #f0efed), transparent); }
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee::after  { right: 0; background: linear-gradient(to left,  var(--ch-bg, #f0efed), transparent); }
+  .ch-hero__press-row--mobile.ch-hero__press-row--marquee .ch-hero__press-item { padding: 0 16px; }
+
+  
+  .ch-hero--mob-rating-below .ch-hero__rating--mob    { order: 1; }
+  .ch-hero--mob-rating-below .ch-hero__mob-headline   { order: 2; }
+  .ch-hero--mob-rating-below .ch-hero__mob-body       { order: 3; }
+  .ch-hero--mob-rating-below .ch-hero__ctas--mob      { order: 4; }
+  .ch-hero--mob-rating-below .ch-hero__press-row--mobile { order: 5; }
+  .ch-hero--mob-rating-hidden .ch-hero__rating--mob   { display: none; }
+
+  
+  .ch-hero--mob-cta-below-headline .ch-hero__ctas--mob  { order: 2; }
+  .ch-hero--mob-cta-below-headline .ch-hero__mob-body   { order: 3; }
+  .ch-hero--mob-cta-below-headline .ch-hero__press-row--mobile { order: 4; }
+
+  @media screen and (max-width: 430px) {
+    .ch-hero__press-logo { max-width: 72px; }
+    .ch-hero__ctas--mob .ch-hero__btn { font-size: 13px; padding: 12px 14px; }
+    .ch-hero__outer {
+    padding: 0 10px;
+}
+  }
+  @media screen and (max-width: 390px) {
+    .ch-hero__mob-headline { font-size: 22px; }
+    .ch-hero__mob-body     { font-size: 13px; }
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .ch-hero__btn, .ch-hero__press-item { transition: none; }
+  .ch-hero__press-inner { animation: none !important; overflow: hidden; }
+}
+{% endstylesheet %}
+
+{% javascript %}
+(function() {
+  var s = document.querySelector('[data-section-id="{{ section.id }}"]');
+  if (!s) return;
+  s.querySelectorAll('[aria-disabled="true"]').forEach(function(el) {
+    el.setAttribute('tabindex', '-1');
+    el.addEventListener('click', function(e) { e.preventDefault(); });
+  });
+})();
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "Chalonne Hero",
+  "tag": "section",
+  "class": "chalonne-hero-section",
+  "settings": [
+    { "type": "header", "content": "Layout" },
+    {
+      "type": "select", "id": "layout_position", "label": "Content position (desktop)",
+      "options": [
+        { "value": "left",  "label": "Content on left" },
+        { "value": "right", "label": "Content on right" }
+      ],
+      "default": "left"
+    },
+    { "type": "range", "id": "max_width",       "label": "Container max width (px)", "min": 960,  "max": 1600, "step": 40, "default": 1360 },
+    { "type": "range", "id": "border_radius",   "label": "Border radius (px)",       "min": 0,    "max": 40,   "step": 2,  "default": 16 },
+    { "type": "color", "id": "background_color","label": "Background color",         "default": "#f0efed" },
+    { "type": "range", "id": "padding_desktop", "label": "Desktop padding (px)",     "min": 24,   "max": 80,   "step": 4,  "default": 48 },
+    { "type": "range", "id": "padding_mobile_bottom", "label": "Mobile padding bottom (px)", "min": 0,  "max": 60, "step": 4, "default": 32 },
+    { "type": "range", "id": "padding_mobile_sides",  "label": "Mobile padding sides (px)",  "min": 12, "max": 32, "step": 2, "default": 20 },
+
+    { "type": "header", "content": "Colors" },
+    { "type": "color", "id": "headline_color", "label": "Headline color", "default": "#2D1B69" },
+    { "type": "color", "id": "body_color",     "label": "Body text color","default": "#333333" },
+    { "type": "color", "id": "star_color",     "label": "Star color",     "default": "#F5A623" },
+
+    { "type": "header", "content": "Rating" },
+    { "type": "checkbox", "id": "show_rating", "label": "Show rating",           "default": true },
+    { "type": "text",     "id": "rating_text", "label": "Rating text",           "default": "4.9 (1,200+ reviews)" },
+    { "type": "url",      "id": "rating_link", "label": "Rating link (optional)" },
+
+    { "type": "header", "content": "Content" },
+    { "type": "text",     "id": "headline",  "label": "Headline (H1)", "default": "Lorem ipsum dolor sit amet consectetur. Pellentesque interdum." },
+    { "type": "richtext", "id": "body_copy", "label": "Body copy",     "default": "<p>Lorem ipsum dolor sit amet consectetur. Donec lorem sollicitudin orci eget. Odio facilisi in diam placerat vitae. Neque tellus mattis id magnis laoreet nec sit sed est.</p>" },
+
+    { "type": "header", "content": "Primary CTA" },
+    { "type": "text",  "id": "primary_cta_label",      "label": "Primary button label",      "default": "Shop best sellers" },
+    { "type": "url",   "id": "primary_cta_url",        "label": "Primary button URL" },
+    { "type": "color", "id": "primary_btn_bg",         "label": "Primary button background", "default": "#2D1B69" },
+    { "type": "color", "id": "primary_btn_text_color", "label": "Primary button text",       "default": "#ffffff" },
+
+    { "type": "header", "content": "Secondary CTA" },
+    { "type": "checkbox", "id": "show_second_cta",           "label": "Show secondary button",  "default": true },
+    { "type": "text",     "id": "secondary_cta_label",       "label": "Secondary button label", "default": "Shop all" },
+    { "type": "url",      "id": "secondary_cta_url",         "label": "Secondary button URL" },
+    { "type": "color",    "id": "secondary_btn_border_color","label": "Secondary border color", "default": "#333333" },
+    { "type": "color",    "id": "secondary_btn_text_color",  "label": "Secondary text color",   "default": "#333333" },
+
+    { "type": "header", "content": "Desktop Model Image" },
+    { "type": "image_picker", "id": "primary_image",     "label": "Desktop model image" },
+    { "type": "text",         "id": "primary_image_alt", "label": "Alt text" },
+    {
+      "type": "select", "id": "primary_image_focal_point", "label": "Desktop focal point",
+      "options": [
+        { "value": "center top",    "label": "Center top" },
+        { "value": "center center", "label": "Center" },
+        { "value": "center bottom", "label": "Center bottom" },
+        { "value": "left top",      "label": "Left top" },
+        { "value": "left center",   "label": "Left center" },
+        { "value": "right top",     "label": "Right top" },
+        { "value": "right center",  "label": "Right center" }
+      ],
+      "default": "center top"
+    },
+
+    { "type": "header", "content": "Mobile Image", "info": "If not set, desktop image is used on mobile" },
+    { "type": "image_picker", "id": "mobile_image",     "label": "Mobile image (optional — upload portrait crop here)" },
+    { "type": "text",         "id": "mobile_image_alt", "label": "Mobile image alt text" },
+    {
+      "type": "select", "id": "mobile_image_focal_point", "label": "Mobile focal point",
+      "options": [
+        { "value": "center top",    "label": "Center top" },
+        { "value": "center center", "label": "Center" },
+        { "value": "center bottom", "label": "Center bottom" },
+        { "value": "left top",      "label": "Left top" },
+        { "value": "left center",   "label": "Left center" },
+        { "value": "right top",     "label": "Right top" },
+        { "value": "right center",  "label": "Right center" }
+      ],
+      "default": "center top"
+    },
+
+    { "type": "header", "content": "Inset Product Image (Desktop Only)" },
+    { "type": "image_picker", "id": "inset_image",       "label": "Inset image" },
+    { "type": "text",         "id": "inset_image_alt",   "label": "Inset image alt text" },
+    { "type": "range", "id": "inset_image_width",  "label": "Inset width (px)",         "min": 140, "max": 300, "step": 4, "default": 228 },
+    { "type": "range", "id": "inset_image_height", "label": "Inset height (px)",        "min": 140, "max": 400, "step": 4, "default": 284 },
+    { "type": "range", "id": "inset_border_radius","label": "Inset border radius (px)", "min": 0,   "max": 200, "step": 4, "default": 200 },
+
+    { "type": "header", "content": "Connector" },
+    { "type": "checkbox", "id": "show_connector", "label": "Show dashed connector", "default": true },
+    { "type": "color",    "id": "connector_color","label": "Connector color",       "default": "#2D1B69" },
+
+    { "type": "header", "content": "Product Callout" },
+    { "type": "checkbox", "id": "show_product_callout", "label": "Show product callout", "default": true },
+    { "type": "text",     "id": "product_name",         "label": "Product name",         "default": "Emerson Piccolo" },
+    { "type": "text",     "id": "product_subtext",      "label": "Product subtext",      "default": "Pretty in Pink" },
+    { "type": "url",      "id": "callout_link",         "label": "Callout link (optional)" },
+
+    { "type": "header", "content": "Press Logos" },
+    { "type": "checkbox", "id": "show_press_row",  "label": "Show press logos",             "default": true },
+    { "type": "range",    "id": "logo_max_height", "label": "Logo height (px)",             "min": 14, "max": 48, "step": 2, "default": 24 },
+    { "type": "checkbox", "id": "logos_marquee",   "label": "Enable marquee (auto-scroll)", "default": false },
+    { "type": "range",    "id": "marquee_speed",   "label": "Marquee speed (s — lower = faster)", "min": 10, "max": 60, "step": 2, "default": 28 },
+
+    { "type": "header", "content": "Mobile Settings" },
+    { "type": "range", "id": "mobile_min_height",  "label": "Mobile card min height (px)", "min": 400, "max": 800, "step": 20, "default": 560, "info": "Increase to show more of the image" },
+    { "type": "range", "id": "gradient_fade_stop", "label": "Gradient fade end point (%)", "min": 50,  "max": 90,  "step": 5,  "default": 70,  "info": "Lower = fades sooner. Higher = more image visible." },
+    { "type": "range", "id": "gradient_opacity",   "label": "Gradient strength (0–10)",    "min": 0,   "max": 10,  "step": 1,  "default": 10,  "info": "10 = fully opaque, 0 = transparent" },
+    {
+      "type": "select", "id": "mobile_rating_order", "label": "Rating position on mobile",
+      "options": [
+        { "value": "above",  "label": "Above headline" },
+        { "value": "below",  "label": "Below headline" },
+        { "value": "hidden", "label": "Hidden" }
+      ],
+      "default": "above"
+    },
+    {
+      "type": "select", "id": "mobile_cta_placement", "label": "CTA placement on mobile",
+      "options": [
+        { "value": "below-body",     "label": "Below body copy" },
+        { "value": "below-headline", "label": "Below headline" }
+      ],
+      "default": "below-body"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "press_logo",
+      "name": "Press Logo",
+      "settings": [
+        { "type": "image_picker", "id": "logo",      "label": "Logo image" },
+        { "type": "text",         "id": "logo_alt",  "label": "Logo alt text", "info": "e.g. Vogue Magazine" },
+        { "type": "url",          "id": "logo_link", "label": "Logo link (optional)" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Chalonne Hero",
+      "category": "Hero",
+      "blocks": [
+        { "type": "press_logo" },
+        { "type": "press_logo" },
+        { "type": "press_logo" },
+        { "type": "press_logo" },
+        { "type": "press_logo" },
+        { "type": "press_logo" }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

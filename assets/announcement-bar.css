@@ -1,0 +1,73 @@
+/*------------------------------------------------------------------
+Compass Mixins
+*/
+/*------------------------------------------------------------------
+Variables
+*/
+/*------------------------------------------------------------------
+Utilities
+*/
+.announcement-bar--inner {
+  padding: 0 15px;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto; }
+  @media only screen and (min-width: 768px) {
+    .announcement-bar--inner {
+      padding: 0 50px; } }
+
+.announcement-bar-section {
+  position: relative;
+  z-index: 52; }
+
+.announcement-bar {
+  background: var(--color-announcement-bar-bg, var(--color-accent));
+  color: var(--color-announcement-bar-text, #fff);
+  line-height: 1;
+  padding: 14px 0; }
+  .announcement-bar--inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: none;
+    white-space: nowrap;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    overflow: hidden; }
+    .announcement-bar--inner.direction-left > div {
+      animation: marquee-left var(--marquee-speed) linear infinite; }
+    .announcement-bar--inner.direction-right > div {
+      animation: marquee-right var(--marquee-speed) linear infinite; }
+    .announcement-bar--inner > div {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      will-change: transform; }
+    .announcement-bar--inner:hover > div {
+      animation-play-state: paused; }
+  .announcement-bar--item {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 20px;
+    letter-spacing: 0.03em; }
+    .announcement-bar--item svg {
+      margin-right: 12px;
+      height: 14px;
+      fill: var(--color-announcement-bar-text, #fff); }
+    .announcement-bar--item a {
+      color: var(--color-announcement-bar-text, #fff); }
+    .announcement-bar--item:empty {
+      display: none; }
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%); }
+  100% {
+    transform: translateX(-100%); } }
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-100%); }
+  100% {
+    transform: translateX(0%); } }

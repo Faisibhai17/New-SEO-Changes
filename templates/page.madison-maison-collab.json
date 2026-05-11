@@ -1,0 +1,651 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "spacer_hVQmmM": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 30,
+        "spacer_desktop": 30,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_EWq8wi": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_zztyk9": {
+          "type": "subheading",
+          "settings": {
+            "text": "THE PERFECT PAIR:"
+          }
+        },
+        "heading_yrBNBA": {
+          "type": "heading",
+          "settings": {
+            "text": "The Must-Have Accessories Giveaway",
+            "size": "h1"
+          }
+        },
+        "text_eNhQCf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Enter for a chance to win an <strong>Orleans Fuchsia Alligator Apple Watch Band</strong> from Chalonne and a stunning pair of <strong>Green Leather Mid Heel Jeweled Loafers</strong> from Madison Maison. Elevate your style with these exquisite accessories, blending sophistication and elegance. Don’t miss out—enter now</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_iaGCmH": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_zztyk9",
+        "heading_yrBNBA",
+        "text_eNhQCf",
+        "button_iaGCmH"
+      ],
+      "disabled": true,
+      "name": "Rich text",
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_pDqDxy": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_EKHWPP": {
+          "type": "subheading",
+          "settings": {
+            "text": "THE PERFECT PAIR:"
+          }
+        },
+        "heading_9M33gB": {
+          "type": "heading",
+          "settings": {
+            "text": "The Must-Have Accessories Giveaway",
+            "heading_size": "h2"
+          }
+        },
+        "text_9d6RGT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Enter for a chance to win an <strong>Orleans Fuchsia Alligator Apple Watch Band</strong> from Chalonne and a stunning pair of <strong>Green Leather Mid Heel Jeweled Loafers</strong> from Madison Maison. Elevate your style with these exquisite accessories, blending sophistication and elegance. Don’t miss out—enter now</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_EKHWPP",
+        "heading_9M33gB",
+        "text_9d6RGT"
+      ],
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/2H1A2943.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "large",
+        "section_width": "full-width-row",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_slideshow_NXRPEF": {
+      "type": "image-with-text-slideshow",
+      "blocks": {
+        "slide_74djHz": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/2H1A2975.jpg",
+            "heading": "",
+            "content": "The Madison Maison Green Leather Mid Heel Jewel Loafer is a must-have accessory. Handcrafted in Italy with best-quality leather from top-tier tanneries, this stylish and comfortable loafer features unique hand-cut glass jewels and a 2.5” heel height. A classic wardrobe staple for any fashionista.\n\nDetails:\nHeel Height: 2.5 InchesSole & Outer: 100% LeatherHeel Tab Rubber",
+            "button_text": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_pahgq6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/2H1A2914.jpg",
+            "heading": "",
+            "content": "",
+            "button_text": "",
+            "button_link": ""
+          }
+        },
+        "slide_CeNCJJ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/2H1A2943.jpg",
+            "heading": "Slide Heading",
+            "content": "Add a descriptive text here for your slide.",
+            "button_text": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_74djHz",
+        "slide_pahgq6",
+        "slide_CeNCJJ"
+      ],
+      "disabled": true,
+      "name": "Image with text slideshow",
+      "settings": {
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": false,
+        "autoplay": true,
+        "autoplay_length": 3,
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "216dd984-ae81-4fad-a459-4e4c1b120adb": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Recent Press",
+            "size": "h3"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#f6f7ec",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_JNGXEn": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_zTGYaU": {
+          "type": "subheading",
+          "settings": {
+            "text": "The Perfect Pair:"
+          }
+        },
+        "heading_bQjA9C": {
+          "type": "heading",
+          "settings": {
+            "text": "The Must-Have Accessories Giveaway",
+            "heading_size": "h4"
+          }
+        },
+        "text_AEwPUA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Enter for a chance to win an <strong>Orleans Fuchsia Alligator Apple Watch Band</strong> from Chalonne and a stunning pair of <strong>Green Leather Mid Heel Jeweled Loafers</strong> from Madison Maison. Elevate your style with these exquisite accessories, blending sophistication and elegance. Don’t miss out—enter now!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_zTGYaU",
+        "heading_bQjA9C",
+        "text_AEwPUA"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/2H1A2975.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "174440471611bd06c2": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_UrwkHK": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "<div class=\"klaviyo-form-TPScK6\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_UrwkHK"
+      ],
+      "settings": {}
+    },
+    "f44d65a6-dd59-410d-b7ad-a0cd378035ff": {
+      "type": "gallery",
+      "blocks": {
+        "image_XbKjLw": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "subheading": "Add a tagline",
+            "title": "Column",
+            "text": "Pair text with an image to focus on your chosen image",
+            "link_label": "Explore",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Bespoke_watch_strap_Swatches.png",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Bespoke_Sedona_strap.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SNS_Pitti_Uomo_Jun17_artisanat_crafts_1.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        }
+      },
+      "block_order": [
+        "image_XbKjLw",
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-1",
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-2",
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "columns_desktop": 3,
+        "section_width": "full-width-row-full",
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "small",
+        "heading_size": "h2",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "contact_form_TkgpDY": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "heading": "Entry Form",
+        "description": "",
+        "show_phone_number": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_DQKQQH": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_njGxbe": {
+          "type": "subheading",
+          "settings": {
+            "text": "Madison Maison"
+          }
+        },
+        "heading_C7K6aM": {
+          "type": "heading",
+          "settings": {
+            "text": "Green Leather Mid Heel Jeweled Loafer",
+            "heading_size": "h3"
+          }
+        },
+        "text_eTRDiy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Madison Maison Green Leather Mid Heel Jewel Loafer is a must-have accessory. Handcrafted in Italy with best-quality leather from top-tier tanneries, this stylish and comfortable loafer features unique hand-cut glass jewels and a 2.5” heel height. A classic wardrobe staple for any fashionista.</p><p><span style=\"text-decoration:underline\">Details:</span></p><ul><li>Heel Height: 2.5 Inches</li><li>Sole & Outer: 100% Leather</li><li>Heel Tab Rubber</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_njGxbe",
+        "heading_C7K6aM",
+        "text_eTRDiy"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/2H1A2975.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "large",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_DfY6T3": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_p9JQyj": {
+          "type": "subheading",
+          "settings": {
+            "text": "Chalonne"
+          }
+        },
+        "heading_UhxRJc": {
+          "type": "heading",
+          "settings": {
+            "text": "Orleans in Fuchsia Alligator Apple Watch band",
+            "heading_size": "h3"
+          }
+        },
+        "text_yijFW3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Orleans in Fuchsia is the perfect pop of color with it’s bright, hot pink hue and glossy finish. Alligator is the ultimate expression of luxury for your wrist and our genuine Louisiana hides are no exception. Each band is handcrafted in France in small batches with meticulous attention to detail, using only the finest quality leather. Chalonne bands are intentionally designed with a thin, feminine profile with minimal padding so they are lightweight and incredibly comfortable. </p><p><span style=\"text-decoration:underline\">Details:</span></p><ul><li>Compatible with all Apple Watch series and sizes</li><li>10 hardware colors to choose from</li><li>Fits wrist sizes 5.5in – 6.8in</li><li>Made in France</li><li>Watch not included</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_p9JQyj",
+        "heading_UhxRJc",
+        "text_yijFW3"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/2H1A2914.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "large",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "multicolumn_Rec9yY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_DPGeCq": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Green Leather Mid Heel Jeweled Loafer",
+            "text": "<p>The Madison Maison Green Leather Mid Heel Jewel Loafer is a must-have accessory. Handcrafted in Italy with best-quality leather from top-tier tanneries, this stylish and comfortable loafer features unique hand-cut glass jewels and a 2.5” heel height. A classic wardrobe staple for any fashionista.</p><p><span style=\"text-decoration:underline\">Details:</span></p><p>Heel Height: 2.5 Inches<br/>Sole & Outer: 100% Leather<br/>Heel Tab Rubber</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Bt4hWJ": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Orleans in Fuchsia",
+            "text": "<p>The Orleans in Fuchsia is the perfect pop of color with it’s bright, hot pink hue and glossy finish. Alligator is the ultimate expression of luxury for your wrist and our genuine Louisiana hides are no exception. Each band is handcrafted in France in small batches with meticulous attention to detail, using only the finest quality leather. Chalonne bands are intentionally designed with a thin, feminine profile with minimal padding so they are lightweight and incredibly comfortable.</p><p><span style=\"text-decoration:underline\">Details:</span></p><p>Compatible with all Apple Watch series and sizes<br/>Fits wrist sizes 5.5in – 6.8in<br/>Made in France<br/>Watch not included<br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xRCpxC": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_hwDFVr": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_DPGeCq",
+        "column_Bt4hWJ",
+        "column_xRCpxC",
+        "column_hwDFVr"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "text_alignment": "left",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "multicolumn_hwRLWa": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Dtwifi": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "About Madison Maison",
+            "text": "<p>Madison Maison has been an icon since the 90’s. Crafted with precision and passion their Beverly Hills design studio turns out trends before they are trending. Everything is handmade in Italy by small, multi-generational artisan factories. </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_g84VCn": {
+          "type": "column",
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "About Chalonne",
+            "text": "<p>Chalonne’s luxury women’s watch bands bring elegant style and timeless design to any Apple Watch. Hand-crafted in France, these brilliant bands incorporate the finest leathers, unique gemstones, and solid 14k gold into their stunning designs. <br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Ke6cnJ": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_iAJxXh": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image_full_width": false,
+            "retina": true,
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Dtwifi",
+        "column_g84VCn",
+        "column_Ke6cnJ",
+        "column_iAJxXh"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "text_alignment": "left",
+        "heading_size": "h4",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_Xg8kwe": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_mobile": 15,
+        "spacer_desktop": 15,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "custom_liquid_MQg8BL": {
+      "type": "custom-liquid",
+      "name": "Custom liquid",
+      "settings": {
+        "custom_liquid": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "spacer_hVQmmM",
+    "rich_text_EWq8wi",
+    "image_with_text_pDqDxy",
+    "image_with_text_slideshow_NXRPEF",
+    "216dd984-ae81-4fad-a459-4e4c1b120adb",
+    "image_with_text_JNGXEn",
+    "174440471611bd06c2",
+    "f44d65a6-dd59-410d-b7ad-a0cd378035ff",
+    "contact_form_TkgpDY",
+    "image_with_text_DQKQQH",
+    "image_with_text_DfY6T3",
+    "multicolumn_Rec9yY",
+    "multicolumn_hwRLWa",
+    "spacer_Xg8kwe",
+    "custom_liquid_MQg8BL"
+  ]
+}

@@ -1,0 +1,292 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_pQpmAh": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_cwTA3b": {
+          "type": "subheading",
+          "settings": {
+            "text": "our jewelry are manufactured by"
+          }
+        },
+        "heading_4C49jW": {
+          "type": "heading",
+          "settings": {
+            "text": "Expert Craftsmen",
+            "size": "h2"
+          }
+        },
+        "text_ieUmny": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Using high-quality, precious materials that are ethically, sustainably, and responsibly sourced. We use a variety of opulent beads and baubles to encourage each wearer to express their individuality and keen sense of sophisticated style.  Each piece is protected by our proprietary technology which seamlessly locks each jewel into the lining to ensure stability and keeps the metals from touching or irritating the skin. You won’t find any plated jewelry in the Chalonne collection - everything is solid 14k gold. The quality and unique styling of our jewels allow your band to blend in flawlessly with your other favorite jewelry.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_cwTA3b",
+        "heading_4C49jW",
+        "text_ieUmny"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_wUEmRM": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_DqCPyM": {
+          "type": "heading",
+          "settings": {
+            "text": "14K Solid Gold",
+            "heading_size": "h3"
+          }
+        },
+        "text_qaKRWU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our jewelry pieces are all made with solid 14k gold (both white and yellow gold). We feature 14k gold exclusively, as it is more scratch-proof and allows for longer wear. Our gold is sourced from licensed Fairtrade Gold suppliers which come from artisanal and small-scale mining organizations that adhere to best practices for workers' rights and environmental protection. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DqCPyM",
+        "text_qaKRWU"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/genuine_gold_4ceeb97b-b050-4571-9b97-7d7b752635b1.png",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_FCrTy9": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_GXHyGf": {
+          "type": "heading",
+          "settings": {
+            "text": "Genuine Diamonds",
+            "heading_size": "h3"
+          }
+        },
+        "text_VwkCUy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our beautiful bands with extra sparkle feature natural, round, brilliant cut diamonds which produce maximum shine. You’ll truly stand out with this sophisticated bling on your wrist. Our high-quality diamonds are VS clarity, G to I color, and are responsibly sourced from suppliers who follow conflict-free and socially responsible practices. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GXHyGf",
+        "text_VwkCUy"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Genuine_diamonds.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_JikUht": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_7PaP7D": {
+          "type": "heading",
+          "settings": {
+            "text": "Precious Gemstones",
+            "heading_size": "h3"
+          }
+        },
+        "text_fg8tat": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Add a touch of glamour to your wrist with our genuine gemstone details. We use high-quality precious and semi-precious gemstones. Our pink sapphires are AAA quality with intense color and clarity with well-cut facets for maximum reflection and shine. Our iolite stones are well cut, perfectly round cabochons of AAA quality, in the best color available. Our white topaz is fine quality with brilliant cut facets which give the small stones maximum shine.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7PaP7D",
+        "text_fg8tat"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/IMG_4917_2.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_bf4Rhx": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_AtdRUH": {
+          "type": "heading",
+          "settings": {
+            "text": "Freshwater Pearls",
+            "heading_size": "h3"
+          }
+        },
+        "text_pLADyy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pearls have always been a sign of sophistication which is why they remain a perennial classic. We carefully select our pearls for color and luminosity to ensure only the best ones make it to our artisans. All our AAA quality pearls are cultured or farmed in freshwater from oysters and freshwater mussels.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AtdRUH",
+        "text_pLADyy"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/IMG_1256_69529a5b-142c-48f3-9547-a96de330e4a6.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "216dd984-ae81-4fad-a459-4e4c1b120adb": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Recent Press",
+            "size": "h3"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><a href=\"https://chalonne.com/pages/craft\" title=\"https://chalonne.com/pages/craft\">CRAFT</a> | <a href=\"https://chalonne.com/pages/jewelry\" title=\"https://chalonne.com/pages/jewelry\">JEWERLY</a> | <a href=\"https://chalonne.com/pages/leathers-and-rare-hides\" title=\"https://chalonne.com/pages/leathers-and-rare-hides\">LEATHERS & RARE HIDES </a>| <a href=\"https://chalonne.com/pages/hardware\" title=\"https://chalonne.com/pages/hardware\">HARDWARE</a> | <a href=\"https://chalonne.com/pages/fit\" title=\"https://chalonne.com/pages/fit\">FIT</a> | <a href=\" https://chalonne.com/\" title=\" https://chalonne.com/\">PRODUCT GUARANTEE</a></p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Chalonne craft",
+            "link": "shopify://pages/craft",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "image_with_text_overlay_TjqHe7": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "image": "shopify://shop_images/Hardware_line_up_copy_b2bc0153-d51b-4e91-ab1a-3f7f434e17c0.png",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-auto",
+        "content_width": "medium",
+        "content_position": "bottom-center",
+        "text_alignment": "center",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "rich_text_pQpmAh",
+    "image_with_text_wUEmRM",
+    "image_with_text_FCrTy9",
+    "image_with_text_JikUht",
+    "image_with_text_bf4Rhx",
+    "main",
+    "216dd984-ae81-4fad-a459-4e4c1b120adb",
+    "image_with_text_overlay_TjqHe7"
+  ]
+}

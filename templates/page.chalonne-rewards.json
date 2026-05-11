@@ -1,0 +1,928 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_yjQEL6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4GtPXC": {
+          "type": "heading",
+          "settings": {
+            "text": "Join our Rewards Program",
+            "size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4GtPXC"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "177662045229b95629": {
+      "type": "apps",
+      "blocks": {
+        "smile_io_smile_landing_page_header_LJAJbi": {
+          "type": "shopify://apps/smile-io/blocks/smile-landing-page-header/2fae4e25-1841-4ea2-bc02-bd548478c4f6",
+          "settings": {
+            "primary_colour": "#333333",
+            "secondary_colour": "#ffffff",
+            "background_image": "shopify://shop_images/Chalonne-luxury-apple-watch-bands-layered.jpg",
+            "title_text": "Join our Rewards Program",
+            "description_text": "Become a member and earn points and exclusive rewards every time you shop.",
+            "join_button_text": "",
+            "login_button_text": "",
+            "is_previewing_logged_in_state": false,
+            "discover_button_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "smile_io_smile_landing_page_header_LJAJbi"
+      ],
+      "settings": {}
+    },
+    "image_with_text_6gqAME": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_NVULW3": {
+          "type": "subheading",
+          "settings": {
+            "text": "Chalonne Rewards"
+          }
+        },
+        "heading_KpRehK": {
+          "type": "heading",
+          "settings": {
+            "text": "Join our Rewards Program",
+            "heading_size": "h3"
+          }
+        },
+        "text_LVxk4f": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Become a member and earn points and exclusive rewards every time you shop.</p>"
+          }
+        },
+        "button_KmQ9wd": {
+          "type": "button",
+          "settings": {
+            "button_text": "Join Now",
+            "button_link": "https://chalonne.com/account/register"
+          }
+        },
+        "button_LnCzj3": {
+          "type": "button",
+          "settings": {
+            "button_text": "Log In",
+            "button_link": "https://chalonne.com/account/login"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_NVULW3",
+        "heading_KpRehK",
+        "text_LVxk4f",
+        "button_KmQ9wd",
+        "button_LnCzj3"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Chalonne-luxury-apple-watch-bands-layered.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": false,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_gxGVT9": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_WBm3wQ": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "How it works"
+          }
+        },
+        "heading_kRbAcf": {
+          "type": "heading",
+          "settings": {
+            "text": "How it works",
+            "size": "h3"
+          }
+        },
+        "text_P6VDgX": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_f7p74i": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_WBm3wQ",
+        "heading_kRbAcf",
+        "text_P6VDgX",
+        "button_f7p74i"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "shop_the_look_mpqJWQ": {
+      "type": "shop-the-look",
+      "settings": {
+        "image": "shopify://shop_images/Rewards_Program_Icons_1.png",
+        "section_width": "grid",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "spacer_7adJdr": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 20,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "rich_text_3nh3A4": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_ADiPeJ": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "WAYS TO EARN"
+          }
+        },
+        "heading_YMjH7k": {
+          "type": "heading",
+          "settings": {
+            "text": "Ways to earn",
+            "size": "h3"
+          }
+        },
+        "text_rKyYeX": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_3LEDEM": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_ADiPeJ",
+        "heading_YMjH7k",
+        "text_rKyYeX",
+        "button_3LEDEM"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "text_with_icons_BYjH7N": {
+      "type": "text-with-icons",
+      "blocks": {
+        "icon_tnzzeq": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_13.png",
+            "heading": "Create an Account",
+            "text": "<p>Earn 30 points by signing up</p>"
+          }
+        },
+        "icon_3drYzn": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_1.png",
+            "heading": "Shop",
+            "text": "<p>Earn 1 point for every dollar spent</p>"
+          }
+        },
+        "icon_33fhrP": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_2.png",
+            "heading": "Birthday Reward",
+            "text": "<p>Earn 150 points on your birthday</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_tnzzeq",
+        "icon_3drYzn",
+        "icon_33fhrP"
+      ],
+      "settings": {
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "medium",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f5f1eb",
+        "color_heading": "#151515",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "text_with_icons_J8i7Be": {
+      "type": "text-with-icons",
+      "blocks": {
+        "icon_PJVp6M": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_3.png",
+            "heading": "Follow us on Instagram",
+            "text": "<p>Earn 10 points when you follow us on Instagram</p>"
+          }
+        },
+        "icon_7Ach8D": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_12.png",
+            "heading": "Like us on Facebook",
+            "text": "<p>Earn 10 points when you like us on Facebook</p>"
+          }
+        },
+        "icon_bfRHY9": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify://shop_images/Chalonne_Rewards_14.png",
+            "heading": "Refer a Friend",
+            "text": "<p>Give $20, receive $50 for each successful referral</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_PJVp6M",
+        "icon_7Ach8D",
+        "icon_bfRHY9"
+      ],
+      "settings": {
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "medium",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f5f1eb",
+        "color_heading": "#151515",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_nhfGYz": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_XdhQRm": {
+          "type": "subheading",
+          "settings": {
+            "text": "HOW TO USE YOUR POINTS"
+          }
+        },
+        "heading_t8UkLX": {
+          "type": "heading",
+          "settings": {
+            "text": "Earn 1 Point per $1 Spent",
+            "size": "h3"
+          }
+        },
+        "text_FdWmFz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>To redeem simply login to your account, select 'Redeem my Points' ...</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_XdhQRm",
+        "heading_t8UkLX",
+        "text_FdWmFz"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "shop_the_look_6RPfzG": {
+      "type": "shop-the-look",
+      "settings": {
+        "image": "shopify://shop_images/Rewards_Program_Icons_2.png",
+        "section_width": "grid",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_GLin7c": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_E4LpLA": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "heading_YXXTGJ": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "text_hcQdch": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "button_YiLnzH": {
+          "type": "button",
+          "settings": {
+            "link_label": "Redeem my points",
+            "link": "https://chalonne.com/pages/rewards/#smile-home",
+            "button_outline": true
+          }
+        }
+      },
+      "block_order": [
+        "subheading_E4LpLA",
+        "heading_YXXTGJ",
+        "text_hcQdch",
+        "button_YiLnzH"
+      ],
+      "settings": {
+        "section_width": "grid",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "spacer_LmBQVH": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 20,
+        "spacer_desktop": 20,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "image_with_text_apDJKt": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_aHr3TP": {
+          "type": "subheading",
+          "settings": {
+            "text": "REFER A FRIEND"
+          }
+        },
+        "heading_7JC8Dt": {
+          "type": "heading",
+          "settings": {
+            "text": "Give $20, Get $50",
+            "heading_size": "h3"
+          }
+        },
+        "text_PNhwbM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Give your friends $20 off their order, and receive $50 for each successful referral.</p>"
+          }
+        },
+        "button_9xqP9a": {
+          "type": "button",
+          "settings": {
+            "button_text": "Refer Now",
+            "button_link": "https://chalonne.com/#smile-referral-program-details"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_aHr3TP",
+        "heading_7JC8Dt",
+        "text_PNhwbM",
+        "button_9xqP9a"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/2021_07_09_CHALONNE_0042_R_2.jpg",
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "medium",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "collapsible_content_w9Kj4p": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_tab_RAedED": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I sign up for the rewards program?",
+            "content": "<p>Signing up is easy! Simply select <a href=\"https://chalonne.com/account/register\" title=\"https://chalonne.com/account/register\">Join now</a> on our rewards page, then enter your name, email address, and create a password. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_wmRAAa": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the advantages of becoming a rewards member?",
+            "content": "<p>Members receive reward points for each action as listed. Points can then be redeemed for a discount on a future purchase.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_BDmCxy": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does it cost anything to begin earning points?",
+            "content": "<p>Absolutely not! Sign-up is 100% free, and it will never cost you anything to earn points. Make sure to visit <a href=\"https://chalonne.com/pages/rewards\" title=\"https://chalonne.com/pages/rewards\">Chalonne Rewards</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_mFz7bU": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I earn points?",
+            "content": "<p>You begin earning points by creating an account, then shopping with us! You earn 1 point for every dollar spent, you can also earn points by following us on Instagram, Liking us on Facebook, and entering your birthday for a special birthday reward. Explore all the ways you can earn by going to <a href=\"https://chalonne.com/#smile-referral-program-details\" title=\"https://chalonne.com/#smile-referral-program-details\">Chalonne Rewards.</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_MfP9Q6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I redeem points?",
+            "content": "<p>Simply login to your rewards account and select the reward you would like to redeem, then copy the code into the discount bar or select 'Apply Rewards'</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_433beY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where can I find all my rewards account info?",
+            "content": "<p>Login to your <a href=\"https://chalonne.com/#smile-home\" title=\"https://chalonne.com/#smile-home\">Chalonne Rewards</a> account, and view your point balance & past purchases.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_PatzFw": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will I receive points for purchases I made prior to creating an account?",
+            "content": "<p>You will only receive points for purchases made after creating your rewards account, or after our loyalty program launched on February 4th, 2025. Make sure to create an account before placing an order so you can receive points!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Cy9wWn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do points ever expire?",
+            "content": "<p>Chalonne Rewards do not expire.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_7haBPq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How can I get a birthday reward?",
+            "content": "<p>Add your birthday under ways to earn points on the <a href=\"https://chalonne.com/#smile-referral-program-details\" title=\"https://chalonne.com/#smile-referral-program-details\">Rewards Page</a>. On your birthday you will receive your birthday reward that you can use towards your next purchase!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_hLhjTd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I signed up for the Birthday reward but I didn't receive it.",
+            "content": "<p>Happy Birthday! In order for you to receive your birthday bonus on your birthday, you must register your birthday at least 30 days prior to your birthday.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_VPWzTD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I return my order if I redeemed rewards points for a discount?",
+            "content": "<p>Yes. If you are returning the entire order, we will refund you the total dollar amount spent after the discount was applied. The points you used to redeem the discount will also be added back to your rewards account. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_B4MPXR": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What if I have an old email address or multiple email addresses and want to combine my accounts & earnings?",
+            "content": "<p>Contact customer service by <a href=\"https://chalonne.com/pages/contact\" target=\"_blank\" title=\"https://chalonne.com/pages/contact\">emailing</a> and our team will be happy to assist you with merging your accounts.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_RAedED",
+        "collapsible_tab_wmRAAa",
+        "collapsible_tab_BDmCxy",
+        "collapsible_tab_mFz7bU",
+        "collapsible_tab_MfP9Q6",
+        "collapsible_tab_433beY",
+        "collapsible_tab_PatzFw",
+        "collapsible_tab_Cy9wWn",
+        "collapsible_tab_7haBPq",
+        "collapsible_tab_hLhjTd",
+        "collapsible_tab_VPWzTD",
+        "collapsible_tab_B4MPXR"
+      ],
+      "settings": {
+        "heading": "FAQ'S",
+        "description": "",
+        "uppercase_heading": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_TzdaNn": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_igJCzt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We partner with <a href=\"https://www.jean-rousseau.com/us/\">Jean Rousseau</a>, one of France's leading leather goods manufacturers, to create all our Chalonne bands by hand. Our skilled craftsmen work meticulously to guarantee exceptional quality and a personal touch for each exquisite leather band they create. It takes an expert team of artists to give a unique look and feel to each unforgettable band. Jean Rousseau lends Chalonne 65 years of expertise with their artisanal heritage, working with some of the world’s most prestigious luxury brands like Vacheron Constantin and Omega, among many others.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_igJCzt"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_wEXhLx": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_xQkY37": {
+          "type": "text",
+          "settings": {
+            "text": "<p>All of Chalonne’s watch bands are made in Pelousey France, a town imbued with a centuries-old history of watchmaking and zest for craftsmanship. We pride ourselves on conscious consumption, meaning all our bands are hand-crafted in small batches, using the highest quality and ethically sourced materials available. We do our part as artists and craftsmen to reduce waste and use our resources wisely. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_xQkY37"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_m3EFk8": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_bK94gN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The result is an undeniably personal piece that offers its wearer a unique expression of style. Crossing worlds between fashion and technology, these exceptional watch bands are crafted with the most highly respected materials in the industry by the most creative hands, resulting in an unforgettable work of art. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_bK94gN"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "text_first",
+        "content_position": "text-center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "image_with_text_9kRwHk": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_FkjqhM": {
+          "type": "heading",
+          "settings": {
+            "text": "Chalonne in Samaritaine",
+            "heading_size": "h3"
+          }
+        },
+        "text_yCpGKz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In the heart of Paris, where the world of high fashion converges, visit us at the iconic La Samaritaine Department Store on the 2nd floor, Watches & Jewelry. This exclusive showcase, just steps from the Louvre, offers a rare opportunity to discover why discerning women worldwide choose Chalonne.</p><p>9 Rue de la Monnaie, 75001 Paris</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FkjqhM",
+        "text_yCpGKz"
+      ],
+      "disabled": true,
+      "settings": {
+        "use_video": false,
+        "video": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_autoplay": true,
+        "height": "small",
+        "desktop_image_width": "small",
+        "section_width": "grid",
+        "layout": "image_first",
+        "content_position": "text-center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "rich_text_DmF3Xy": {
+      "type": "rich-text",
+      "blocks": {
+        "text_BrQn9L": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"https://chalonne.com/pages/craft\" title=\"https://chalonne.com/pages/craft\">MADE IN FRANCE</a> | <a href=\"https://chalonne.com/pages/jewelry\" title=\"https://chalonne.com/pages/jewelry\">JEWERLY</a> | <a href=\"https://chalonne.com/pages/leathers-and-rare-hides\" title=\"https://chalonne.com/pages/leathers-and-rare-hides\">LEATHERS & RARE HIDES </a>| <a href=\"https://chalonne.com/pages/hardware\" title=\"https://chalonne.com/pages/hardware\">HARDWARE</a> | <a href=\"https://chalonne.com/pages/fit\" title=\"https://chalonne.com/pages/fit\">FIT</a> | <a href=\" https://chalonne.com/\" title=\" https://chalonne.com/\">PRODUCT GUARANTEE</a></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "text_BrQn9L"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "grid",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#f5f1eb",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "gallery_WcHyBY": {
+      "type": "gallery",
+      "blocks": {
+        "image_4yEaaK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC_1523.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "image_K7aqKK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC_1563.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "image_69V3zN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC_1487.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        }
+      },
+      "block_order": [
+        "image_4yEaaK",
+        "image_K7aqKK",
+        "image_69V3zN"
+      ],
+      "disabled": true,
+      "settings": {
+        "columns_desktop": 3,
+        "section_width": "grid",
+        "mobile_swipe": false,
+        "image_ratio": "portrait",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "small",
+        "heading_size": "h2",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_tT6Q8N": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_qXpQUx": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "heading_X8xANL": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Talk about your brand",
+            "size": "h3"
+          }
+        },
+        "text_6yAhCy": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>*If we feel someone is trying to manipulate the program, we reserve the right to terminate your account at our discretion.</em></p>",
+            "size": "text-size-small"
+          }
+        },
+        "button_f4eY8i": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_qXpQUx",
+        "heading_X8xANL",
+        "text_6yAhCy",
+        "button_f4eY8i"
+      ],
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "xlarge",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#ffffff",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_yjQEL6",
+    "177662045229b95629",
+    "image_with_text_6gqAME",
+    "rich_text_gxGVT9",
+    "shop_the_look_mpqJWQ",
+    "spacer_7adJdr",
+    "rich_text_3nh3A4",
+    "text_with_icons_BYjH7N",
+    "text_with_icons_J8i7Be",
+    "rich_text_nhfGYz",
+    "shop_the_look_6RPfzG",
+    "rich_text_GLin7c",
+    "spacer_LmBQVH",
+    "image_with_text_apDJKt",
+    "collapsible_content_w9Kj4p",
+    "image_with_text_TzdaNn",
+    "image_with_text_wEXhLx",
+    "image_with_text_m3EFk8",
+    "image_with_text_9kRwHk",
+    "rich_text_DmF3Xy",
+    "gallery_WcHyBY",
+    "rich_text_tT6Q8N"
+  ]
+}

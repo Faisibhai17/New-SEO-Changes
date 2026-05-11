@@ -1,0 +1,576 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "216dd984-ae81-4fad-a459-4e4c1b120adb": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading for this section"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Recent Press",
+            "size": "h3"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_label": "Learn More",
+            "link": "",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-0",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-1",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-2",
+        "template--15517913415727__216dd984-ae81-4fad-a459-4e4c1b120adb-1669577644ff5cbed9-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "full-width-row-full",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "color_bg": "#f6f7ec",
+        "color_text": "#151515",
+        "color_links": "#151515",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "f44d65a6-dd59-410d-b7ad-a0cd378035ff": {
+      "type": "gallery",
+      "blocks": {
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Bespoke_watch_strap_Swatches.png",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Bespoke_Sedona_strap.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        },
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SNS_Pitti_Uomo_Jun17_artisanat_crafts_1.jpg",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "use_text_button": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-1",
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-2",
+        "template--15517913415727__f44d65a6-dd59-410d-b7ad-a0cd378035ff-1674836569b92859ce-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "columns_desktop": 3,
+        "section_width": "full-width-row-full",
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "small",
+        "heading_size": "h2",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_XN8tKz": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chalonne_Photo.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@ChristieBrinkley</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Kristinannibelle.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@KristenAnnieBell</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "c91ff6f5-9ea2-4121-89d4-347e3a5ef7a9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/JAMIELYNNSIGLER_fd694a87-3f31-454f-8eb3-a6418fedfacd.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@JamieLynnSigler</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "53c8dfd4-141e-4ee8-a69d-808a079a2b1c": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DEJAMONIQUECRUZ_13e8b54e-43d9-4b95-8540-6188fedbe1de.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@DejaMoniqueCruz</p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "b9636dc0-de08-4887-927f-6f8d47f65595": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/MATTMCKENLEY.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@MattmcKenley</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "e293fc43-6577-4c10-bdf9-af918723a346": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ALEXANDRASTEVENSON_16c68314-b94b-417f-b32e-139c17ba382d.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Alexandrastevenson</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ALILANDRY_7c015b93-8846-49fe-b5fc-ff2ff1015032.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Alilandry</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "9442493a-b9bf-4a43-b0e9-9bc6c3c0658a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/NICOLECHAVEZSTYLE.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Nicolechavezstyle</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ARILOVESFASHIONX_2a9bd639-7612-4d07-8f67-972b435e9308.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Arilovesfashionx</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "9b836b17-9176-46cf-badc-37ba1860a940": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Snapinsta.app_338312706_164482603161203_6682423723060942559_n_1024.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@BenGiroux</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "26213053-007e-402f-a5da-4a369d1f566f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lawson_Chew_2.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@ChaniJindal</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "4150eafe-d41d-44ac-83e1-facaaa72d0ba": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Snapinsta.app_327455631_2372371072912503_5529469871465597840_n_1080.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Reinhardtkenneth</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "73b94b0c-feff-4d02-a625-08b795d1b276": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2668.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@StyleMilkshake</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cb1e2885-519d-4017-b397-03fbcc409485": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/BIANCASYLVIAB_23c8a03d-af62-4980-9287-1d992b6a8f36.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Biancasylviab</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "d90bd261-3d70-41ac-a81b-eb020b62317f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/BRANDIDANIELS_4f795fef-f0c7-47e6-b44f-68cbec777d95.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Brandidaniels</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "b5cb1bd2-f4f2-4a45-92ac-194cd0831c4b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/DINSWORLD2_36925207-34e4-4d69-833e-53cac128c0f7.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@dinsworld2</p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Madison-band-styled-on-influencer.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Jesyka.Harris</p><p></p>",
+            "link_label": "",
+            "link": "https://shoutoutla.com/meet-carlye-morgan-founder-ceo-of-chalonne/"
+          }
+        },
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/KRISTINAPRILFITNESS.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Kristinaprilfitness </p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "6e091548-5a14-4998-8b00-201aea003f20": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/LAURAECKSTEINJONES.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Lauraecksteinjones</p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/LIGHTTRAVELSFASTER.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Lighttravelsfaster</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "91b13249-6470-40f8-8633-44b47b4ffbc9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/MICHELLEALAMODE.png",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Michellealamode</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "d9d4e3e4-2c56-4491-a349-399db2c260e9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/MIKAELA.PABON.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Mikaela.Pabon</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "85450a58-d65c-4457-b980-80d944484afb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/MSJENNIFERDANIELLE.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Msjenniferdanielle</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "bc2c765b-1a0a-4a29-9113-e9403956c6e8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/MYNAILFIELIFE.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Mynailfielife</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "906f7c2a-abd3-41f7-b5da-debf52ffeb9e": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/NATASHASFOODADVENTURES.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Natashasfoodadventure</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "194abf5c-3f77-4c37-b8d5-44cfc3b71b47": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/PICKLEJAR6.jpg",
+            "image_full_width": false,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Picklejar6</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "0671b386-fdeb-47aa-8ef7-0963ab41975d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/RAINAELEGADO.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Rainaelegado</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "1f9d00d2-9ff3-43e3-a296-859ed7395b9e": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/RAISING4HARRISONS.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@GoldenStateFamilyAdventures</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "54c52e23-b9bb-4703-8945-ccaec163266f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/STYLEDESPRESSO.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Styledespresso</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "47c33196-a6ab-45f2-98cd-eb8906601d76": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/TAYLORASHLEY813.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@Taylorashley813</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "db54ae83-c9d0-4244-b39d-a75adbf4b682": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/THE_SIXYARD_SAGA.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@The_Six_Yard_Saga</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "45cf07ab-67bd-4d48-ae99-fbc3a809aa55": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/THE_ZEN_MOMMY.jpg",
+            "image_full_width": true,
+            "retina": true,
+            "title": "",
+            "text": "<p>@The_Zen_Mommy</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_XN8tKz",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-2",
+        "c91ff6f5-9ea2-4121-89d4-347e3a5ef7a9",
+        "53c8dfd4-141e-4ee8-a69d-808a079a2b1c",
+        "b9636dc0-de08-4887-927f-6f8d47f65595",
+        "e293fc43-6577-4c10-bdf9-af918723a346",
+        "9b91ad26-0cd6-4f44-abaa-d2dca7f8512d",
+        "9442493a-b9bf-4a43-b0e9-9bc6c3c0658a",
+        "fe5cf56b-f524-4954-882c-76497ab3cb9a",
+        "9b836b17-9176-46cf-badc-37ba1860a940",
+        "26213053-007e-402f-a5da-4a369d1f566f",
+        "4150eafe-d41d-44ac-83e1-facaaa72d0ba",
+        "73b94b0c-feff-4d02-a625-08b795d1b276",
+        "cb1e2885-519d-4017-b397-03fbcc409485",
+        "d90bd261-3d70-41ac-a81b-eb020b62317f",
+        "b5cb1bd2-f4f2-4a45-92ac-194cd0831c4b",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-1",
+        "template--15517913415727__88085b59-e6ce-4ae9-baae-8ee8d83dcdb6-1669083002dd9af77f-3",
+        "6e091548-5a14-4998-8b00-201aea003f20",
+        "45ce4818-7cce-41e8-ada7-83c540e10cb5",
+        "91b13249-6470-40f8-8633-44b47b4ffbc9",
+        "d9d4e3e4-2c56-4491-a349-399db2c260e9",
+        "85450a58-d65c-4457-b980-80d944484afb",
+        "bc2c765b-1a0a-4a29-9113-e9403956c6e8",
+        "906f7c2a-abd3-41f7-b5da-debf52ffeb9e",
+        "194abf5c-3f77-4c37-b8d5-44cfc3b71b47",
+        "0671b386-fdeb-47aa-8ef7-0963ab41975d",
+        "1f9d00d2-9ff3-43e3-a296-859ed7395b9e",
+        "54c52e23-b9bb-4703-8945-ccaec163266f",
+        "47c33196-a6ab-45f2-98cd-eb8906601d76",
+        "db54ae83-c9d0-4244-b39d-a75adbf4b682",
+        "45cf07ab-67bd-4d48-ae99-fbc3a809aa55"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_left": false,
+        "description": "",
+        "full_width": false,
+        "display_type": "grid",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "text_alignment": "center",
+        "heading_size": "h5",
+        "mobile_swipe": false,
+        "show_progress_bar": true,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "216dd984-ae81-4fad-a459-4e4c1b120adb",
+    "f44d65a6-dd59-410d-b7ad-a0cd378035ff",
+    "88085b59-e6ce-4ae9-baae-8ee8d83dcdb6"
+  ]
+}

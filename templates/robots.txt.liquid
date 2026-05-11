@@ -1,0 +1,48 @@
+# Allow ChatGPT crawler
+User-agent: GPTBot
+Allow: /
+
+# Allow Bing crawler
+User-agent: bingbot
+Allow: /
+
+# Allow Google crawler
+User-agent: Googlebot
+Allow: /
+
+# Allow Apple crawler (used for Siri & Spotlight)
+User-agent: Applebot
+Allow: /
+
+# Shopify default rules
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+Disallow: /password
+
+# Optional bots (you can remove or allow as needed)
+User-agent: adsbot-google
+Disallow:
+
+User-agent: Nutch
+Disallow:
+
+User-agent: AhrefsBot
+Disallow:
+
+User-agent: AhrefsSiteAudit
+Disallow:
+
+User-agent: MJ12bot
+Disallow:
+
+User-agent: Pinterest
+Disallow:
+
+# Sitemap
+Sitemap: https://chalonne.com/sitemap.xml
+
+
